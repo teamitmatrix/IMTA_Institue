@@ -3,7 +3,7 @@ import { forCompanies } from "@/data/teams";
 import { site } from "@/data/site";
 import { Section } from "@/components/ui/section";
 import { SectionHeading } from "@/components/ui/section-heading";
-import { CorporateInquiryForm } from "@/components/forms/corporate-inquiry-form";
+import { TeamInquiryForm } from "@/components/forms/team-inquiry-form";
 
 /** Company training request (BRD §I) — a separate flow from course applications. */
 export function InquirySection() {
@@ -38,7 +38,7 @@ export function InquirySection() {
         </div>
         <div className="lg:col-span-7">
           <div className="relative rounded-2xl border border-line bg-surface p-6 shadow-lift sm:p-9">
-            <CorporateInquiryForm />
+            <TeamInquiryForm />
           </div>
         </div>
       </div>

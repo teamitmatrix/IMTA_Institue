@@ -91,12 +91,48 @@ export interface Stat {
   label: string;
 }
 
-/** Placeholders from the PDF that must be configured before launch (BRD §L). */
-export interface CohortConfig {
-  /** ISO date (YYYY-MM-DD) of the next flagship cohort. PDF: [START DATE]. */
-  nextCohortStart: string | null;
-  /** Flagship fee. PDF: [YOUR PRICE]. */
-  fee: { amount: number; currency: string } | null;
-  /** Human-readable session times incl. time zone. PDF: [SESSION TIMES]. */
+/** Currencies the site shows fees in, in display order. */
+export type Currency = "PKR" | "SAR" | "USD";
+
+/** Next-cohort details. Every field is optional until IMTA confirms it. */
+export interface CohortSchedule {
+  /** ISO date (YYYY-MM-DD). Setting it switches the course from waitlist to "Reserve your seat". */
+  startDate: string | null;
+  /** e.g. "Mon, Wed, Fri". */
+  sessionDays: string | null;
+  /** e.g. "8:00–10:00 pm". */
   sessionTimes: string | null;
+  /** IANA zone ("Asia/Karachi" → PKT, "Asia/Riyadh" → AST) or a label as entered ("PKT / AST"). */
+  timeZone: string | null;
+  /** Language of instruction, e.g. "English" or "English and Urdu". */
+  language: string | null;
+}
+
+/** Editable per-course config in data/enrollment.ts. */
+export interface CourseOfferingConfig {
+  /** Fee per currency; null = not set (hidden). */
+  fees: Record<Currency, number | null>;
+  cohort: CohortSchedule;
+}
+
+export interface FeeAmount {
+  currency: string;
+  amount: number;
+}
+
+/** Resolved offering (config + published Supabase cohort row). */
+export interface CourseOffering {
+  /** Only fees that are set, in display order. Empty = no price shown. */
+  fees: FeeAmount[];
+  /** Set only while early-bird prices apply. `until` is the last day (ISO date, Pakistan time). */
+  earlyBird?: { fees: FeeAmount[]; until: string };
+  cohort: CohortSchedule;
+  /** True when an upcoming start date is set (Option A); false = waitlist (Option B). */
+  isScheduled: boolean;
+}
+
+/** Pre-formatted strings for client components (formatted on the server to avoid hydration mismatches). */
+export interface OfferingSummary {
+  fee: string | null;
+  nextCohort: string | null;
 }

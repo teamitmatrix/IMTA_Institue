@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { courses } from "@/data/courses";
 import { CONTENT_UPDATED } from "@/data/seo";
+import { legalStatus } from "@/data/legal";
 import { siteUrl } from "@/lib/env/public";
 
 const staticRoutes: { path: string; priority: number }[] = [
@@ -12,6 +13,13 @@ const staticRoutes: { path: string; priority: number }[] = [
   { path: "/faq", priority: 0.6 },
   { path: "/about", priority: 0.6 },
   { path: "/apply", priority: 0.6 },
+  // Legal pages join the sitemap once IMTA approves them (they are noindex until then).
+  ...(legalStatus.approved
+    ? [
+        { path: "/privacy", priority: 0.3 },
+        { path: "/terms", priority: 0.3 },
+      ]
+    : []),
 ];
 
 /** Only canonical URLs. The flagship course URL canonicalizes to /flagship, so it is excluded. */

@@ -65,14 +65,14 @@ export const courses: Course[] = [
     category: "Job Seekers",
     isFlagship: false,
     description:
-      "Prepare for interviews with AI. Rewrite your resume and LinkedIn, practice mock interviews with AI, and answer the AI-skill questions employers now ask.",
+      "Prepare for interviews with AI. Rewrite your resume and LinkedIn, practice mock interviews with AI, and get ready to answer questions about your AI skills.",
     format: { ...baseFormat, duration: "2 weeks", liveSessions: 6, level: "All levels" },
     targetAudience: ["Job seekers preparing for interviews", "Anyone updating their resume and LinkedIn profile"],
     learningObjectives: [
       "Prepare for interviews with AI",
       "Rewrite your resume and LinkedIn profile",
       "Practice mock interviews with AI",
-      "Answer the AI-skill questions employers now ask",
+      "Get ready to answer questions about your AI skills",
     ],
     tools: ["LinkedIn"],
     audiences: ["students"],
@@ -83,14 +83,14 @@ export const courses: Course[] = [
     category: "Students",
     isFlagship: false,
     description:
-      "Study smarter with AI: research, note-taking, exam prep and projects, used honestly and within your university's rules. Plus the AI skills that get you hired.",
+      "Study smarter with AI: research, note-taking, exam prep and projects, used honestly and within your university's rules. Plus AI skills you can show employers.",
     format: { ...baseFormat, duration: "3 weeks", liveSessions: 6, level: "Beginner" },
-    targetAudience: ["Students, including university students", "Students who want AI skills that get them hired"],
+    targetAudience: ["Students, including university students", "Students who want AI skills they can show employers"],
     learningObjectives: [
       "Use AI for research and note-taking",
       "Prepare for exams and complete projects with AI",
       "Use AI honestly and within your university's rules",
-      "Build the AI skills that get you hired",
+      "Build the AI skills you can show employers",
     ],
     tools: [],
     audiences: ["students"],
@@ -224,6 +224,15 @@ export const courses: Course[] = [
 
 export const courseSlugs = courses.map((c) => c.slug) as [CourseSlug, ...CourseSlug[]];
 
+/** Shown wherever a course uses Zapier or Make (fix list item 16). */
+export const paidToolsNote =
+  "Some automation exercises may need a paid or trial plan of Zapier or Make; n8n can be self-hosted for free.";
+
+/** The paid-tools note for courses whose exercises use Zapier or Make; otherwise null. */
+export function getPaidToolsNote(course: Course): string | null {
+  return course.tools.some((tool) => tool === "Zapier" || tool === "Make") ? paidToolsNote : null;
+}
+
 export function getCourseBySlug(slug: string): Course | undefined {
   return courses.find((c) => c.slug === slug);
 }
@@ -239,6 +248,23 @@ export function getCourseLevelLabel(course: Course): string | null {
   if (experience) return experience;
   if (designedFor) return `For ${designedFor.toLowerCase()}`;
   return null;
+}
+
+export type CourseFact = { key: "level" | "duration" | "sessions" | "format"; label: string; value: string };
+
+/**
+ * The four facts every course shows, always in this order (fix list item 11).
+ * A workshop with no stated session count shows "Live workshop" instead of an
+ * invented number; set `liveSessions` in the catalog to show a count.
+ */
+export function getCourseCardFacts(course: Course): CourseFact[] {
+  const { duration, liveSessions } = course.format;
+  return [
+    { key: "level", label: "Level", value: getCourseLevelLabel(course) ?? "All levels" },
+    { key: "duration", label: "Duration", value: duration },
+    { key: "sessions", label: "Live sessions", value: liveSessions === null ? "Live workshop" : `${liveSessions} live sessions` },
+    { key: "format", label: "Format", value: "Live online" },
+  ];
 }
 
 /** "4 weeks · 12 live sessions · Beginner to intermediate" — PDF meta line. */

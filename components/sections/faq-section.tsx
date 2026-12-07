@@ -1,6 +1,7 @@
 import { Plus } from "lucide-react";
 import { faqHeading, getFaqs } from "@/data/faq";
-import { getFlagshipCohort } from "@/lib/data/cohort";
+import { getCourseOfferings } from "@/lib/data/cohort";
+import { getExtraPrograms } from "@/lib/data/extra-programs";
 import { site } from "@/data/site";
 import { faqPageJsonLd } from "@/lib/seo/json-ld";
 import { JsonLd } from "@/components/ui/json-ld";
@@ -13,7 +14,8 @@ import { Reveal } from "@/components/interactive/reveal";
  * accessible, works without JavaScript, and stays a Server Component.
  */
 export async function FaqSection({ headingAs = "h2" }: { headingAs?: "h1" | "h2" }) {
-  const faqs = getFaqs(await getFlagshipCohort());
+  const [offerings, extra] = await Promise.all([getCourseOfferings(), getExtraPrograms()]);
+  const faqs = getFaqs(offerings, extra.map((program) => program.feeText));
   return (
     <Section id="faq" aria-labelledby="faq-title" tone="muted">
       <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">

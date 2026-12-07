@@ -5,9 +5,12 @@ import { Section } from "@/components/ui/section";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { ButtonLink } from "@/components/ui/button";
 import { CourseCard } from "@/components/courses/course-card";
+import { getCourseOfferings } from "@/lib/data/cohort";
+import { summarizeOffering } from "@/lib/utils/enrollment-format";
 
-export function RelatedCourses({ course }: { course: Course }) {
+export async function RelatedCourses({ course }: { course: Course }) {
   const related = getRelatedCourses(course);
+  const offerings = await getCourseOfferings();
 
   return (
     <Section aria-labelledby="related-title" tone="muted">
@@ -21,7 +24,7 @@ export function RelatedCourses({ course }: { course: Course }) {
       <ul className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {related.map((c) => (
           <li key={c.slug}>
-            <CourseCard course={c} />
+            <CourseCard course={c} offering={summarizeOffering(offerings[c.slug])} />
           </li>
         ))}
       </ul>

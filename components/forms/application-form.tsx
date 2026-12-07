@@ -6,13 +6,13 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import { ChevronDown, LoaderCircle, Send } from "lucide-react";
 import type { CourseSlug } from "@/types/content";
 import { courses } from "@/data/courses";
-import { countries, DEFAULT_COUNTRY } from "@/data/countries";
 import { applyIntro } from "@/data/home";
+import { cohortCta } from "@/data/enrollment";
 import { applicationSchema, learnerStatuses, type ApplicationData, type ApplicationInput } from "@/lib/validations/application";
 import { submitApplication } from "@/lib/actions/submit-application";
 import { Button } from "@/components/ui/button";
 import { Field, controlClasses } from "@/components/forms/field";
-import { ChoiceGroup, Honeypot, ServerError, SuccessPanel, useFormStartedAt } from "@/components/forms/form-parts";
+import { ChoiceGroup, CountryOptions, Honeypot, LegalNote, ServerError, SuccessPanel, useFormStartedAt } from "@/components/forms/form-parts";
 
 const fieldNames = ["fullName", "email", "currentRole", "learnerStatus", "country", "course", "message"] as const;
 type FieldName = (typeof fieldNames)[number];
@@ -22,21 +22,28 @@ const MESSAGE_MAX = 1000;
  * Application form (BRD §K). React Hook Form + the shared Zod schema on the
  * client; the Server Action re-validates everything.
  */
-export function ApplicationForm({ defaultCourse = "ai-for-professionals" }: { defaultCourse?: CourseSlug }) {
+export function ApplicationForm({
+  defaultCourse = "ai-for-professionals",
+  scheduledCourses = [],
+}: {
+  defaultCourse?: CourseSlug;
+  /** Courses with an upcoming start date; the rest submit as "Join the waitlist" (fix list item 2). */
+  scheduledCourses?: CourseSlug[];
+}) {
   const [isPending, startTransition] = useTransition();
   // Unique per instance: Cache Components keeps hidden routes in the DOM, so
   // fixed ids would collide when two pages with this form are both mounted.
   const uid = useId();
   const fid = (name: string) => `${uid}-${name}`;
   const [serverError, setServerError] = useState<string | null>(null);
-  const [submitted, setSubmitted] = useState(false);
+  const [submitted, setSubmitted] = useState<"application" | "waitlist" | null>(null);
 
   const emptyValues = (): ApplicationInput => ({
     fullName: "",
     email: "",
     currentRole: "",
     course: defaultCourse,
-    country: DEFAULT_COUNTRY,
+    country: "",
     learnerStatus: undefined as unknown as ApplicationInput["learnerStatus"],
     message: "",
     website: "",
@@ -68,13 +75,15 @@ export function ApplicationForm({ defaultCourse = "ai-for-professionals" }: { de
 
   const messageLength = (useWatch({ control, name: "message" }) ?? "").length;
   const learnerStatus = useWatch({ control, name: "learnerStatus" });
+  const selectedCourse = useWatch({ control, name: "course" });
+  const isWaitlist = !scheduledCourses.includes(selectedCourse as CourseSlug);
 
   const onSubmit = (values: ApplicationData) => {
     setServerError(null);
     startTransition(async () => {
       const result = await submitApplication(values);
       if (result.ok) {
-        setSubmitted(true);
+        setSubmitted(scheduledCourses.includes(values.course) ? "application" : "waitlist");
         return;
       }
       setServerError(result.message);
@@ -88,11 +97,11 @@ export function ApplicationForm({ defaultCourse = "ai-for-professionals" }: { de
   if (submitted) {
     return (
       <SuccessPanel
-        title="Application received"
+        title={submitted === "waitlist" ? "You're on the waitlist" : "Application received"}
         actionLabel="Submit another application"
         onAction={() => {
           reset({ ...emptyValues(), startedAt: Date.now() });
-          setSubmitted(false);
+          setSubmitted(null);
         }}
       >
         <p>Thank you. Our team will contact you within one business day.</p>
@@ -164,11 +173,7 @@ export function ApplicationForm({ defaultCourse = "ai-for-professionals" }: { de
               {...a11y("country")}
               {...register("country")}
             >
-              {countries.map((country) => (
-                <option key={country.code} value={country.code}>
-                  {country.name}
-                </option>
-              ))}
+              <CountryOptions />
             </select>
             <ChevronDown aria-hidden className="pointer-events-none absolute right-4 top-1/2 size-4 -translate-y-1/2 text-ink-subtle" />
           </div>
@@ -213,14 +218,12 @@ export function ApplicationForm({ defaultCourse = "ai-for-professionals" }: { de
           </>
         ) : (
           <>
-            {applyIntro.submitLabel}
+            {isWaitlist ? cohortCta.waitlist : applyIntro.submitLabel}
             <Send aria-hidden className="size-4" />
           </>
         )}
       </Button>
-      <p className="text-center text-xs text-ink-subtle">
-        We&apos;ll only use your details to contact you about your application.
-      </p>
+      <LegalNote>We&apos;ll only use your details to contact you about your application.</LegalNote>
     </form>
   );
 }

@@ -9,7 +9,7 @@ import { socialIcons } from "@/components/ui/social-icons";
 /** Site footer (BRD §E-13): link columns + the PDF's footer line. */
 export function SiteFooter() {
   return (
-    <footer className="border-t border-line bg-surface-muted">
+    <footer data-site-chrome className="border-t border-line bg-surface-muted">
       <Container className="grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-12">
         <div className="sm:col-span-2 lg:col-span-4">
           <Logo />

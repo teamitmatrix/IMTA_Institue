@@ -1,8 +1,9 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { applicationSchema } from "@/lib/validations/application";
-import { corporateInquirySchema } from "@/lib/validations/corporate-inquiry";
+import { teamInquirySchema } from "@/lib/validations/team-inquiry";
 import { checkSpamTraps } from "@/lib/security/spam";
+import { countries } from "@/data/countries";
 
 const validApplication = {
   fullName: "Jordan Lee",
@@ -61,28 +62,38 @@ test("a filled honeypot passes the schema so the server can drop it silently", (
 
 const validInquiry = {
   companyName: "Acme Corp",
-  contactName: "Sam Rivera",
   workEmail: "SAM@acme.com",
-  jobTitle: "",
+  teamSize: "51-200",
+  format: "online",
   country: "US",
-  companySize: "51-200",
-  trainingInterests: ["team_upskilling"],
-  deliveryPreference: "online",
+  timeline: "Within 1 month",
   message: "",
   website: "",
   startedAt: 1_700_000_000_000,
 };
 
-test("valid corporate inquiry parses", () => {
-  const result = corporateInquirySchema.safeParse(validInquiry);
+test("valid team inquiry parses", () => {
+  const result = teamInquirySchema.safeParse(validInquiry);
   assert.equal(result.success, true);
   assert.equal(result.data?.workEmail, "sam@acme.com");
-  assert.equal(result.data?.jobTitle, undefined);
+  assert.equal(result.data?.message, undefined);
 });
 
-test("corporate inquiry requires interests and valid enums", () => {
-  assert.equal(corporateInquirySchema.safeParse({ ...validInquiry, trainingInterests: [] }).success, false);
-  assert.equal(corporateInquirySchema.safeParse({ ...validInquiry, trainingInterests: ["pizza"] }).success, false);
-  assert.equal(corporateInquirySchema.safeParse({ ...validInquiry, companySize: "huge" }).success, false);
-  assert.equal(corporateInquirySchema.safeParse({ ...validInquiry, deliveryPreference: "mars" }).success, false);
+test("team inquiry accepts only the listed sizes, formats and timelines", () => {
+  for (const bad of [{ teamSize: "1000+" }, { teamSize: "" }, { format: "either" }, { timeline: "someday" }, { companyName: "A" }]) {
+    assert.equal(teamInquirySchema.safeParse({ ...validInquiry, ...bad }).success, false, JSON.stringify(bad));
+  }
+  assert.equal(teamInquirySchema.safeParse({ ...validInquiry, teamSize: "200+", format: "on_site" }).success, true);
+});
+
+test("both forms reject the blank 'Select country' default", () => {
+  const blank = applicationSchema.safeParse({ ...validApplication, country: "" });
+  assert.equal(blank.success, false);
+  assert.equal(blank.error?.issues[0]?.message, "Please choose your country.");
+  assert.equal(teamInquirySchema.safeParse({ ...validInquiry, country: "" }).success, false);
+});
+
+test("country list pins PK, SA, AE, US first and lists each code once", () => {
+  assert.deepEqual(countries.slice(0, 4).map((c) => c.code), ["PK", "SA", "AE", "US"]);
+  assert.equal(new Set(countries.map((c) => c.code)).size, countries.length);
 });

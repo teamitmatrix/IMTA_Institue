@@ -4,6 +4,8 @@ import { courses, formatCourseMeta, getCourseBySlug } from "@/data/courses";
 import { courseSeo } from "@/data/seo";
 import { createPageMetadata } from "@/lib/seo/metadata";
 import { courseJsonLd } from "@/lib/seo/json-ld";
+import { getCourseOffering } from "@/lib/data/cohort";
+import { cohortCta } from "@/data/enrollment";
 import { JsonLd } from "@/components/ui/json-ld";
 import { Container } from "@/components/ui/container";
 import { CourseHero } from "@/components/courses/course-hero";
@@ -13,6 +15,9 @@ import { RelatedCourses } from "@/components/courses/related-courses";
 import { MobileApplyBar } from "@/components/courses/mobile-apply-bar";
 import { CurriculumSection } from "@/components/sections/curriculum-section";
 import { ApplySection } from "@/components/sections/apply-section";
+
+/** Marketing page: the build fails if anything here needs per-request work. */
+export const ensureStatic = "navigation";
 
 /**
  * `params` is read before streaming so unknown slugs return a real HTTP 404
@@ -49,6 +54,7 @@ export default async function CoursePage({ params }: PageProps<"/courses/[slug]"
   const { slug } = await params;
   const course = getCourseBySlug(slug);
   if (!course) notFound();
+  const offering = await getCourseOffering(course.slug);
 
   return (
     <div className="pb-20 lg:pb-0">
@@ -68,8 +74,12 @@ export default async function CoursePage({ params }: PageProps<"/courses/[slug]"
       {course.isFlagship ? <CurriculumSection /> : null}
       <RelatedCourses course={course} />
       <ApplySection defaultCourse={course.slug} />
-      <MobileApplyBar courseName={course.name} meta={formatCourseMeta(course)} />
-      {course.isFlagship ? null : <JsonLd data={courseJsonLd(course)} />}
+      <MobileApplyBar
+        courseName={course.name}
+        meta={formatCourseMeta(course)}
+        ctaLabel={offering.isScheduled ? "Apply" : cohortCta.waitlist}
+      />
+      {course.isFlagship ? null : <JsonLd data={courseJsonLd(course, { startDate: offering.cohort.startDate, fees: offering.fees })} />}
     </div>
   );
 }

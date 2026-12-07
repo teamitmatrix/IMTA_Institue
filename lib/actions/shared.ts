@@ -14,7 +14,7 @@ export function hashForKey(value: string): string {
 }
 
 /** Maps Postgres/PostgREST errors to safe, user-facing results (no internals leak). */
-export function mapDbError(error: PostgrestError, context: string): ActionResult {
+export function mapDbError(error: PostgrestError, context: string): Extract<ActionResult, { ok: false }> {
   console.error(`[${context}] database error`, { code: error.code, message: error.message });
   switch (error.code) {
     case "23503": // foreign key — e.g. unknown course
@@ -35,7 +35,7 @@ export function mapDbError(error: PostgrestError, context: string): ActionResult
  * network failure, bug) becomes a friendly result instead of an HTTP 500.
  * Logs carry no personal data.
  */
-export async function runSafely(context: string, fn: () => Promise<ActionResult>): Promise<ActionResult> {
+export async function runSafely<T = undefined>(context: string, fn: () => Promise<ActionResult<T>>): Promise<ActionResult<T>> {
   try {
     return await fn();
   } catch (error) {

@@ -8,7 +8,7 @@ import { MobileNav } from "@/components/layout/mobile-nav";
 /** Sticky site header (BRD FR-01). Server Component; only the mobile menu is client-side. */
 export function SiteHeader() {
   return (
-    <header className="sticky top-0 z-40 border-b border-line/80 bg-surface/90 backdrop-blur supports-[backdrop-filter]:bg-surface/75">
+    <header data-site-chrome className="sticky top-0 z-40 border-b border-line/80 bg-surface/90 backdrop-blur supports-[backdrop-filter]:bg-surface/75">
       <Container className="flex h-header items-center justify-between gap-6">
         <Logo preload />
 

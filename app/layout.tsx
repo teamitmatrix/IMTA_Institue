@@ -1,24 +1,22 @@
+import { Suspense } from "react";
 import type { Metadata, Viewport } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Cinzel, Geist, Geist_Mono } from "next/font/google";
 import { site } from "@/data/site";
 import { pageSeo } from "@/data/seo";
 import { siteUrl } from "@/lib/env/public";
 import { organizationJsonLd } from "@/lib/seo/json-ld";
 import { JsonLd } from "@/components/ui/json-ld";
+import { ChatWidget } from "@/components/chat/chat-widget";
 import { SiteHeader } from "@/components/layout/site-header";
+import { UtmCapture } from "@/components/interactive/utm-capture";
 import { SiteFooter } from "@/components/layout/site-footer";
 import "./globals.css";
-
-/**
- * The marketing site has no per-request data, so the whole app must
- * prerender to static output. This fails dev/build if anything (e.g. a
- * cookies() call) would make a page dynamic (BRD §N performance).
- */
-export const ensureStatic = "navigation";
 
 const geistSans = Geist({ subsets: ["latin"], display: "swap", variable: "--font-geist-sans" });
 // Mono is decorative (labels): "optional" never swaps after first paint, so it cannot cause layout shift.
 const geistMono = Geist_Mono({ subsets: ["latin"], display: "optional", variable: "--font-geist-mono" });
+// Classical serif used only by the logo wordmark, to match the "IMTA" lettering in the official logo.
+const cinzel = Cinzel({ subsets: ["latin"], weight: ["600", "700"], display: "swap", variable: "--font-cinzel" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -55,7 +53,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en-US" className={`${geistSans.variable} ${geistMono.variable}`}>
+    <html lang="en-US" className={`${geistSans.variable} ${geistMono.variable} ${cinzel.variable}`}>
       <body className="flex min-h-dvh flex-col">
         <a
           href="#main"
@@ -68,6 +66,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           {children}
         </main>
         <SiteFooter />
+        <UtmCapture />
+        {process.env.OPENAI_API_KEY ? (
+          <Suspense fallback={null}>
+            <ChatWidget />
+          </Suspense>
+        ) : null}
         <JsonLd data={organizationJsonLd()} />
       </body>
     </html>

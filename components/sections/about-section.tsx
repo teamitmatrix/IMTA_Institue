@@ -16,10 +16,10 @@ function initials(name: string) {
 }
 
 /** About IMTA + founder introduction (BRD §E-10, §I). */
-export function AboutSection({ headingAs = "h2" }: { headingAs?: "h1" | "h2" }) {
+export function AboutSection({ headingAs = "h2", tone = "default" }: { headingAs?: "h1" | "h2"; tone?: "default" | "muted" }) {
   const Sub = headingAs === "h1" ? "h2" : "h3";
   return (
-    <Section id="about" aria-labelledby="about-title">
+    <Section id="about" aria-labelledby="about-title" tone={tone}>
       <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
         <Reveal className="lg:col-span-6">
           <SectionHeading as={headingAs} id="about-title" eyebrow={backedByImta.eyebrow} title={backedByImta.heading} />
@@ -50,7 +50,7 @@ export function AboutSection({ headingAs = "h2" }: { headingAs?: "h1" | "h2" }) 
         </Reveal>
 
         <Reveal delay={0.1} className="lg:col-span-6">
-          <figure className="relative h-full overflow-hidden rounded-2xl border border-line bg-surface-muted p-7 sm:p-9">
+          <figure className={`relative h-full overflow-hidden rounded-2xl border border-line p-7 sm:p-9 ${tone === "muted" ? "bg-surface" : "bg-surface-muted"}`}>
             <div
               aria-hidden
               className="absolute -right-16 -top-16 size-56 rounded-full bg-[radial-gradient(closest-side,rgb(46_91_255/0.16),transparent)]"

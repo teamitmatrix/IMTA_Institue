@@ -1,10 +1,11 @@
+type Country = { code: string; name: string };
+
 /**
- * ISO 3166-1 alpha-2 countries for the forms (English names), United States
- * first (primary market). STATIC on purpose: computing names with Intl at
- * runtime differs between server and browser ICU data and breaks hydration.
+ * ISO 3166-1 alpha-2 countries for the forms (English names), alphabetical.
+ * STATIC on purpose: computing names with Intl at runtime differs between
+ * server and browser ICU data and breaks hydration.
  */
-export const countries: { code: string; name: string }[] = [
-  { code: "US", name: "United States" },
+const allCountries: Country[] = [
   { code: "AF", name: "Afghanistan" },
   { code: "AX", name: "Åland Islands" },
   { code: "AL", name: "Albania" },
@@ -242,6 +243,7 @@ export const countries: { code: string; name: string }[] = [
   { code: "UA", name: "Ukraine" },
   { code: "AE", name: "United Arab Emirates" },
   { code: "GB", name: "United Kingdom" },
+  { code: "US", name: "United States" },
   { code: "UY", name: "Uruguay" },
   { code: "UZ", name: "Uzbekistan" },
   { code: "VU", name: "Vanuatu" },
@@ -255,6 +257,21 @@ export const countries: { code: string; name: string }[] = [
   { code: "ZW", name: "Zimbabwe" },
 ];
 
-export const countryCodes = countries.map((c) => c.code) as [string, ...string[]];
+/** Primary markets, pinned to the top of the country dropdowns in this order. */
+const PINNED_COUNTRY_CODES = ["PK", "SA", "AE", "US"] as const;
 
-export const DEFAULT_COUNTRY = "US";
+export const pinnedCountries: Country[] = PINNED_COUNTRY_CODES.map((code) => {
+  const country = allCountries.find((c) => c.code === code);
+  if (!country) throw new Error(`Pinned country ${code} is missing from the list.`);
+  return country;
+});
+
+/** Every other country, alphabetical. */
+export const otherCountries: Country[] = allCountries.filter(
+  (c) => !(PINNED_COUNTRY_CODES as readonly string[]).includes(c.code),
+);
+
+/** Display order: pinned first, then the rest. Each code appears once. */
+export const countries: Country[] = [...pinnedCountries, ...otherCountries];
+
+export const countryCodes = countries.map((c) => c.code) as [string, ...string[]];

@@ -3,6 +3,7 @@ import { forCompanies } from "@/data/teams";
 import { ButtonLink } from "@/components/ui/button";
 import { Section } from "@/components/ui/section";
 import { SectionHeading } from "@/components/ui/section-heading";
+import { CorporateProof } from "@/components/sections/corporate-proof";
 import { IconTile } from "@/components/ui/icon-tile";
 import { Reveal } from "@/components/interactive/reveal";
 
@@ -52,6 +53,8 @@ export function CorporateSection({ headingAs = "h2" }: { headingAs?: "h1" | "h2"
           ))}
         </ul>
       </div>
+
+      <CorporateProof titleAs={Sub} />
     </Section>
   );
 }

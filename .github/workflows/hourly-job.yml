@@ -1,0 +1,32 @@
+# Runs the enrolment system's hourly job (payment reminders, link expiry,
+# class reminders) on any Vercel plan. Vercel Hobby allows only daily crons.
+#
+# Setup, once: GitHub → repo Settings → Secrets and variables → Actions
+#   Secret   CRON_SECRET  = the same value as CRON_SECRET on Vercel
+#   Variable SITE_URL     = https://institute.imta.io
+# Scheduled runs start once this file is on the default branch (main).
+name: Hourly job
+
+on:
+  schedule:
+    - cron: "7 * * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Call /api/cron/hourly
+        env:
+          CRON_SECRET: ${{ secrets.CRON_SECRET }}
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: |
+          if [ -z "$CRON_SECRET" ] || [ -z "$SITE_URL" ]; then
+            echo "::notice::CRON_SECRET or SITE_URL is not set yet; skipping."
+            exit 0
+          fi
+          curl --fail-with-body --silent --show-error --max-time 320 --retry 2 --retry-delay 30 \
+            -H "Authorization: Bearer $CRON_SECRET" "$SITE_URL/api/cron/hourly"

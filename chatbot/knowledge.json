@@ -1,0 +1,3035 @@
+[
+  {
+    "id": "about-institute",
+    "category": "about",
+    "title": "What is IMTA AI Institute",
+    "url": "/about",
+    "questions": [
+      "What is IMTA AI Institute?",
+      "Tell me about your institute",
+      "What do you do?",
+      "What services do you offer?",
+      "IMTA kya hai?",
+      "Aap log kya karte hain?",
+      "Institute ke baare mein batayein",
+      "آئی ایم ٹی اے اے آئی انسٹیٹیوٹ کیا ہے؟"
+    ],
+    "text": "IMTA AI Institute: Practical AI skills for your career, your studies and your daily life. Hands-on AI courses taught live by people who build AI for real clients. Learn to use AI at work, ace AI-era job interviews, study smarter and stay safe from AI scams. It offers 10 live online courses for individuals, the AI & Tech Foundations for Students program, and private AI for Business training for companies.",
+    "live": false
+  },
+  {
+    "id": "about-imta",
+    "category": "about",
+    "title": "IMTA, the parent company",
+    "url": "/about",
+    "questions": [
+      "Who is behind IMTA AI Institute?",
+      "What is IMTA company?",
+      "Is this a real company?",
+      "Is IMTA AI Institute legit or a scam?",
+      "Peeche kaun si company hai?",
+      "Kya yeh asli institute hai ya fraud?",
+      "Can I trust you?",
+      "Bharosa kaise karun?"
+    ],
+    "text": "IMTA AI Institute is the training arm of IMTA, an AI solutions company with teams in Pakistan, Saudi Arabia and the United States. Our instructors build AI systems for real clients, so you learn what works in practice, not theory. IMTA's website: https://imta.io",
+    "live": false
+  },
+  {
+    "id": "about-founder",
+    "category": "about",
+    "title": "Founder",
+    "url": "/about",
+    "questions": [
+      "Who is the founder?",
+      "Who is the CEO of IMTA?",
+      "Who is Ayyan Ali Siddiqui?",
+      "Founder kaun hai?",
+      "Owner kaun hai?",
+      "بانی کون ہے؟"
+    ],
+    "text": "Ayyan Ali Siddiqui is Founder & CEO, IMTA. AI practitioner and speaker. Ayyan has spoken at LEAP in Riyadh, discussed AI on national television in Pakistan, and led AI workshops for organizations.",
+    "live": false
+  },
+  {
+    "id": "about-instructors",
+    "category": "about",
+    "title": "Instructors",
+    "url": "/about",
+    "questions": [
+      "Who teaches the courses?",
+      "Who are the instructors?",
+      "Are teachers experienced?",
+      "Teacher kaun hai?",
+      "Kaun parhata hai?",
+      "Instructor ka experience kya hai?"
+    ],
+    "text": "Courses are taught live by people who build AI systems for real clients, so you learn what works in practice. Individual instructor names and profiles are not published on the website yet. For this, email institute@imta.io.",
+    "live": false
+  },
+  {
+    "id": "about-location",
+    "category": "about",
+    "title": "Location and campus",
+    "url": "/about",
+    "questions": [
+      "Where are you located?",
+      "Do you have a campus?",
+      "What is your office address?",
+      "Are there in-person classes?",
+      "Physical classes hoti hain?",
+      "Office kahan hai?",
+      "Karachi ya Lahore mein campus hai?",
+      "Address kya hai?"
+    ],
+    "text": "IMTA has teams in Pakistan, Saudi Arabia, USA. All individual courses are live online, so you can join from anywhere. Company training can be online or on-site. A street address is not published on the website.",
+    "live": false
+  },
+  {
+    "id": "about-why-ai",
+    "category": "about",
+    "title": "Why learn AI now",
+    "url": "/",
+    "questions": [
+      "Why should I learn AI?",
+      "Will AI replace my job?",
+      "Why not just watch YouTube tutorials?",
+      "Can't I learn AI for free?",
+      "AI kyun seekhna chahiye?",
+      "Kya AI meri job le lega?",
+      "YouTube se kyun na seekh lun?"
+    ],
+    "text": "The work is changing: Learn to cut hours of routine work, such as reports, emails, analysis and research, down to minutes with the right AI workflow. Hiring is changing: Walk into interviews ready to talk about AI, with a real AI workflow from your own role to show. Tutorials aren't enough: Random videos teach tools. This program teaches you to apply AI to your actual job, with live guidance and feedback.",
+    "live": false
+  },
+  {
+    "id": "about-why-us",
+    "category": "about",
+    "title": "What makes IMTA AI Institute different",
+    "url": "/",
+    "questions": [
+      "Why choose IMTA?",
+      "How are you different from other institutes?",
+      "What makes your courses special?",
+      "Aap ka course kyun lun?",
+      "Doosron se kya farq hai?"
+    ],
+    "text": "Every course is live, practical and built around real tasks, in small online classes, taught by people who build AI for real clients. You work on your own tasks and get live guidance and feedback. No coding is needed to start.",
+    "live": false
+  },
+  {
+    "id": "about-reviews",
+    "category": "about",
+    "title": "Reviews and results",
+    "url": "/",
+    "questions": [
+      "Do you have reviews or testimonials?",
+      "Any success stories?",
+      "What do past students say?",
+      "Students ke reviews dikhayein",
+      "Kisi ka result hai?",
+      "Which companies have you trained?"
+    ],
+    "text": "The website does not publish student reviews or client case studies yet. IMTA AI Institute does not promise a specific result. You can look at the full curriculum and free examples first: /flagship#curriculum and /explore.",
+    "live": false
+  },
+  {
+    "id": "support-contact",
+    "category": "support",
+    "title": "Contact",
+    "url": "/about",
+    "questions": [
+      "How can I contact you?",
+      "What is your email?",
+      "Do you have a phone number?",
+      "WhatsApp number?",
+      "Can I talk to a person?",
+      "I want to speak to a human",
+      "Rabta kaise karun?",
+      "Number de dein",
+      "Kisi se baat karni hai",
+      "رابطہ کیسے کریں؟"
+    ],
+    "text": "Email institute@imta.io. Facebook and Instagram: Facebook https://www.facebook.com/profile.php?id=61596705149869 , Instagram https://www.instagram.com/imtaaiinstitute/. The website does not publish a phone or WhatsApp number. Students who apply get messages by email and, once it is set up, WhatsApp.",
+    "live": false
+  },
+  {
+    "id": "support-social",
+    "category": "support",
+    "title": "Social media",
+    "url": "/",
+    "questions": [
+      "Are you on Instagram?",
+      "Facebook page link",
+      "Social media links",
+      "Are you on LinkedIn or YouTube?",
+      "Instagram ka link dein"
+    ],
+    "text": "Facebook: https://www.facebook.com/profile.php?id=61596705149869 Instagram: https://www.instagram.com/imtaaiinstitute/",
+    "live": false
+  },
+  {
+    "id": "learn-no-code",
+    "category": "learning",
+    "title": "Coding and technical skills",
+    "url": "/faq",
+    "questions": [
+      "Do I need coding?",
+      "Do I need a technical background?",
+      "I'm not from IT, can I join?",
+      "Do I need programming skills?",
+      "Coding aani chahiye?",
+      "Kya non-technical log kar sakte hain?",
+      "Mujhe computer zyada nahi aata",
+      "کیا کوڈنگ ضروری ہے؟"
+    ],
+    "text": "No coding or technical skills are needed to start. AI for Professionals is built for non-technical professionals: if you can use email and a spreadsheet, you can do it. The one Intermediate course is AI Automation & Agents, and it uses no-code tools.",
+    "live": false
+  },
+  {
+    "id": "learn-requirements",
+    "category": "learning",
+    "title": "Requirements to join",
+    "url": "/faq",
+    "questions": [
+      "What are the requirements?",
+      "Who can apply?",
+      "Is there an age limit?",
+      "Do I need a laptop?",
+      "Can I join from my phone?",
+      "Do I need a degree?",
+      "Eligibility kya hai?",
+      "Laptop zaroori hai?",
+      "Umar ki had hai?",
+      "Mobile se kar sakta hun?"
+    ],
+    "text": "No coding is needed. Courses list a level: Beginner, All levels, Beginner to intermediate, or Intermediate (AI Automation & Agents). The students program needs proof that you are a student. The website does not set a degree or laptop requirement; live online classes need an internet connection, and you are told what to set up before Week 1.",
+    "live": false
+  },
+  {
+    "id": "learn-missed-session",
+    "category": "learning",
+    "title": "Missed sessions and recordings",
+    "url": "/faq",
+    "questions": [
+      "What if I miss a session?",
+      "Are classes recorded?",
+      "Will I get recordings?",
+      "Can I watch later?",
+      "Class miss ho jaye to?",
+      "Recording milegi?",
+      "Kya recorded lectures hain?",
+      "ریکارڈنگ ملے گی؟"
+    ],
+    "text": "Every session is recorded, and you can bring questions to the next live class. Recordings are for enrolled participants' own learning and must not be shared. The certificate needs attendance of at least 75% of the live sessions, so recordings do not replace attending.",
+    "live": false
+  },
+  {
+    "id": "learn-live-or-recorded",
+    "category": "learning",
+    "title": "Live or self-paced",
+    "url": "/faq",
+    "questions": [
+      "Are classes live or recorded?",
+      "Is it self-paced?",
+      "Are classes online?",
+      "How are classes delivered?",
+      "Zoom par class hoti hai?",
+      "Online hai ya physical?",
+      "Live class hogi?"
+    ],
+    "text": "Courses are live and online in small, hands-on classes. They are not self-paced recorded courses, but sessions are recorded for enrolled participants.",
+    "live": false
+  },
+  {
+    "id": "learn-tools",
+    "category": "learning",
+    "title": "AI tools and extra costs",
+    "url": "/faq",
+    "questions": [
+      "Which AI tools will I need?",
+      "Do I need ChatGPT Plus?",
+      "Do I have to pay for tools?",
+      "Which tools will I learn?",
+      "Kaun se tools chahiye?",
+      "ChatGPT ka paid version lena hoga?",
+      "Koi extra kharcha hai?"
+    ],
+    "text": "Most chat-assistant exercises work on the free versions of popular AI tools. Some automation exercises may need a paid or trial plan of Zapier or Make; n8n can be self-hosted for free. You are told exactly what to set up before Week 1. Tools used include ChatGPT, Claude, Gemini, Copilot, Perplexity, Excel, Google Sheets, Zapier, Make and n8n, depending on the course.",
+    "live": false
+  },
+  {
+    "id": "learn-homework",
+    "category": "learning",
+    "title": "Hands-on work and the capstone",
+    "url": "/flagship",
+    "questions": [
+      "What is the capstone project?",
+      "Is there a project?",
+      "Is there homework or an exam?",
+      "Practical work hota hai?",
+      "Final project kya hai?",
+      "Assignment milegi?"
+    ],
+    "text": "Every session is hands-on and you bring your actual work tasks. AI for Professionals ends with a capstone: you design an AI workflow for your own role (session 10) and present it on demo day (session 12).",
+    "live": false
+  },
+  {
+    "id": "learn-job-guarantee",
+    "category": "learning",
+    "title": "Jobs and guaranteed results",
+    "url": "/terms",
+    "questions": [
+      "Will I get a job after the course?",
+      "Do you guarantee a job?",
+      "Do you offer internships or placement?",
+      "Job milegi?",
+      "Job guarantee hai?",
+      "Placement dete hain?",
+      "Kitna kamaunga?"
+    ],
+    "text": "IMTA AI Institute cannot guarantee a job offer, interview outcome, promotion or business result. AI for Professionals includes AI interview preparation and mock interviews, and AI for Job Seekers focuses on interviews, resume and LinkedIn.",
+    "live": false
+  },
+  {
+    "id": "learn-language",
+    "category": "learning",
+    "title": "Language of classes",
+    "url": "/faq",
+    "questions": [
+      "What language are classes in?",
+      "Are classes in Urdu or English?",
+      "Kya class Urdu mein hogi?",
+      "Arabic mein class hai?",
+      "Zuban kaun si hai?",
+      "کلاس کس زبان میں ہوگی؟"
+    ],
+    "text": "The language of instruction has not been announced on the website yet. For this, email institute@imta.io.",
+    "live": false
+  },
+  {
+    "id": "learn-class-size",
+    "category": "learning",
+    "title": "Class size and seats",
+    "url": "/flagship",
+    "questions": [
+      "How many students in a class?",
+      "How many seats are left?",
+      "Is there a seat limit?",
+      "Seats kitni hain?",
+      "Class mein kitne log hote hain?",
+      "Is the program full?"
+    ],
+    "text": "Classes are small so every participant gets hands-on attention. The number of seats is not published. If a program is full when you apply, you go on the waitlist and should not pay until you are contacted.",
+    "live": false
+  },
+  {
+    "id": "learn-after-course",
+    "category": "learning",
+    "title": "What you keep after the course",
+    "url": "/flagship",
+    "questions": [
+      "What do I get?",
+      "Do I get lifetime access?",
+      "Will I get notes and templates?",
+      "Kya kya milega?",
+      "Course ke baad material milega?",
+      "How long do I have access?"
+    ],
+    "text": "AI for Professionals includes: 24 hours of live, hands-on sessions with recordings; A prompt library and templates for everyday work; Help applying AI to your own job tasks; AI interview preparation and mock interviews; An IMTA AI Institute certificate of completion. Materials are for your own learning and work; you may not resell or publish them. How long recordings stay available is not stated on the website.",
+    "live": false
+  },
+  {
+    "id": "certificate-rules",
+    "category": "certificate",
+    "title": "How to earn the certificate",
+    "url": "/faq",
+    "questions": [
+      "Do I get a certificate?",
+      "How do I earn the certificate?",
+      "What attendance do I need?",
+      "Can my certificate be verified?",
+      "Can I add it to LinkedIn?",
+      "Certificate milega?",
+      "Certificate kaise milega?",
+      "Kitni attendance chahiye?",
+      "سرٹیفکیٹ ملے گا؟"
+    ],
+    "text": "Attend at least 75% of the live sessions and submit your capstone. Your certificate carries your name, a unique ID and a link anyone can use to verify it, and you can add it to LinkedIn.",
+    "live": false
+  },
+  {
+    "id": "certificate-recognition",
+    "category": "certificate",
+    "title": "Certificate recognition",
+    "url": "/faq",
+    "questions": [
+      "Is the certificate accredited?",
+      "Is it HEC recognized?",
+      "Is it internationally recognized?",
+      "Can I see a sample certificate?",
+      "Certificate ki value hai?",
+      "HEC se manzoor hai?"
+    ],
+    "text": "It is an IMTA AI Institute certificate of completion, with your name, a unique ID and a link anyone can use to verify it. The website does not claim accreditation by a university, HEC or another body, and no sample is published yet. For this, email institute@imta.io.",
+    "live": false
+  },
+  {
+    "id": "certificate-name",
+    "category": "certificate",
+    "title": "Name on the certificate",
+    "url": "/apply",
+    "questions": [
+      "What name goes on my certificate?",
+      "Can I change my name on the certificate?",
+      "Naam ghalat likh diya",
+      "I misspelled my name"
+    ],
+    "text": "The full name you enter in the application is printed on your certificate, so write it as it should appear. To correct it, email institute@imta.io with your application reference.",
+    "live": false
+  },
+  {
+    "id": "pricing-refund",
+    "category": "pricing",
+    "title": "Refunds",
+    "url": "/terms",
+    "questions": [
+      "What is your refund policy?",
+      "Can I get my money back?",
+      "Can I cancel?",
+      "Refund milega?",
+      "Paise wapas honge?",
+      "Cancel karna hai",
+      "I want a refund",
+      "رقم واپس ملے گی؟"
+    ],
+    "text": "The refund policy has not been published on the website yet, so please ask before you pay: institute@imta.io.",
+    "live": false
+  },
+  {
+    "id": "pricing-instalments",
+    "category": "pricing",
+    "title": "Instalments",
+    "url": "/faq",
+    "questions": [
+      "Can I pay in instalments?",
+      "Is there a payment plan?",
+      "Qiston mein de sakta hun?",
+      "Installment ki sahulat hai?",
+      "Half payment now, half later?",
+      "قسطوں میں ادائیگی ہو سکتی ہے؟"
+    ],
+    "text": "No instalment plan is published on the website. Ask before you apply: institute@imta.io.",
+    "live": false
+  },
+  {
+    "id": "pricing-codes",
+    "category": "pricing",
+    "title": "Group and referral codes",
+    "url": "/apply",
+    "questions": [
+      "Do you have a discount code?",
+      "I have a promo code",
+      "Where do I enter my referral code?",
+      "Can I get a discount?",
+      "Discount milega?",
+      "Kuch kam karein",
+      "Referral code kahan lagana hai?",
+      "My code is not working"
+    ],
+    "text": "If you have a group or referral code, enter it in the application form: your price updates if the code is valid for your program. Codes can only lower the price. The chatbot cannot give out codes.",
+    "live": false
+  },
+  {
+    "id": "pricing-group",
+    "category": "pricing",
+    "title": "Group and company pricing",
+    "url": "/for-teams",
+    "questions": [
+      "Do you offer group pricing?",
+      "Is there a corporate discount?",
+      "We are 5 friends, is there a group discount?",
+      "Group discount hai?",
+      "Company ke liye price kya hai?",
+      "How much is team training?"
+    ],
+    "text": "Groups and companies can enroll together or book a private program. Ask for a quote at /for-teams#inquiry.",
+    "live": false
+  },
+  {
+    "id": "pricing-hidden-costs",
+    "category": "pricing",
+    "title": "Free trial and free content",
+    "url": "/explore",
+    "questions": [
+      "Is there a free trial?",
+      "Is there a free course?",
+      "Can I attend a demo class?",
+      "Free class hai?",
+      "Demo class milegi?",
+      "Muft course hai?"
+    ],
+    "text": "There is no free trial published. Free, no sign-up examples of using AI and a 4-question course finder are on /explore.",
+    "live": false
+  },
+  {
+    "id": "apply-how",
+    "category": "apply",
+    "title": "How to apply",
+    "url": "/apply",
+    "questions": [
+      "How do I apply?",
+      "How do I enroll?",
+      "How can I register?",
+      "How to join the course?",
+      "Admission kaise lun?",
+      "Apply kaise karun?",
+      "Register kaise karna hai?",
+      "Daakhla kaise hoga?",
+      "داخلہ کیسے لیں؟"
+    ],
+    "text": "Go to /apply, choose AI for Professionals or AI & Tech Foundations for Students, fill in your details, check the price, accept the Terms and Privacy Policy and submit. You get a reference and a payment page straight away. Other courses: open the course page and join the waitlist or apply there.",
+    "live": false
+  },
+  {
+    "id": "apply-details",
+    "category": "apply",
+    "title": "What the application asks for",
+    "url": "/apply",
+    "questions": [
+      "What information do I need to apply?",
+      "What documents do I need?",
+      "Why do you need my WhatsApp number?",
+      "Apply karne ke liye kya chahiye?",
+      "Kaun se documents chahiye?",
+      "Do I need CNIC?"
+    ],
+    "text": "Full name (printed on the certificate), email, WhatsApp number and country. Professionals also choose what best describes them, and may add a role or company. Students add their university and, without a university email, a student ID. Optional: a group or referral code and how you heard about us.",
+    "live": false
+  },
+  {
+    "id": "apply-after",
+    "category": "apply",
+    "title": "What happens after applying",
+    "url": "/apply",
+    "questions": [
+      "What happens after I apply?",
+      "When is my seat confirmed?",
+      "How long is my seat held?",
+      "Apply karne ke baad kya hoga?",
+      "Seat kab confirm hogi?",
+      "Seat kitni der hold hogi?",
+      "When do I have to pay?"
+    ],
+    "text": "You get a reference and a payment page. After payment is verified, your seat is confirmed and you get a private welcome page link with class links, schedule and setup steps. An unpaid seat is held for 72 hours, with two reminders before the hold ends. After that the application expires and is deleted.",
+    "live": true
+  },
+  {
+    "id": "apply-expired",
+    "category": "apply",
+    "title": "Seat hold ended",
+    "url": "/apply",
+    "questions": [
+      "My seat expired",
+      "I missed the payment deadline",
+      "Payment ka time nikal gaya",
+      "Can I still pay after the hold ended?"
+    ],
+    "text": "If your seat hold has ended you can still pay from your payment page. Your seat is confirmed if one is available.",
+    "live": false
+  },
+  {
+    "id": "apply-status",
+    "category": "support",
+    "title": "Checking an application",
+    "url": "/apply",
+    "questions": [
+      "What is the status of my application?",
+      "Is my payment confirmed?",
+      "Check my application",
+      "I have not received a reply",
+      "Meri application ka kya hua?",
+      "Meri payment confirm hui?",
+      "Where is my confirmation?",
+      "I paid but got no answer"
+    ],
+    "text": "The chatbot cannot see applications or payments. Open the payment page link you were sent, or email institute@imta.io with your reference. Never post your reference link, student ID or payment screenshot in chat.",
+    "live": false
+  },
+  {
+    "id": "apply-lost-link",
+    "category": "support",
+    "title": "Lost payment or welcome link",
+    "url": "/apply",
+    "questions": [
+      "I lost my payment link",
+      "I can't find my welcome page",
+      "Link nahi mil raha",
+      "Link gum ho gaya",
+      "Resend my link",
+      "Zoom link kahan hai?"
+    ],
+    "text": "Applying again with the same email or WhatsApp number can bring back an unfinished application's payment page. For a lost welcome link, email institute@imta.io with your reference. Keep these links private.",
+    "live": false
+  },
+  {
+    "id": "apply-duplicate",
+    "category": "apply",
+    "title": "Applying twice",
+    "url": "/apply",
+    "questions": [
+      "Can I apply twice?",
+      "It says I've already applied",
+      "Do baar apply ho gaya",
+      "Can I apply for two programs?",
+      "Already applied ka message aa raha hai"
+    ],
+    "text": "One application per program for the same email or WhatsApp number. Applying again takes you back to your open application, or tells you that you have already applied.",
+    "live": false
+  },
+  {
+    "id": "apply-waitlist",
+    "category": "apply",
+    "title": "Waitlist",
+    "url": "/courses",
+    "questions": [
+      "What is the waitlist?",
+      "How do I join the waitlist?",
+      "I'm on the waitlist, what now?",
+      "Waitlist kya hai?",
+      "Should I pay while on the waitlist?",
+      "Program full hai to?"
+    ],
+    "text": "Courses without a start date use a waitlist: join on the course page and the team contacts you when dates are set. If an enrolment program is full you are also placed on a waitlist. Please do not pay while on a waitlist. A waitlist place does not guarantee a seat.",
+    "live": false
+  },
+  {
+    "id": "apply-response-time",
+    "category": "support",
+    "title": "Reply times",
+    "url": "/apply",
+    "questions": [
+      "How long until you reply?",
+      "When will you contact me?",
+      "Kitni der mein jawab aayega?",
+      "Payment verify hone mein kitna time lagta hai?",
+      "How long does approval take?"
+    ],
+    "text": "Course applications and waitlist forms and team training requests: within one business day. Payment proof: verified within 12 hours. Scholarship requests: reviewed within 48 hours.",
+    "live": false
+  },
+  {
+    "id": "apply-change",
+    "category": "support",
+    "title": "Changing or cancelling an application",
+    "url": "/apply",
+    "questions": [
+      "I want to change my course",
+      "How do I update my details?",
+      "I entered the wrong email",
+      "Application cancel karni hai",
+      "Email ghalat likh di",
+      "Can I transfer my seat to a friend?"
+    ],
+    "text": "Email institute@imta.io with your reference to correct your details, change program or cancel.",
+    "live": false
+  },
+  {
+    "id": "apply-rejected",
+    "category": "support",
+    "title": "Application not confirmed",
+    "url": "/apply",
+    "questions": [
+      "Why was my application rejected?",
+      "My payment was rejected",
+      "Application reject kyun hui?",
+      "You asked me for more information",
+      "Info needed ka message aaya hai"
+    ],
+    "text": "The message you received gives the reason. If you think it is a mistake, reply to it or email institute@imta.io with your reference.",
+    "live": false
+  },
+  {
+    "id": "apply-form-error",
+    "category": "support",
+    "title": "Form problems",
+    "url": "/apply",
+    "questions": [
+      "The form is not working",
+      "I can't submit the application",
+      "Too many attempts error",
+      "Form submit nahi ho raha",
+      "Website error de rahi hai"
+    ],
+    "text": "Check the highlighted fields and your connection. If it says too many attempts, wait a while. If the page is old, refresh it. Still stuck: email institute@imta.io.",
+    "live": false
+  },
+  {
+    "id": "students-proof",
+    "category": "apply",
+    "title": "Student proof for the students program",
+    "url": "/apply?program=students",
+    "questions": [
+      "Do I need a student ID?",
+      "I don't have a university email",
+      "Student card zaroori hai?",
+      "Gmail se apply kar sakta hun?",
+      "How do I prove I'm a student?",
+      "Student ID ka format kya hai?"
+    ],
+    "text": "A university email ending in .edu.pk or .edu needs no student ID. With any other email, upload your student ID: JPG, PNG or PDF, up to 5 MB. Only admissions staff can see it.",
+    "live": true
+  },
+  {
+    "id": "students-university",
+    "category": "apply",
+    "title": "Which universities are accepted",
+    "url": "/apply?program=students",
+    "questions": [
+      "My university is not in the list",
+      "Which universities are accepted?",
+      "Meri university list mein nahi hai",
+      "Can school or college students apply?"
+    ],
+    "text": "The form suggests universities, but you can type any university.",
+    "live": false
+  },
+  {
+    "id": "scholarship",
+    "category": "scholarship",
+    "title": "Scholarship",
+    "url": "/apply?program=students",
+    "questions": [
+      "Do you offer scholarships?",
+      "Is there financial aid?",
+      "I can't afford the fee",
+      "Scholarship for orphans",
+      "Scholarship hai?",
+      "Main yateem hun, fee maaf ho sakti hai?",
+      "Fees afford nahi kar sakta",
+      "اسکالرشپ ہے؟"
+    ],
+    "text": "The AI & Tech Foundations for Students application has a scholarship request for applicants in Pakistan who are orphans and cannot afford the fee. Tick the option in the form and give a reference for verification (a university office, orphanage or NGO, with a phone number or email). Requests are private, seen only by admissions staff, and reviewed within 48 hours. No payment is needed to request it. No other scholarship is published.",
+    "live": false
+  },
+  {
+    "id": "payment-methods",
+    "category": "payment",
+    "title": "Payment methods",
+    "url": "/apply",
+    "questions": [
+      "How can I pay?",
+      "What payment methods do you accept?",
+      "Can I pay with JazzCash?",
+      "Can I pay by Easypaisa?",
+      "Do you accept credit cards?",
+      "Is PayPal accepted?",
+      "Payment kaise karun?",
+      "Fees kaise jama karun?",
+      "ادائیگی کیسے کریں؟"
+    ],
+    "text": "Bank transfer, JazzCash or Easypaisa (Pakistan); Debit or credit card (international). The currency depends on the country you choose: PKR in Pakistan, SAR in Saudi Arabia where a SAR price exists, otherwise USD. Card payments are processed by Stripe.",
+    "live": false
+  },
+  {
+    "id": "payment-pakistan",
+    "category": "payment",
+    "title": "Paying from Pakistan",
+    "url": "/apply",
+    "questions": [
+      "How do I pay from Pakistan?",
+      "What is the bank account number?",
+      "JazzCash number kya hai?",
+      "Easypaisa account dein",
+      "Account number bhejein",
+      "Bank transfer ka tareeqa",
+      "IBAN kya hai?"
+    ],
+    "text": "Choose bank transfer, JazzCash or Easypaisa in the form. After you apply, your payment page shows the account. Pay the exact amount, use your reference as the payment reference, and upload the screenshot on that page. It is verified within 12 hours.",
+    "live": false
+  },
+  {
+    "id": "payment-international",
+    "category": "payment",
+    "title": "Paying from outside Pakistan",
+    "url": "/apply",
+    "questions": [
+      "How do I pay from Saudi Arabia?",
+      "How do I pay from the USA or UAE?",
+      "Card payment kaise hogi?",
+      "Is card payment secure?",
+      "International students kaise pay karein?",
+      "My card was declined",
+      "Bahar mulk se payment kaise karein?"
+    ],
+    "text": "Applicants outside Pakistan pay by debit or credit card through Stripe after applying. Confirmation is usually automatic and can take a minute; refresh your payment page.",
+    "live": false
+  },
+  {
+    "id": "payment-screenshot",
+    "category": "payment",
+    "title": "Uploading the payment screenshot",
+    "url": "/apply",
+    "questions": [
+      "How do I upload my payment screenshot?",
+      "Where do I send the receipt?",
+      "Screenshot upload nahi ho raha",
+      "What file types can I upload?",
+      "Receipt kahan bhejun?",
+      "Payment proof kaise dun?"
+    ],
+    "text": "Upload on your own payment page: JPG, PNG, HEIC or PDF, 8 MB each or smaller. Make sure the amount, transaction ID, date and receiver are readable. Do not send it in this chat.",
+    "live": false
+  },
+  {
+    "id": "payment-safety",
+    "category": "payment",
+    "title": "Paying safely",
+    "url": "/apply",
+    "questions": [
+      "Someone asked me to pay to another account",
+      "Is this account really yours?",
+      "How do I avoid payment scams?",
+      "Kisi ne alag number par paise mange",
+      "Is it safe to pay?",
+      "Can I give you my card number?"
+    ],
+    "text": "Only pay to an account shown on your payment page or sent by IMTA AI Institute. The chatbot never gives account numbers or asks for card details, PINs or one-time codes. If something looks wrong, email institute@imta.io first.",
+    "live": false
+  },
+  {
+    "id": "payment-wrong-amount",
+    "category": "payment",
+    "title": "Wrong amount or payment problem",
+    "url": "/apply",
+    "questions": [
+      "I sent the wrong amount",
+      "I paid twice",
+      "Ghalat amount bhej di",
+      "Do baar payment ho gayi",
+      "I paid to the wrong account",
+      "Charged but not confirmed"
+    ],
+    "text": "Do not pay again. Upload the proof you have on your payment page, or email institute@imta.io with your reference. A person checks every screenshot payment.",
+    "live": false
+  },
+  {
+    "id": "payment-ai-check",
+    "category": "privacy",
+    "title": "How payment screenshots are checked",
+    "url": "/privacy",
+    "questions": [
+      "Who sees my payment screenshot?",
+      "Does AI check my payment?",
+      "Is my student ID shared with AI?",
+      "Meri payment kaun check karta hai?"
+    ],
+    "text": "Only the payment screenshot is sent to an AI provider (OpenAI) to read it, without your application details. A person makes the decision. Student IDs are never sent to AI.",
+    "live": false
+  },
+  {
+    "id": "welcome-page",
+    "category": "support",
+    "title": "Welcome page and class links",
+    "url": "/apply",
+    "questions": [
+      "How do I join my class?",
+      "Where is the Zoom link?",
+      "How do I add classes to my calendar?",
+      "Class kaise join karun?",
+      "Class ka link kab milega?",
+      "Where is my schedule?"
+    ],
+    "text": "Once your seat is confirmed you get a private welcome page: Zoom link, what to do before the first class, schedule, and a button to add all sessions to your calendar. Links can change, so use that page. Times are shown in Pakistan time. Keep the link private.",
+    "live": false
+  },
+  {
+    "id": "teams-overview",
+    "category": "teams",
+    "title": "AI for Business training",
+    "url": "/for-teams",
+    "questions": [
+      "Do you train companies?",
+      "Corporate AI training",
+      "Can you train my team?",
+      "AI for Business kya hai?",
+      "Company ke liye training hai?",
+      "Do you offer workshops for leaders?",
+      "On-site training?",
+      "Meri team ko train kar sakte hain?"
+    ],
+    "text": "Private programs and workshops built around your company's tools, data policies and daily work, from one-day leadership workshops to multi-week team programs. Delivered online or on-site. Leadership AI workshops: AI strategy and adoption for decision-makers. Team upskilling programs: Role-specific training for every department. AI adoption support: Training, then IMTA builds the AI systems your team needs.",
+    "live": false
+  },
+  {
+    "id": "teams-quote",
+    "category": "teams",
+    "title": "Team training quote",
+    "url": "/for-teams#inquiry",
+    "questions": [
+      "How much does corporate training cost?",
+      "How do I request a quote?",
+      "Team training form",
+      "Quotation chahiye",
+      "Corporate training ki fees?",
+      "Is there a minimum team size?"
+    ],
+    "text": "Team training is quoted for your company; no fixed price is published. Fill in the form at /for-teams#inquiry: company name, work email, team size (1-10, 11-50, 51-200, 200+), online or on-site, country, timeline and optional notes. The team replies within one business day.",
+    "live": false
+  },
+  {
+    "id": "teams-custom",
+    "category": "teams",
+    "title": "Custom programs and building AI systems",
+    "url": "/for-teams",
+    "questions": [
+      "Can you customize the training?",
+      "Can you build AI systems for us?",
+      "Do you build chatbots or automations for companies?",
+      "Hamari company ke liye custom program?",
+      "Can you build AI agents for my business?"
+    ],
+    "text": "Private programs are built around your company's tools, data policies and daily work, from one-day leadership workshops to multi-week team programs. With AI adoption support, IMTA trains your team and then builds the AI systems it needs.",
+    "live": false
+  },
+  {
+    "id": "teams-vs-individual",
+    "category": "teams",
+    "title": "Individual course or team training",
+    "url": "/for-teams",
+    "questions": [
+      "What is the difference between AI for Business and AI for Business Leaders?",
+      "Should my company take a course or team training?",
+      "Manager ke liye kaun sa course?"
+    ],
+    "text": "The courses in the catalog are for individuals. A manager learning alone can look at AI for Business Leaders (a 1-day workshop). To train several people at a company, use private AI for Business training.",
+    "live": false
+  },
+  {
+    "id": "explore-page",
+    "category": "explore",
+    "title": "Explore AI page",
+    "url": "/explore",
+    "questions": [
+      "What is Explore AI?",
+      "Can I try AI examples for free?",
+      "Show me what AI can do",
+      "AI ke examples dikhayein",
+      "What can I do with AI?"
+    ],
+    "text": "Free, beginner-friendly examples of how students, job seekers and professionals use AI, an automation demo and a course finder. No sign-up needed. The examples are pre-written by the team, not live AI.",
+    "live": false
+  },
+  {
+    "id": "explore-finder",
+    "category": "explore",
+    "title": "Course finder",
+    "url": "/explore#course-finder",
+    "questions": [
+      "Help me choose a course",
+      "Which course is right for me?",
+      "I don't know which course to take",
+      "Mere liye kaun sa course sahi hai?",
+      "Kaun sa course karun?",
+      "Recommend a course",
+      "مجھے کون سا کورس کرنا چاہیے؟"
+    ],
+    "text": "Answer four questions (who you are, your goals, your AI experience, your area of interest) and get one to three suggested courses. No email or sign-up.",
+    "live": false
+  },
+  {
+    "id": "explore-responsible",
+    "category": "explore",
+    "title": "Using AI responsibly",
+    "url": "/explore",
+    "questions": [
+      "How do I use AI responsibly?",
+      "Is using AI cheating?",
+      "Can AI be wrong?",
+      "Is it safe to paste company data into ChatGPT?",
+      "AI ka sahi istemal kaise karein?",
+      "Kya AI use karna cheating hai?"
+    ],
+    "text": "Verify before you trust: AI can sound confident and still be wrong, or invent sources. Check facts against reliable, original sources. Follow the rules where you are: Read your school's academic integrity policy and your employer's AI policy. When in doubt, ask first. Protect personal and confidential data: Don't paste private, customer or company information into AI tools that aren't approved for it. Do your own thinking — and be open about AI use: Use AI to learn and draft, not to replace your work. Disclose how you used it whenever you're asked to.",
+    "live": false
+  },
+  {
+    "id": "privacy-data",
+    "category": "privacy",
+    "title": "What happens to your data",
+    "url": "/privacy",
+    "questions": [
+      "Is my data safe?",
+      "What data do you collect?",
+      "Do you sell my data?",
+      "Do you use cookies?",
+      "Mera data mehfooz hai?",
+      "Privacy policy kya hai?"
+    ],
+    "text": "Uploaded files are private, limited to our server and authorized IMTA staff. Personal information is not sold or used for advertising. No analytics, advertising or tracking cookies are used. Details: /privacy.",
+    "live": false
+  },
+  {
+    "id": "privacy-chat",
+    "category": "privacy",
+    "title": "About this chat",
+    "url": "/privacy",
+    "questions": [
+      "Are you a human or a bot?",
+      "Is this chat saved?",
+      "Who reads my messages here?",
+      "Are you ChatGPT?",
+      "Kya aap robot hain?",
+      "Yeh chat kaun parhta hai?"
+    ],
+    "text": "This is an AI assistant, not a person. Messages are sent to OpenAI to write the replies, and IMTA does not keep the conversation. It can be wrong, so check important details on the page or by email: institute@imta.io. Do not share personal or payment details here.",
+    "live": false
+  },
+  {
+    "id": "privacy-delete",
+    "category": "privacy",
+    "title": "See, correct or delete your data",
+    "url": "/privacy",
+    "questions": [
+      "Delete my data",
+      "How do I unsubscribe?",
+      "Stop sending me messages",
+      "Mera data delete karein",
+      "Remove me from WhatsApp messages"
+    ],
+    "text": "Email institute@imta.io from the address you used to ask to see, correct or delete your information, or to stop being contacted.",
+    "live": false
+  },
+  {
+    "id": "terms-materials",
+    "category": "privacy",
+    "title": "Recordings and materials rules",
+    "url": "/terms",
+    "questions": [
+      "Can I share the recordings?",
+      "Can I share my account or class link?",
+      "Can I resell the material?",
+      "Recording dost ko de sakta hun?",
+      "Terms and conditions"
+    ],
+    "text": "Recordings are for your own learning; do not share or redistribute them. You may use course materials for your own learning and work, but not resell or publish them as your own course.",
+    "live": false
+  },
+  {
+    "id": "catalog-all",
+    "category": "courses",
+    "title": "All courses",
+    "url": "/courses",
+    "text": "10 courses for individuals: AI for Professionals (4 weeks · 12 live sessions · Beginner to intermediate); AI for Job Seekers: Interview Prep (2 weeks · 6 live sessions · All levels); AI for Students (3 weeks · 6 live sessions · Beginner); AI in Daily Life (1 weekend workshop · No experience needed); Prompt Engineering (2 weeks · 6 live sessions · All levels); AI Security & Safety (2 weeks · 6 live sessions · All levels); AI Automation & Agents (3 weeks · 9 live sessions · Intermediate); AI for Data Analysis (3 weeks · 9 live sessions · Beginner to intermediate); AI for Marketing & Content (2 weeks · 6 live sessions · All levels); AI for Business Leaders (1-day workshop · For managers and executives). Plus the AI & Tech Foundations for Students program, which has no catalog page and is applied for at /apply?program=students.",
+    "questions": [
+      "What courses do you offer?",
+      "List all courses",
+      "Show me your courses",
+      "Kaun kaun se courses hain?",
+      "Courses ki list dein",
+      "How many courses are there?",
+      "آپ کے کون سے کورسز ہیں؟"
+    ],
+    "live": false
+  },
+  {
+    "id": "catalog-beginner",
+    "category": "courses",
+    "title": "Courses for beginners",
+    "url": "/courses",
+    "text": "Good first courses: AI for Professionals (4 weeks · 12 live sessions · Beginner to intermediate); AI for Job Seekers: Interview Prep (2 weeks · 6 live sessions · All levels); AI for Students (3 weeks · 6 live sessions · Beginner); AI in Daily Life (1 weekend workshop · No experience needed); Prompt Engineering (2 weeks · 6 live sessions · All levels); AI Security & Safety (2 weeks · 6 live sessions · All levels); AI for Data Analysis (3 weeks · 9 live sessions · Beginner to intermediate); AI for Marketing & Content (2 weeks · 6 live sessions · All levels).",
+    "questions": [
+      "Which course is for beginners?",
+      "I'm new to AI, where do I start?",
+      "Beginner ke liye kaun sa course hai?",
+      "Mujhe AI bilkul nahi aata",
+      "Where should I start?"
+    ],
+    "live": false
+  },
+  {
+    "id": "catalog-workshops",
+    "category": "courses",
+    "title": "Workshops and short courses",
+    "url": "/courses",
+    "text": "Workshops: AI in Daily Life (1 weekend workshop · No experience needed); AI for Business Leaders (1-day workshop · For managers and executives). Two-week courses: AI for Job Seekers: Interview Prep (2 weeks · 6 live sessions · All levels); Prompt Engineering (2 weeks · 6 live sessions · All levels); AI Security & Safety (2 weeks · 6 live sessions · All levels); AI for Marketing & Content (2 weeks · 6 live sessions · All levels).",
+    "questions": [
+      "Do you have workshops?",
+      "Which is the shortest course?",
+      "Weekend course hai?",
+      "1 day course",
+      "Chota course kaun sa hai?"
+    ],
+    "live": false
+  },
+  {
+    "id": "catalog-advanced",
+    "category": "courses",
+    "title": "Intermediate and advanced courses",
+    "url": "/courses",
+    "text": "AI Automation & Agents (3 weeks · 9 live sessions · Intermediate) is the Intermediate course. New to AI? Start with Prompt Engineering or AI in Daily Life.",
+    "questions": [
+      "Do you have advanced courses?",
+      "Which course is for people who already use AI?",
+      "Advance course hai?",
+      "I already know ChatGPT"
+    ],
+    "live": false
+  },
+  {
+    "id": "catalog-skills",
+    "category": "courses",
+    "title": "Skills you can learn",
+    "url": "/",
+    "text": "AI workflows: Use AI for writing, research, data and your daily tasks. No-code automations: Connect your tools with Zapier, Make or n8n. AI assistants and agents: Build custom assistants and use agents responsibly. AI for Business: Leadership workshops, team training and adoption support",
+    "questions": [
+      "What skills will I learn?",
+      "Can I learn to build AI agents?",
+      "Kya AI agents banana sikhate hain?",
+      "Do you teach automation?"
+    ],
+    "live": false
+  },
+  {
+    "id": "catalog-not-offered",
+    "category": "courses",
+    "title": "Topics that are not in the catalog",
+    "url": "/courses",
+    "text": "The catalog teaches practical, no-code AI use. It does not list courses in Python, machine learning or deep learning engineering, data science with code, web development, graphic design or cybersecurity certification. AI Security & Safety covers scams, data protection and company AI risks. For anything else, see /courses.",
+    "questions": [
+      "Do you teach Python?",
+      "Do you have a machine learning course?",
+      "Web development course hai?",
+      "Do you teach data science?",
+      "Graphic design sikhate hain?",
+      "Do you teach ethical hacking?"
+    ],
+    "live": false
+  },
+  {
+    "id": "compare-students",
+    "category": "courses",
+    "title": "AI for Students vs AI & Tech Foundations for Students",
+    "url": "/courses",
+    "text": "They are different. AI for Students is a catalog course: 3 weeks, 6 live sessions, Beginner, about studying with AI. AI & Tech Foundations for Students is a separate enrolment program with its own price and start date; it needs proof that you are a student. Its detailed syllabus is not published yet.",
+    "questions": [
+      "What is the difference between AI for Students and AI & Tech Foundations for Students?",
+      "Students ke liye kaun sa course behtar hai?",
+      "Which student course should I choose?",
+      "What is the syllabus of AI & Tech Foundations?"
+    ],
+    "live": false
+  },
+  {
+    "id": "tool-chatgpt",
+    "category": "courses",
+    "title": "Courses that use ChatGPT",
+    "url": "/courses",
+    "text": "ChatGPT is used in: AI for Professionals (4 weeks · 12 live sessions · Beginner to intermediate); Prompt Engineering (2 weeks · 6 live sessions · All levels).",
+    "questions": [
+      "Which course teaches ChatGPT?",
+      "Do you teach ChatGPT?",
+      "I want to learn ChatGPT",
+      "ChatGPT kis course mein hai?",
+      "ChatGPT sikhate hain?"
+    ],
+    "live": false
+  },
+  {
+    "id": "tool-claude",
+    "category": "courses",
+    "title": "Courses that use Claude",
+    "url": "/courses",
+    "text": "Claude is used in: AI for Professionals (4 weeks · 12 live sessions · Beginner to intermediate); Prompt Engineering (2 weeks · 6 live sessions · All levels).",
+    "questions": [
+      "Which course teaches Claude?",
+      "Do you teach Claude?",
+      "I want to learn Claude",
+      "Claude kis course mein hai?",
+      "Claude sikhate hain?"
+    ],
+    "live": false
+  },
+  {
+    "id": "tool-gemini",
+    "category": "courses",
+    "title": "Courses that use Gemini",
+    "url": "/courses",
+    "text": "Gemini is used in: AI for Professionals (4 weeks · 12 live sessions · Beginner to intermediate); Prompt Engineering (2 weeks · 6 live sessions · All levels).",
+    "questions": [
+      "Which course teaches Gemini?",
+      "Do you teach Gemini?",
+      "I want to learn Gemini",
+      "Gemini kis course mein hai?",
+      "Gemini sikhate hain?"
+    ],
+    "live": false
+  },
+  {
+    "id": "tool-copilot",
+    "category": "courses",
+    "title": "Courses that use Copilot",
+    "url": "/courses",
+    "text": "Copilot is used in: AI for Professionals (4 weeks · 12 live sessions · Beginner to intermediate); Prompt Engineering (2 weeks · 6 live sessions · All levels).",
+    "questions": [
+      "Which course teaches Copilot?",
+      "Do you teach Copilot?",
+      "I want to learn Copilot",
+      "Copilot kis course mein hai?",
+      "Copilot sikhate hain?"
+    ],
+    "live": false
+  },
+  {
+    "id": "tool-perplexity",
+    "category": "courses",
+    "title": "Courses that use Perplexity",
+    "url": "/courses",
+    "text": "Perplexity is used in: AI for Professionals (4 weeks · 12 live sessions · Beginner to intermediate).",
+    "questions": [
+      "Which course teaches Perplexity?",
+      "Do you teach Perplexity?",
+      "I want to learn Perplexity",
+      "Perplexity kis course mein hai?",
+      "Perplexity sikhate hain?"
+    ],
+    "live": false
+  },
+  {
+    "id": "tool-excel",
+    "category": "courses",
+    "title": "Courses that use Excel",
+    "url": "/courses",
+    "text": "Excel is used in: AI for Professionals (4 weeks · 12 live sessions · Beginner to intermediate); AI for Data Analysis (3 weeks · 9 live sessions · Beginner to intermediate).",
+    "questions": [
+      "Which course teaches Excel?",
+      "Do you teach Excel?",
+      "I want to learn Excel",
+      "Excel kis course mein hai?",
+      "Excel sikhate hain?"
+    ],
+    "live": false
+  },
+  {
+    "id": "tool-google-sheets",
+    "category": "courses",
+    "title": "Courses that use Google Sheets",
+    "url": "/courses",
+    "text": "Google Sheets is used in: AI for Professionals (4 weeks · 12 live sessions · Beginner to intermediate); AI for Data Analysis (3 weeks · 9 live sessions · Beginner to intermediate).",
+    "questions": [
+      "Which course teaches Google Sheets?",
+      "Do you teach Google Sheets?",
+      "I want to learn Google Sheets",
+      "Google Sheets kis course mein hai?",
+      "Google Sheets sikhate hain?"
+    ],
+    "live": false
+  },
+  {
+    "id": "tool-zapier",
+    "category": "courses",
+    "title": "Courses that use Zapier",
+    "url": "/courses",
+    "text": "Zapier is used in: AI for Professionals (4 weeks · 12 live sessions · Beginner to intermediate); AI Automation & Agents (3 weeks · 9 live sessions · Intermediate).",
+    "questions": [
+      "Which course teaches Zapier?",
+      "Do you teach Zapier?",
+      "I want to learn Zapier",
+      "Zapier kis course mein hai?",
+      "Zapier sikhate hain?"
+    ],
+    "live": false
+  },
+  {
+    "id": "tool-make",
+    "category": "courses",
+    "title": "Courses that use Make",
+    "url": "/courses",
+    "text": "Make is used in: AI for Professionals (4 weeks · 12 live sessions · Beginner to intermediate); AI Automation & Agents (3 weeks · 9 live sessions · Intermediate).",
+    "questions": [
+      "Which course teaches Make?",
+      "Do you teach Make?",
+      "I want to learn Make",
+      "Make kis course mein hai?",
+      "Make sikhate hain?"
+    ],
+    "live": false
+  },
+  {
+    "id": "tool-n8n",
+    "category": "courses",
+    "title": "Courses that use n8n",
+    "url": "/courses",
+    "text": "n8n is used in: AI for Professionals (4 weeks · 12 live sessions · Beginner to intermediate); AI Automation & Agents (3 weeks · 9 live sessions · Intermediate).",
+    "questions": [
+      "Which course teaches n8n?",
+      "Do you teach n8n?",
+      "I want to learn n8n",
+      "n8n kis course mein hai?",
+      "n8n sikhate hain?"
+    ],
+    "live": false
+  },
+  {
+    "id": "tool-linkedin",
+    "category": "courses",
+    "title": "Courses that use LinkedIn",
+    "url": "/courses",
+    "text": "LinkedIn is used in: AI for Job Seekers: Interview Prep (2 weeks · 6 live sessions · All levels).",
+    "questions": [
+      "Which course teaches LinkedIn?",
+      "Do you teach LinkedIn?",
+      "I want to learn LinkedIn",
+      "LinkedIn kis course mein hai?",
+      "LinkedIn sikhate hain?"
+    ],
+    "live": false
+  },
+  {
+    "id": "path-students",
+    "category": "courses",
+    "title": "For students & job seekers",
+    "url": "/apply?program=students",
+    "text": "Study smarter, prepare for work. Use AI honestly for research, notes, exam prep and projects, and prepare for interviews. Options: AI & Tech Foundations for Students (/apply?program=students); AI for Students (/courses/ai-for-students); AI for Job Seekers: Interview Prep (/courses/ai-for-job-seekers). Apply as a student: /apply?program=students",
+    "questions": [
+      "What do you have for students?",
+      "I am a university student",
+      "Student ke liye kya hai?",
+      "Main student hun"
+    ],
+    "live": false
+  },
+  {
+    "id": "path-professionals",
+    "category": "courses",
+    "title": "For working professionals",
+    "url": "/flagship",
+    "text": "Build AI into your own job. Our flagship live program, plus focused courses in automation, data and marketing. Options: AI for Professionals (flagship) (/flagship); AI Automation & Agents (/courses/ai-automation-and-agents); AI for Data Analysis (/courses/ai-for-data-analysis). See the flagship program: /flagship",
+    "questions": [
+      "What do you have for working professionals?",
+      "I have a full-time job",
+      "Job karne walon ke liye kya hai?",
+      "Main job karta hun"
+    ],
+    "live": false
+  },
+  {
+    "id": "path-business",
+    "category": "courses",
+    "title": "For businesses & teams",
+    "url": "/for-teams#inquiry",
+    "text": "AI for Business. Private programs built around your company's tools, data policies and daily work, online or on-site. Options: Leadership AI workshops (/for-teams); Team upskilling programs (/for-teams); AI adoption support (/for-teams). Talk to us about team training: /for-teams#inquiry",
+    "questions": [
+      "What do you have for businesses?",
+      "I own a business",
+      "Business ke liye kya hai?",
+      "Mera business hai"
+    ],
+    "live": false
+  },
+  {
+    "id": "goal-study",
+    "category": "courses",
+    "title": "Goal: Study smarter",
+    "url": "/courses/ai-for-students",
+    "text": "To study smarter, look at AI for Students (3 weeks · 6 live sessions · Beginner): Study smarter with AI: research, note-taking, exam prep and projects, used honestly and within your university's rules. Plus AI skills you can show employers.",
+    "questions": [
+      "Which course helps me study smarter?",
+      "I want to study smarter",
+      "Course to study smarter"
+    ],
+    "live": false
+  },
+  {
+    "id": "goal-job",
+    "category": "courses",
+    "title": "Goal: Land a job and ace interviews",
+    "url": "/courses/ai-for-job-seekers",
+    "text": "To land a job and ace interviews, look at AI for Job Seekers: Interview Prep (2 weeks · 6 live sessions · All levels): Prepare for interviews with AI. Rewrite your resume and LinkedIn, practice mock interviews with AI, and get ready to answer questions about your AI skills. Also: AI for Professionals (4 weeks · 12 live sessions · Beginner to intermediate): Use AI for your real daily work: writing, spreadsheets, research and automation. Finish with a capstone built on your own job.",
+    "questions": [
+      "Which course helps me land a job and ace interviews?",
+      "I want to land a job and ace interviews",
+      "Course to land a job and ace interviews"
+    ],
+    "live": false
+  },
+  {
+    "id": "goal-productivity",
+    "category": "courses",
+    "title": "Goal: Get more done at work",
+    "url": "/courses/ai-for-professionals",
+    "text": "To get more done at work, look at AI for Professionals (4 weeks · 12 live sessions · Beginner to intermediate): Use AI for your real daily work: writing, spreadsheets, research and automation. Finish with a capstone built on your own job. Also: Prompt Engineering (2 weeks · 6 live sessions · All levels): Master the skill behind every AI tool. Write prompts that give reliable, structured results in ChatGPT, Claude, Gemini and Copilot, and build your own prompt library.",
+    "questions": [
+      "Which course helps me get more done at work?",
+      "I want to get more done at work",
+      "Course to get more done at work"
+    ],
+    "live": false
+  },
+  {
+    "id": "goal-automate",
+    "category": "courses",
+    "title": "Goal: Automate repetitive tasks",
+    "url": "/courses/ai-automation-and-agents",
+    "text": "To automate repetitive tasks, look at AI Automation & Agents (3 weeks · 9 live sessions · Intermediate): Build custom AI assistants and no-code automations with tools like Zapier, Make and n8n that handle repetitive work for you. Also: AI for Professionals (4 weeks · 12 live sessions · Beginner to intermediate): Use AI for your real daily work: writing, spreadsheets, research and automation. Finish with a capstone built on your own job.",
+    "questions": [
+      "Which course helps me automate repetitive tasks?",
+      "I want to automate repetitive tasks",
+      "Course to automate repetitive tasks"
+    ],
+    "live": false
+  },
+  {
+    "id": "goal-data",
+    "category": "courses",
+    "title": "Goal: Analyze data and build reports",
+    "url": "/courses/ai-for-data-analysis",
+    "text": "To analyze data and build reports, look at AI for Data Analysis (3 weeks · 9 live sessions · Beginner to intermediate): Analyze data, build reports and create charts with AI in Excel and Google Sheets, without writing code. Also: AI for Professionals (4 weeks · 12 live sessions · Beginner to intermediate): Use AI for your real daily work: writing, spreadsheets, research and automation. Finish with a capstone built on your own job.",
+    "questions": [
+      "Which course helps me analyze data and build reports?",
+      "I want to analyze data and build reports",
+      "Course to analyze data and build reports"
+    ],
+    "live": false
+  },
+  {
+    "id": "goal-content",
+    "category": "courses",
+    "title": "Goal: Create marketing content",
+    "url": "/courses/ai-for-marketing-and-content",
+    "text": "To create marketing content, look at AI for Marketing & Content (2 weeks · 6 live sessions · All levels): Plan campaigns and create posts, videos, images and ad copy with AI, while keeping your brand's voice.",
+    "questions": [
+      "Which course helps me create marketing content?",
+      "I want to create marketing content",
+      "Course to create marketing content"
+    ],
+    "live": false
+  },
+  {
+    "id": "goal-lead",
+    "category": "courses",
+    "title": "Goal: Lead AI adoption in my company",
+    "url": "/courses/ai-for-business-leaders",
+    "text": "To lead AI adoption in my company, look at AI for Business Leaders (1-day workshop · For managers and executives): AI strategy for decision-makers: where AI creates value, how to measure ROI, and how to roll it out safely across your company.",
+    "questions": [
+      "Which course helps me lead ai adoption in my company?",
+      "I want to lead ai adoption in my company",
+      "Course to lead ai adoption in my company"
+    ],
+    "live": false
+  },
+  {
+    "id": "goal-safety",
+    "category": "courses",
+    "title": "Goal: Stay safe from AI scams",
+    "url": "/courses/ai-security-and-safety",
+    "text": "To stay safe from AI scams, look at AI Security & Safety (2 weeks · 6 live sessions · All levels): Spot deepfakes, AI voice scams and AI phishing. Protect your data when using AI at work, and understand the risks companies face as they adopt AI. Also: AI in Daily Life (1 weekend workshop · No experience needed): A friendly start for anyone. Use AI for planning, learning, writing, shopping and travel, and know when not to trust it.",
+    "questions": [
+      "Which course helps me stay safe from ai scams?",
+      "I want to stay safe from ai scams",
+      "Course to stay safe from ai scams"
+    ],
+    "live": false
+  },
+  {
+    "id": "goal-prompts",
+    "category": "courses",
+    "title": "Goal: Get better results from AI tools",
+    "url": "/courses/prompt-engineering",
+    "text": "To get better results from AI tools, look at Prompt Engineering (2 weeks · 6 live sessions · All levels): Master the skill behind every AI tool. Write prompts that give reliable, structured results in ChatGPT, Claude, Gemini and Copilot, and build your own prompt library.",
+    "questions": [
+      "Which course helps me get better results from ai tools?",
+      "I want to get better results from ai tools",
+      "Course to get better results from ai tools"
+    ],
+    "live": false
+  },
+  {
+    "id": "goal-everyday",
+    "category": "courses",
+    "title": "Goal: Use AI in daily life",
+    "url": "/courses/ai-in-daily-life",
+    "text": "To use AI in daily life, look at AI in Daily Life (1 weekend workshop · No experience needed): A friendly start for anyone. Use AI for planning, learning, writing, shopping and travel, and know when not to trust it.",
+    "questions": [
+      "Which course helps me use ai in daily life?",
+      "I want to use ai in daily life",
+      "Course to use ai in daily life"
+    ],
+    "live": false
+  },
+  {
+    "category": "courses",
+    "url": "/courses/ai-for-professionals",
+    "live": false,
+    "id": "course-ai-for-professionals",
+    "title": "AI for Professionals: overview",
+    "text": "AI for Professionals (4 weeks · 12 live sessions · Beginner to intermediate). Use AI for your real daily work: writing, spreadsheets, research and automation. Finish with a capstone built on your own job. A 4-week live cohort that takes you from AI basics to building your own AI workflows — finishing with a capstone project based on your real job and dedicated AI interview preparation. Bring your actual work tasks. Every session is hands-on, and you leave with templates, prompts and automations you keep using. Related: AI Security & Safety, Prompt Engineering, AI Automation & Agents.",
+    "questions": [
+      "What is AI for Professionals?",
+      "Tell me about AI for Professionals",
+      "AI for Professionals kya hai?",
+      "AI for Professionals ke baare mein batayein",
+      "What is flagship program?",
+      "Tell me about flagship program",
+      "flagship program kya hai?",
+      "flagship program ke baare mein batayein",
+      "What is professionals course?",
+      "Tell me about professionals course",
+      "professionals course kya hai?",
+      "professionals course ke baare mein batayein"
+    ]
+  },
+  {
+    "category": "courses",
+    "url": "/courses/ai-for-professionals",
+    "live": false,
+    "id": "course-ai-for-professionals-learn",
+    "title": "AI for Professionals: what you learn",
+    "text": "In AI for Professionals you learn to: Understand what LLMs can and can't do, and where they fail; Write prompts with role, context, examples and structured output; Choose between ChatGPT, Claude, Gemini, Copilot and Perplexity for each task; Use AI for emails, reports, proposals and presentations; Analyze data and build charts in Excel and Sheets with AI; Research fast, fact-check and avoid AI errors; Build custom GPTs and projects trained on your work; Connect your tools with no-code automation in Zapier, Make or n8n; Use AI agents responsibly, with data privacy and company policy in mind; Design an AI workflow for your own role and present it as your capstone; Answer AI-skill interview questions and strengthen your resume and LinkedIn. Tools: ChatGPT, Claude, Gemini, Copilot, Perplexity, Excel, Google Sheets, Zapier, Make, n8n. Some automation exercises may need a paid or trial plan of Zapier or Make; n8n can be self-hosted for free.",
+    "questions": [
+      "What will I learn in AI for Professionals?",
+      "Which tools are in AI for Professionals?",
+      "AI for Professionals mein kya sikhaya jata hai?",
+      "What will I learn in flagship program?",
+      "Which tools are in flagship program?",
+      "flagship program mein kya sikhaya jata hai?",
+      "What will I learn in professionals course?",
+      "Which tools are in professionals course?",
+      "professionals course mein kya sikhaya jata hai?"
+    ]
+  },
+  {
+    "category": "courses",
+    "url": "/courses/ai-for-professionals",
+    "live": false,
+    "id": "course-ai-for-professionals-format",
+    "title": "AI for Professionals: who it is for, length and level",
+    "text": "AI for Professionals: Level: Beginner to intermediate; Duration: 4 weeks; Live sessions: 12 live sessions; Format: Live online. 3 sessions a week, 2 hours each. For: Professionals in operations, finance, marketing, HR, sales and admin; Managers who want their teams working faster with AI; Job seekers who want AI skills that stand out in interviews; Anyone worried about AI and their job, who would rather get ahead of it.",
+    "questions": [
+      "How long is AI for Professionals?",
+      "Who is AI for Professionals for?",
+      "Is AI for Professionals for beginners?",
+      "AI for Professionals kitne din ka hai?",
+      "How many sessions in AI for Professionals?",
+      "How long is flagship program?",
+      "Who is flagship program for?",
+      "Is flagship program for beginners?",
+      "flagship program kitne din ka hai?",
+      "How many sessions in flagship program?",
+      "How long is professionals course?",
+      "Who is professionals course for?",
+      "Is professionals course for beginners?",
+      "professionals course kitne din ka hai?",
+      "How many sessions in professionals course?"
+    ]
+  },
+  {
+    "category": "pricing",
+    "url": "/courses/ai-for-professionals",
+    "live": true,
+    "id": "course-ai-for-professionals-price",
+    "title": "AI for Professionals: price, start date and how to join",
+    "text": "AI for Professionals costs PKR 19,999 · SAR 749 · USD 199. Pay in PKR in Pakistan, SAR in Saudi Arabia if a SAR price is shown, otherwise USD. Early bird until December 15, 2026: PKR 14,999 · SAR 549 · USD 149. Next cohort starts January 11, 2027. Session days and times have not been announced yet. Reserve your seat: /apply?program=professionals",
+    "questions": [
+      "How much is AI for Professionals?",
+      "When does AI for Professionals start?",
+      "How do I join AI for Professionals?",
+      "AI for Professionals ki fees kitni hai?",
+      "AI for Professionals kab shuru hoga?",
+      "How much is flagship program?",
+      "When does flagship program start?",
+      "How do I join flagship program?",
+      "flagship program ki fees kitni hai?",
+      "flagship program kab shuru hoga?",
+      "How much is professionals course?",
+      "When does professionals course start?",
+      "How do I join professionals course?",
+      "professionals course ki fees kitni hai?",
+      "professionals course kab shuru hoga?"
+    ]
+  },
+  {
+    "category": "courses",
+    "url": "/courses/ai-for-job-seekers",
+    "live": false,
+    "id": "course-ai-for-job-seekers",
+    "title": "AI for Job Seekers: Interview Prep: overview",
+    "text": "AI for Job Seekers: Interview Prep (2 weeks · 6 live sessions · All levels). Prepare for interviews with AI. Rewrite your resume and LinkedIn, practice mock interviews with AI, and get ready to answer questions about your AI skills. AI for Job Seekers: Interview Prep is a 2-week live online course with 6 live sessions for all levels. Like every IMTA AI Institute course, it is live, practical and built around real tasks — taught by people who build AI for real clients. Related: AI for Students, AI in Daily Life, Prompt Engineering.",
+    "questions": [
+      "What is AI for Job Seekers: Interview Prep?",
+      "Tell me about AI for Job Seekers: Interview Prep",
+      "AI for Job Seekers: Interview Prep kya hai?",
+      "AI for Job Seekers: Interview Prep ke baare mein batayein",
+      "What is job seekers course?",
+      "Tell me about job seekers course",
+      "job seekers course kya hai?",
+      "job seekers course ke baare mein batayein",
+      "What is interview prep course?",
+      "Tell me about interview prep course",
+      "interview prep course kya hai?",
+      "interview prep course ke baare mein batayein"
+    ]
+  },
+  {
+    "category": "courses",
+    "url": "/courses/ai-for-job-seekers",
+    "live": false,
+    "id": "course-ai-for-job-seekers-learn",
+    "title": "AI for Job Seekers: Interview Prep: what you learn",
+    "text": "In AI for Job Seekers: Interview Prep you learn to: Prepare for interviews with AI; Rewrite your resume and LinkedIn profile; Practice mock interviews with AI; Get ready to answer questions about your AI skills. Tools: LinkedIn.",
+    "questions": [
+      "What will I learn in AI for Job Seekers: Interview Prep?",
+      "Which tools are in AI for Job Seekers: Interview Prep?",
+      "AI for Job Seekers: Interview Prep mein kya sikhaya jata hai?",
+      "What will I learn in job seekers course?",
+      "Which tools are in job seekers course?",
+      "job seekers course mein kya sikhaya jata hai?",
+      "What will I learn in interview prep course?",
+      "Which tools are in interview prep course?",
+      "interview prep course mein kya sikhaya jata hai?"
+    ]
+  },
+  {
+    "category": "courses",
+    "url": "/courses/ai-for-job-seekers",
+    "live": false,
+    "id": "course-ai-for-job-seekers-format",
+    "title": "AI for Job Seekers: Interview Prep: who it is for, length and level",
+    "text": "AI for Job Seekers: Interview Prep: Level: All levels; Duration: 2 weeks; Live sessions: 6 live sessions; Format: Live online. For: Job seekers preparing for interviews; Anyone updating their resume and LinkedIn profile.",
+    "questions": [
+      "How long is AI for Job Seekers: Interview Prep?",
+      "Who is AI for Job Seekers: Interview Prep for?",
+      "Is AI for Job Seekers: Interview Prep for beginners?",
+      "AI for Job Seekers: Interview Prep kitne din ka hai?",
+      "How many sessions in AI for Job Seekers: Interview Prep?",
+      "How long is job seekers course?",
+      "Who is job seekers course for?",
+      "Is job seekers course for beginners?",
+      "job seekers course kitne din ka hai?",
+      "How many sessions in job seekers course?",
+      "How long is interview prep course?",
+      "Who is interview prep course for?",
+      "Is interview prep course for beginners?",
+      "interview prep course kitne din ka hai?",
+      "How many sessions in interview prep course?"
+    ]
+  },
+  {
+    "category": "pricing",
+    "url": "/courses/ai-for-job-seekers",
+    "live": true,
+    "id": "course-ai-for-job-seekers-price",
+    "title": "AI for Job Seekers: Interview Prep: price, start date and how to join",
+    "text": "The fee for AI for Job Seekers: Interview Prep has not been announced yet. Next cohort: announced soon. Join the waitlist: /courses/ai-for-job-seekers#apply",
+    "questions": [
+      "How much is AI for Job Seekers: Interview Prep?",
+      "When does AI for Job Seekers: Interview Prep start?",
+      "How do I join AI for Job Seekers: Interview Prep?",
+      "AI for Job Seekers: Interview Prep ki fees kitni hai?",
+      "AI for Job Seekers: Interview Prep kab shuru hoga?",
+      "How much is job seekers course?",
+      "When does job seekers course start?",
+      "How do I join job seekers course?",
+      "job seekers course ki fees kitni hai?",
+      "job seekers course kab shuru hoga?",
+      "How much is interview prep course?",
+      "When does interview prep course start?",
+      "How do I join interview prep course?",
+      "interview prep course ki fees kitni hai?",
+      "interview prep course kab shuru hoga?"
+    ]
+  },
+  {
+    "category": "courses",
+    "url": "/courses/ai-for-students",
+    "live": false,
+    "id": "course-ai-for-students",
+    "title": "AI for Students: overview",
+    "text": "AI for Students (3 weeks · 6 live sessions · Beginner). Study smarter with AI: research, note-taking, exam prep and projects, used honestly and within your university's rules. Plus AI skills you can show employers. AI for Students is a 3-week live online course with 6 live sessions for beginner learners. Like every IMTA AI Institute course, it is live, practical and built around real tasks — taught by people who build AI for real clients. Related: AI for Job Seekers: Interview Prep, AI in Daily Life, Prompt Engineering.",
+    "questions": [
+      "What is AI for Students?",
+      "Tell me about AI for Students",
+      "AI for Students kya hai?",
+      "AI for Students ke baare mein batayein",
+      "What is AI for Students course?",
+      "Tell me about AI for Students course",
+      "AI for Students course kya hai?",
+      "AI for Students course ke baare mein batayein"
+    ]
+  },
+  {
+    "category": "courses",
+    "url": "/courses/ai-for-students",
+    "live": false,
+    "id": "course-ai-for-students-learn",
+    "title": "AI for Students: what you learn",
+    "text": "In AI for Students you learn to: Use AI for research and note-taking; Prepare for exams and complete projects with AI; Use AI honestly and within your university's rules; Build the AI skills you can show employers.",
+    "questions": [
+      "What will I learn in AI for Students?",
+      "Which tools are in AI for Students?",
+      "AI for Students mein kya sikhaya jata hai?",
+      "What will I learn in AI for Students course?",
+      "Which tools are in AI for Students course?",
+      "AI for Students course mein kya sikhaya jata hai?"
+    ]
+  },
+  {
+    "category": "courses",
+    "url": "/courses/ai-for-students",
+    "live": false,
+    "id": "course-ai-for-students-format",
+    "title": "AI for Students: who it is for, length and level",
+    "text": "AI for Students: Level: Beginner; Duration: 3 weeks; Live sessions: 6 live sessions; Format: Live online. For: Students, including university students; Students who want AI skills they can show employers.",
+    "questions": [
+      "How long is AI for Students?",
+      "Who is AI for Students for?",
+      "Is AI for Students for beginners?",
+      "AI for Students kitne din ka hai?",
+      "How many sessions in AI for Students?",
+      "How long is AI for Students course?",
+      "Who is AI for Students course for?",
+      "Is AI for Students course for beginners?",
+      "AI for Students course kitne din ka hai?",
+      "How many sessions in AI for Students course?"
+    ]
+  },
+  {
+    "category": "pricing",
+    "url": "/courses/ai-for-students",
+    "live": true,
+    "id": "course-ai-for-students-price",
+    "title": "AI for Students: price, start date and how to join",
+    "text": "The fee for AI for Students has not been announced yet. Next cohort: announced soon. Join the waitlist: /courses/ai-for-students#apply",
+    "questions": [
+      "How much is AI for Students?",
+      "When does AI for Students start?",
+      "How do I join AI for Students?",
+      "AI for Students ki fees kitni hai?",
+      "AI for Students kab shuru hoga?",
+      "How much is AI for Students course?",
+      "When does AI for Students course start?",
+      "How do I join AI for Students course?",
+      "AI for Students course ki fees kitni hai?",
+      "AI for Students course kab shuru hoga?"
+    ]
+  },
+  {
+    "category": "courses",
+    "url": "/courses/ai-in-daily-life",
+    "live": false,
+    "id": "course-ai-in-daily-life",
+    "title": "AI in Daily Life: overview",
+    "text": "AI in Daily Life (1 weekend workshop · No experience needed). A friendly start for anyone. Use AI for planning, learning, writing, shopping and travel, and know when not to trust it. AI in Daily Life is a live online weekend workshop — no experience needed. Like every IMTA AI Institute course, it is live, practical and built around real tasks — taught by people who build AI for real clients. Related: Prompt Engineering, AI for Job Seekers: Interview Prep, AI for Students.",
+    "questions": [
+      "What is AI in Daily Life?",
+      "Tell me about AI in Daily Life",
+      "AI in Daily Life kya hai?",
+      "AI in Daily Life ke baare mein batayein",
+      "What is daily life workshop?",
+      "Tell me about daily life workshop",
+      "daily life workshop kya hai?",
+      "daily life workshop ke baare mein batayein"
+    ]
+  },
+  {
+    "category": "courses",
+    "url": "/courses/ai-in-daily-life",
+    "live": false,
+    "id": "course-ai-in-daily-life-learn",
+    "title": "AI in Daily Life: what you learn",
+    "text": "In AI in Daily Life you learn to: Use AI for planning and learning; Use AI for writing, shopping and travel; Know when not to trust AI.",
+    "questions": [
+      "What will I learn in AI in Daily Life?",
+      "Which tools are in AI in Daily Life?",
+      "AI in Daily Life mein kya sikhaya jata hai?",
+      "What will I learn in daily life workshop?",
+      "Which tools are in daily life workshop?",
+      "daily life workshop mein kya sikhaya jata hai?"
+    ]
+  },
+  {
+    "category": "courses",
+    "url": "/courses/ai-in-daily-life",
+    "live": false,
+    "id": "course-ai-in-daily-life-format",
+    "title": "AI in Daily Life: who it is for, length and level",
+    "text": "AI in Daily Life: Level: No experience needed; Duration: 1 weekend workshop; Live sessions: Live workshop; Format: Live online. For: Anyone curious about AI; First-time AI users — no experience needed.",
+    "questions": [
+      "How long is AI in Daily Life?",
+      "Who is AI in Daily Life for?",
+      "Is AI in Daily Life for beginners?",
+      "AI in Daily Life kitne din ka hai?",
+      "How many sessions in AI in Daily Life?",
+      "How long is daily life workshop?",
+      "Who is daily life workshop for?",
+      "Is daily life workshop for beginners?",
+      "daily life workshop kitne din ka hai?",
+      "How many sessions in daily life workshop?"
+    ]
+  },
+  {
+    "category": "pricing",
+    "url": "/courses/ai-in-daily-life",
+    "live": true,
+    "id": "course-ai-in-daily-life-price",
+    "title": "AI in Daily Life: price, start date and how to join",
+    "text": "The fee for AI in Daily Life has not been announced yet. Next cohort: announced soon. Join the waitlist: /courses/ai-in-daily-life#apply",
+    "questions": [
+      "How much is AI in Daily Life?",
+      "When does AI in Daily Life start?",
+      "How do I join AI in Daily Life?",
+      "AI in Daily Life ki fees kitni hai?",
+      "AI in Daily Life kab shuru hoga?",
+      "How much is daily life workshop?",
+      "When does daily life workshop start?",
+      "How do I join daily life workshop?",
+      "daily life workshop ki fees kitni hai?",
+      "daily life workshop kab shuru hoga?"
+    ]
+  },
+  {
+    "category": "courses",
+    "url": "/courses/prompt-engineering",
+    "live": false,
+    "id": "course-prompt-engineering",
+    "title": "Prompt Engineering: overview",
+    "text": "Prompt Engineering (2 weeks · 6 live sessions · All levels). Master the skill behind every AI tool. Write prompts that give reliable, structured results in ChatGPT, Claude, Gemini and Copilot, and build your own prompt library. Prompt Engineering is a 2-week live online course with 6 live sessions for all levels. Like every IMTA AI Institute course, it is live, practical and built around real tasks — taught by people who build AI for real clients. Related: AI in Daily Life, AI Security & Safety, AI for Professionals.",
+    "questions": [
+      "What is Prompt Engineering?",
+      "Tell me about Prompt Engineering",
+      "Prompt Engineering kya hai?",
+      "Prompt Engineering ke baare mein batayein",
+      "What is prompting course?",
+      "Tell me about prompting course",
+      "prompting course kya hai?",
+      "prompting course ke baare mein batayein"
+    ]
+  },
+  {
+    "category": "courses",
+    "url": "/courses/prompt-engineering",
+    "live": false,
+    "id": "course-prompt-engineering-learn",
+    "title": "Prompt Engineering: what you learn",
+    "text": "In Prompt Engineering you learn to: Master the skill behind every AI tool; Write prompts that give reliable, structured results; Apply your prompts in ChatGPT, Claude, Gemini and Copilot; Build your own prompt library. Tools: ChatGPT, Claude, Gemini, Copilot.",
+    "questions": [
+      "What will I learn in Prompt Engineering?",
+      "Which tools are in Prompt Engineering?",
+      "Prompt Engineering mein kya sikhaya jata hai?",
+      "What will I learn in prompting course?",
+      "Which tools are in prompting course?",
+      "prompting course mein kya sikhaya jata hai?"
+    ]
+  },
+  {
+    "category": "courses",
+    "url": "/courses/prompt-engineering",
+    "live": false,
+    "id": "course-prompt-engineering-format",
+    "title": "Prompt Engineering: who it is for, length and level",
+    "text": "Prompt Engineering: Level: All levels; Duration: 2 weeks; Live sessions: 6 live sessions; Format: Live online. For: Anyone who uses AI tools, at any level; People who want reliable, structured results from AI.",
+    "questions": [
+      "How long is Prompt Engineering?",
+      "Who is Prompt Engineering for?",
+      "Is Prompt Engineering for beginners?",
+      "Prompt Engineering kitne din ka hai?",
+      "How many sessions in Prompt Engineering?",
+      "How long is prompting course?",
+      "Who is prompting course for?",
+      "Is prompting course for beginners?",
+      "prompting course kitne din ka hai?",
+      "How many sessions in prompting course?"
+    ]
+  },
+  {
+    "category": "pricing",
+    "url": "/courses/prompt-engineering",
+    "live": true,
+    "id": "course-prompt-engineering-price",
+    "title": "Prompt Engineering: price, start date and how to join",
+    "text": "The fee for Prompt Engineering has not been announced yet. Next cohort: announced soon. Join the waitlist: /courses/prompt-engineering#apply",
+    "questions": [
+      "How much is Prompt Engineering?",
+      "When does Prompt Engineering start?",
+      "How do I join Prompt Engineering?",
+      "Prompt Engineering ki fees kitni hai?",
+      "Prompt Engineering kab shuru hoga?",
+      "How much is prompting course?",
+      "When does prompting course start?",
+      "How do I join prompting course?",
+      "prompting course ki fees kitni hai?",
+      "prompting course kab shuru hoga?"
+    ]
+  },
+  {
+    "category": "courses",
+    "url": "/courses/ai-security-and-safety",
+    "live": false,
+    "id": "course-ai-security-and-safety",
+    "title": "AI Security & Safety: overview",
+    "text": "AI Security & Safety (2 weeks · 6 live sessions · All levels). Spot deepfakes, AI voice scams and AI phishing. Protect your data when using AI at work, and understand the risks companies face as they adopt AI. AI Security & Safety is a 2-week live online course with 6 live sessions for all levels. Like every IMTA AI Institute course, it is live, practical and built around real tasks — taught by people who build AI for real clients. Related: AI for Professionals, Prompt Engineering, AI in Daily Life.",
+    "questions": [
+      "What is AI Security & Safety?",
+      "Tell me about AI Security & Safety",
+      "AI Security & Safety kya hai?",
+      "AI Security & Safety ke baare mein batayein",
+      "What is AI security course?",
+      "Tell me about AI security course",
+      "AI security course kya hai?",
+      "AI security course ke baare mein batayein",
+      "What is AI scams course?",
+      "Tell me about AI scams course",
+      "AI scams course kya hai?",
+      "AI scams course ke baare mein batayein"
+    ]
+  },
+  {
+    "category": "courses",
+    "url": "/courses/ai-security-and-safety",
+    "live": false,
+    "id": "course-ai-security-and-safety-learn",
+    "title": "AI Security & Safety: what you learn",
+    "text": "In AI Security & Safety you learn to: Spot deepfakes, AI voice scams and AI phishing; Protect your data when using AI at work; Understand the risks companies face as they adopt AI.",
+    "questions": [
+      "What will I learn in AI Security & Safety?",
+      "Which tools are in AI Security & Safety?",
+      "AI Security & Safety mein kya sikhaya jata hai?",
+      "What will I learn in AI security course?",
+      "Which tools are in AI security course?",
+      "AI security course mein kya sikhaya jata hai?",
+      "What will I learn in AI scams course?",
+      "Which tools are in AI scams course?",
+      "AI scams course mein kya sikhaya jata hai?"
+    ]
+  },
+  {
+    "category": "courses",
+    "url": "/courses/ai-security-and-safety",
+    "live": false,
+    "id": "course-ai-security-and-safety-format",
+    "title": "AI Security & Safety: who it is for, length and level",
+    "text": "AI Security & Safety: Level: All levels; Duration: 2 weeks; Live sessions: 6 live sessions; Format: Live online. For: Anyone who wants to stay safe from AI scams; Professionals using AI at work; Teams at companies adopting AI.",
+    "questions": [
+      "How long is AI Security & Safety?",
+      "Who is AI Security & Safety for?",
+      "Is AI Security & Safety for beginners?",
+      "AI Security & Safety kitne din ka hai?",
+      "How many sessions in AI Security & Safety?",
+      "How long is AI security course?",
+      "Who is AI security course for?",
+      "Is AI security course for beginners?",
+      "AI security course kitne din ka hai?",
+      "How many sessions in AI security course?",
+      "How long is AI scams course?",
+      "Who is AI scams course for?",
+      "Is AI scams course for beginners?",
+      "AI scams course kitne din ka hai?",
+      "How many sessions in AI scams course?"
+    ]
+  },
+  {
+    "category": "pricing",
+    "url": "/courses/ai-security-and-safety",
+    "live": true,
+    "id": "course-ai-security-and-safety-price",
+    "title": "AI Security & Safety: price, start date and how to join",
+    "text": "The fee for AI Security & Safety has not been announced yet. Next cohort: announced soon. Join the waitlist: /courses/ai-security-and-safety#apply",
+    "questions": [
+      "How much is AI Security & Safety?",
+      "When does AI Security & Safety start?",
+      "How do I join AI Security & Safety?",
+      "AI Security & Safety ki fees kitni hai?",
+      "AI Security & Safety kab shuru hoga?",
+      "How much is AI security course?",
+      "When does AI security course start?",
+      "How do I join AI security course?",
+      "AI security course ki fees kitni hai?",
+      "AI security course kab shuru hoga?",
+      "How much is AI scams course?",
+      "When does AI scams course start?",
+      "How do I join AI scams course?",
+      "AI scams course ki fees kitni hai?",
+      "AI scams course kab shuru hoga?"
+    ]
+  },
+  {
+    "category": "courses",
+    "url": "/courses/ai-automation-and-agents",
+    "live": false,
+    "id": "course-ai-automation-and-agents",
+    "title": "AI Automation & Agents: overview",
+    "text": "AI Automation & Agents (3 weeks · 9 live sessions · Intermediate). Build custom AI assistants and no-code automations with tools like Zapier, Make and n8n that handle repetitive work for you. AI Automation & Agents is a 3-week live online course with 9 live sessions for intermediate learners. Like every IMTA AI Institute course, it is live, practical and built around real tasks — taught by people who build AI for real clients. Related: AI for Professionals, Prompt Engineering, AI Security & Safety.",
+    "questions": [
+      "What is AI Automation & Agents?",
+      "Tell me about AI Automation & Agents",
+      "AI Automation & Agents kya hai?",
+      "AI Automation & Agents ke baare mein batayein",
+      "What is automation course?",
+      "Tell me about automation course",
+      "automation course kya hai?",
+      "automation course ke baare mein batayein",
+      "What is AI agents course?",
+      "Tell me about AI agents course",
+      "AI agents course kya hai?",
+      "AI agents course ke baare mein batayein"
+    ]
+  },
+  {
+    "category": "courses",
+    "url": "/courses/ai-automation-and-agents",
+    "live": false,
+    "id": "course-ai-automation-and-agents-learn",
+    "title": "AI Automation & Agents: what you learn",
+    "text": "In AI Automation & Agents you learn to: Build custom AI assistants; Build no-code automations with Zapier, Make and n8n; Hand repetitive work over to automations. Tools: Zapier, Make, n8n. Some automation exercises may need a paid or trial plan of Zapier or Make; n8n can be self-hosted for free.",
+    "questions": [
+      "What will I learn in AI Automation & Agents?",
+      "Which tools are in AI Automation & Agents?",
+      "AI Automation & Agents mein kya sikhaya jata hai?",
+      "What will I learn in automation course?",
+      "Which tools are in automation course?",
+      "automation course mein kya sikhaya jata hai?",
+      "What will I learn in AI agents course?",
+      "Which tools are in AI agents course?",
+      "AI agents course mein kya sikhaya jata hai?"
+    ]
+  },
+  {
+    "category": "courses",
+    "url": "/courses/ai-automation-and-agents",
+    "live": false,
+    "id": "course-ai-automation-and-agents-format",
+    "title": "AI Automation & Agents: who it is for, length and level",
+    "text": "AI Automation & Agents: Level: Intermediate; Duration: 3 weeks; Live sessions: 9 live sessions; Format: Live online. For: Intermediate AI users; Anyone who wants AI to handle repetitive work.",
+    "questions": [
+      "How long is AI Automation & Agents?",
+      "Who is AI Automation & Agents for?",
+      "Is AI Automation & Agents for beginners?",
+      "AI Automation & Agents kitne din ka hai?",
+      "How many sessions in AI Automation & Agents?",
+      "How long is automation course?",
+      "Who is automation course for?",
+      "Is automation course for beginners?",
+      "automation course kitne din ka hai?",
+      "How many sessions in automation course?",
+      "How long is AI agents course?",
+      "Who is AI agents course for?",
+      "Is AI agents course for beginners?",
+      "AI agents course kitne din ka hai?",
+      "How many sessions in AI agents course?"
+    ]
+  },
+  {
+    "category": "pricing",
+    "url": "/courses/ai-automation-and-agents",
+    "live": true,
+    "id": "course-ai-automation-and-agents-price",
+    "title": "AI Automation & Agents: price, start date and how to join",
+    "text": "The fee for AI Automation & Agents has not been announced yet. Next cohort: announced soon. Join the waitlist: /courses/ai-automation-and-agents#apply",
+    "questions": [
+      "How much is AI Automation & Agents?",
+      "When does AI Automation & Agents start?",
+      "How do I join AI Automation & Agents?",
+      "AI Automation & Agents ki fees kitni hai?",
+      "AI Automation & Agents kab shuru hoga?",
+      "How much is automation course?",
+      "When does automation course start?",
+      "How do I join automation course?",
+      "automation course ki fees kitni hai?",
+      "automation course kab shuru hoga?",
+      "How much is AI agents course?",
+      "When does AI agents course start?",
+      "How do I join AI agents course?",
+      "AI agents course ki fees kitni hai?",
+      "AI agents course kab shuru hoga?"
+    ]
+  },
+  {
+    "category": "courses",
+    "url": "/courses/ai-for-data-analysis",
+    "live": false,
+    "id": "course-ai-for-data-analysis",
+    "title": "AI for Data Analysis: overview",
+    "text": "AI for Data Analysis (3 weeks · 9 live sessions · Beginner to intermediate). Analyze data, build reports and create charts with AI in Excel and Google Sheets, without writing code. AI for Data Analysis is a 3-week live online course with 9 live sessions for beginner to intermediate learners. Like every IMTA AI Institute course, it is live, practical and built around real tasks — taught by people who build AI for real clients. Related: AI for Professionals, Prompt Engineering, AI Security & Safety.",
+    "questions": [
+      "What is AI for Data Analysis?",
+      "Tell me about AI for Data Analysis",
+      "AI for Data Analysis kya hai?",
+      "AI for Data Analysis ke baare mein batayein",
+      "What is data analysis course?",
+      "Tell me about data analysis course",
+      "data analysis course kya hai?",
+      "data analysis course ke baare mein batayein",
+      "What is Excel AI course?",
+      "Tell me about Excel AI course",
+      "Excel AI course kya hai?",
+      "Excel AI course ke baare mein batayein"
+    ]
+  },
+  {
+    "category": "courses",
+    "url": "/courses/ai-for-data-analysis",
+    "live": false,
+    "id": "course-ai-for-data-analysis-learn",
+    "title": "AI for Data Analysis: what you learn",
+    "text": "In AI for Data Analysis you learn to: Analyze data with AI; Build reports and create charts; Work in Excel and Google Sheets with AI; Do it all without writing code. Tools: Excel, Google Sheets.",
+    "questions": [
+      "What will I learn in AI for Data Analysis?",
+      "Which tools are in AI for Data Analysis?",
+      "AI for Data Analysis mein kya sikhaya jata hai?",
+      "What will I learn in data analysis course?",
+      "Which tools are in data analysis course?",
+      "data analysis course mein kya sikhaya jata hai?",
+      "What will I learn in Excel AI course?",
+      "Which tools are in Excel AI course?",
+      "Excel AI course mein kya sikhaya jata hai?"
+    ]
+  },
+  {
+    "category": "courses",
+    "url": "/courses/ai-for-data-analysis",
+    "live": false,
+    "id": "course-ai-for-data-analysis-format",
+    "title": "AI for Data Analysis: who it is for, length and level",
+    "text": "AI for Data Analysis: Level: Beginner to intermediate; Duration: 3 weeks; Live sessions: 9 live sessions; Format: Live online. For: Anyone who works in Excel or Google Sheets; People who want data skills without writing code.",
+    "questions": [
+      "How long is AI for Data Analysis?",
+      "Who is AI for Data Analysis for?",
+      "Is AI for Data Analysis for beginners?",
+      "AI for Data Analysis kitne din ka hai?",
+      "How many sessions in AI for Data Analysis?",
+      "How long is data analysis course?",
+      "Who is data analysis course for?",
+      "Is data analysis course for beginners?",
+      "data analysis course kitne din ka hai?",
+      "How many sessions in data analysis course?",
+      "How long is Excel AI course?",
+      "Who is Excel AI course for?",
+      "Is Excel AI course for beginners?",
+      "Excel AI course kitne din ka hai?",
+      "How many sessions in Excel AI course?"
+    ]
+  },
+  {
+    "category": "pricing",
+    "url": "/courses/ai-for-data-analysis",
+    "live": true,
+    "id": "course-ai-for-data-analysis-price",
+    "title": "AI for Data Analysis: price, start date and how to join",
+    "text": "The fee for AI for Data Analysis has not been announced yet. Next cohort: announced soon. Join the waitlist: /courses/ai-for-data-analysis#apply",
+    "questions": [
+      "How much is AI for Data Analysis?",
+      "When does AI for Data Analysis start?",
+      "How do I join AI for Data Analysis?",
+      "AI for Data Analysis ki fees kitni hai?",
+      "AI for Data Analysis kab shuru hoga?",
+      "How much is data analysis course?",
+      "When does data analysis course start?",
+      "How do I join data analysis course?",
+      "data analysis course ki fees kitni hai?",
+      "data analysis course kab shuru hoga?",
+      "How much is Excel AI course?",
+      "When does Excel AI course start?",
+      "How do I join Excel AI course?",
+      "Excel AI course ki fees kitni hai?",
+      "Excel AI course kab shuru hoga?"
+    ]
+  },
+  {
+    "category": "courses",
+    "url": "/courses/ai-for-marketing-and-content",
+    "live": false,
+    "id": "course-ai-for-marketing-and-content",
+    "title": "AI for Marketing & Content: overview",
+    "text": "AI for Marketing & Content (2 weeks · 6 live sessions · All levels). Plan campaigns and create posts, videos, images and ad copy with AI, while keeping your brand's voice. AI for Marketing & Content is a 2-week live online course with 6 live sessions for all levels. Like every IMTA AI Institute course, it is live, practical and built around real tasks — taught by people who build AI for real clients. Related: AI for Professionals, Prompt Engineering, AI Security & Safety.",
+    "questions": [
+      "What is AI for Marketing & Content?",
+      "Tell me about AI for Marketing & Content",
+      "AI for Marketing & Content kya hai?",
+      "AI for Marketing & Content ke baare mein batayein",
+      "What is marketing course?",
+      "Tell me about marketing course",
+      "marketing course kya hai?",
+      "marketing course ke baare mein batayein",
+      "What is content creation course?",
+      "Tell me about content creation course",
+      "content creation course kya hai?",
+      "content creation course ke baare mein batayein"
+    ]
+  },
+  {
+    "category": "courses",
+    "url": "/courses/ai-for-marketing-and-content",
+    "live": false,
+    "id": "course-ai-for-marketing-and-content-learn",
+    "title": "AI for Marketing & Content: what you learn",
+    "text": "In AI for Marketing & Content you learn to: Plan campaigns with AI; Create posts, videos, images and ad copy with AI; Keep your brand's voice in everything AI helps you make.",
+    "questions": [
+      "What will I learn in AI for Marketing & Content?",
+      "Which tools are in AI for Marketing & Content?",
+      "AI for Marketing & Content mein kya sikhaya jata hai?",
+      "What will I learn in marketing course?",
+      "Which tools are in marketing course?",
+      "marketing course mein kya sikhaya jata hai?",
+      "What will I learn in content creation course?",
+      "Which tools are in content creation course?",
+      "content creation course mein kya sikhaya jata hai?"
+    ]
+  },
+  {
+    "category": "courses",
+    "url": "/courses/ai-for-marketing-and-content",
+    "live": false,
+    "id": "course-ai-for-marketing-and-content-format",
+    "title": "AI for Marketing & Content: who it is for, length and level",
+    "text": "AI for Marketing & Content: Level: All levels; Duration: 2 weeks; Live sessions: 6 live sessions; Format: Live online. For: Marketers and content creators; Anyone responsible for a brand's voice.",
+    "questions": [
+      "How long is AI for Marketing & Content?",
+      "Who is AI for Marketing & Content for?",
+      "Is AI for Marketing & Content for beginners?",
+      "AI for Marketing & Content kitne din ka hai?",
+      "How many sessions in AI for Marketing & Content?",
+      "How long is marketing course?",
+      "Who is marketing course for?",
+      "Is marketing course for beginners?",
+      "marketing course kitne din ka hai?",
+      "How many sessions in marketing course?",
+      "How long is content creation course?",
+      "Who is content creation course for?",
+      "Is content creation course for beginners?",
+      "content creation course kitne din ka hai?",
+      "How many sessions in content creation course?"
+    ]
+  },
+  {
+    "category": "pricing",
+    "url": "/courses/ai-for-marketing-and-content",
+    "live": true,
+    "id": "course-ai-for-marketing-and-content-price",
+    "title": "AI for Marketing & Content: price, start date and how to join",
+    "text": "The fee for AI for Marketing & Content has not been announced yet. Next cohort: announced soon. Join the waitlist: /courses/ai-for-marketing-and-content#apply",
+    "questions": [
+      "How much is AI for Marketing & Content?",
+      "When does AI for Marketing & Content start?",
+      "How do I join AI for Marketing & Content?",
+      "AI for Marketing & Content ki fees kitni hai?",
+      "AI for Marketing & Content kab shuru hoga?",
+      "How much is marketing course?",
+      "When does marketing course start?",
+      "How do I join marketing course?",
+      "marketing course ki fees kitni hai?",
+      "marketing course kab shuru hoga?",
+      "How much is content creation course?",
+      "When does content creation course start?",
+      "How do I join content creation course?",
+      "content creation course ki fees kitni hai?",
+      "content creation course kab shuru hoga?"
+    ]
+  },
+  {
+    "category": "courses",
+    "url": "/courses/ai-for-business-leaders",
+    "live": false,
+    "id": "course-ai-for-business-leaders",
+    "title": "AI for Business Leaders: overview",
+    "text": "AI for Business Leaders (1-day workshop · For managers and executives). AI strategy for decision-makers: where AI creates value, how to measure ROI, and how to roll it out safely across your company. AI for Business Leaders is a live online 1-day workshop designed for managers and executives. Like every IMTA AI Institute course, it is live, practical and built around real tasks — taught by people who build AI for real clients. Related: AI for Professionals, AI Security & Safety, AI for Job Seekers: Interview Prep.",
+    "questions": [
+      "What is AI for Business Leaders?",
+      "Tell me about AI for Business Leaders",
+      "AI for Business Leaders kya hai?",
+      "AI for Business Leaders ke baare mein batayein",
+      "What is leaders workshop?",
+      "Tell me about leaders workshop",
+      "leaders workshop kya hai?",
+      "leaders workshop ke baare mein batayein",
+      "What is executive workshop?",
+      "Tell me about executive workshop",
+      "executive workshop kya hai?",
+      "executive workshop ke baare mein batayein"
+    ]
+  },
+  {
+    "category": "courses",
+    "url": "/courses/ai-for-business-leaders",
+    "live": false,
+    "id": "course-ai-for-business-leaders-learn",
+    "title": "AI for Business Leaders: what you learn",
+    "text": "In AI for Business Leaders you learn to: Identify where AI creates value in your company; Measure the ROI of AI; Roll AI out safely across your company.",
+    "questions": [
+      "What will I learn in AI for Business Leaders?",
+      "Which tools are in AI for Business Leaders?",
+      "AI for Business Leaders mein kya sikhaya jata hai?",
+      "What will I learn in leaders workshop?",
+      "Which tools are in leaders workshop?",
+      "leaders workshop mein kya sikhaya jata hai?",
+      "What will I learn in executive workshop?",
+      "Which tools are in executive workshop?",
+      "executive workshop mein kya sikhaya jata hai?"
+    ]
+  },
+  {
+    "category": "courses",
+    "url": "/courses/ai-for-business-leaders",
+    "live": false,
+    "id": "course-ai-for-business-leaders-format",
+    "title": "AI for Business Leaders: who it is for, length and level",
+    "text": "AI for Business Leaders: Level: For managers and executives; Duration: 1-day workshop; Live sessions: Live workshop; Format: Live online. For: Managers and executives; Decision-makers setting AI strategy.",
+    "questions": [
+      "How long is AI for Business Leaders?",
+      "Who is AI for Business Leaders for?",
+      "Is AI for Business Leaders for beginners?",
+      "AI for Business Leaders kitne din ka hai?",
+      "How many sessions in AI for Business Leaders?",
+      "How long is leaders workshop?",
+      "Who is leaders workshop for?",
+      "Is leaders workshop for beginners?",
+      "leaders workshop kitne din ka hai?",
+      "How many sessions in leaders workshop?",
+      "How long is executive workshop?",
+      "Who is executive workshop for?",
+      "Is executive workshop for beginners?",
+      "executive workshop kitne din ka hai?",
+      "How many sessions in executive workshop?"
+    ]
+  },
+  {
+    "category": "pricing",
+    "url": "/courses/ai-for-business-leaders",
+    "live": true,
+    "id": "course-ai-for-business-leaders-price",
+    "title": "AI for Business Leaders: price, start date and how to join",
+    "text": "The fee for AI for Business Leaders has not been announced yet. Next cohort: announced soon. Join the waitlist: /courses/ai-for-business-leaders#apply",
+    "questions": [
+      "How much is AI for Business Leaders?",
+      "When does AI for Business Leaders start?",
+      "How do I join AI for Business Leaders?",
+      "AI for Business Leaders ki fees kitni hai?",
+      "AI for Business Leaders kab shuru hoga?",
+      "How much is leaders workshop?",
+      "When does leaders workshop start?",
+      "How do I join leaders workshop?",
+      "leaders workshop ki fees kitni hai?",
+      "leaders workshop kab shuru hoga?",
+      "How much is executive workshop?",
+      "When does executive workshop start?",
+      "How do I join executive workshop?",
+      "executive workshop ki fees kitni hai?",
+      "executive workshop kab shuru hoga?"
+    ]
+  },
+  {
+    "id": "flagship-audience",
+    "category": "curriculum",
+    "title": "AI for Professionals: who it is for and what you get",
+    "url": "/flagship",
+    "text": "Who it's for: Professionals in operations, finance, marketing, HR, sales and admin; Managers who want their teams working faster with AI; Job seekers who want AI skills that stand out in interviews; Anyone worried about AI and their job, who would rather get ahead of it. What you get: 24 hours of live, hands-on sessions with recordings; A prompt library and templates for everyday work; Help applying AI to your own job tasks; AI interview preparation and mock interviews; An IMTA AI Institute certificate of completion.",
+    "questions": [
+      "Who is the flagship program for?",
+      "What do I get in AI for Professionals?",
+      "I work in HR, is it useful?",
+      "I work in finance or accounts",
+      "Is it good for managers?",
+      "HR walon ke liye hai?"
+    ],
+    "live": false
+  },
+  {
+    "id": "flagship-format",
+    "category": "curriculum",
+    "title": "AI for Professionals: format",
+    "url": "/flagship",
+    "text": "Duration: 4 weeks. Sessions: 12 live sessions · 2 hours each. Schedule: 3 sessions a week. Mode: Live online, small cohort. Next cohort: January 11, 2027. Fee: PKR 19,999 · SAR 749 · USD 199. Early bird: PKR 14,999 · SAR 549 · USD 149, until December 15, 2026",
+    "questions": [
+      "What is the format of the flagship program?",
+      "How many hours is AI for Professionals?",
+      "How many classes per week?",
+      "Hafte mein kitni classes hain?",
+      "Class kitne ghante ki hai?"
+    ],
+    "live": true
+  },
+  {
+    "id": "curriculum-overview",
+    "category": "curriculum",
+    "title": "AI for Professionals: curriculum overview",
+    "url": "/flagship#curriculum",
+    "text": "12 sessions. Four weeks. One real AI workflow for your job. Week 1: AI Foundations (How modern AI works, Prompting that works, Your AI toolkit). Week 2: AI at Your Desk (Writing & communication, Data & spreadsheets, Research & decisions). Week 3: Automation & Agents (Custom AI assistants, No-code automation, AI agents & responsible use). Week 4: Career & Capstone (Your AI workflow, AI interview prep, Capstone demo day).",
+    "questions": [
+      "What is the curriculum?",
+      "Show me the syllabus",
+      "What topics are covered?",
+      "Syllabus kya hai?",
+      "Course outline",
+      "Curriculum dikhayein",
+      "نصاب کیا ہے؟"
+    ],
+    "live": false
+  },
+  {
+    "id": "curriculum-week-1",
+    "category": "curriculum",
+    "title": "AI for Professionals, week 1: AI Foundations",
+    "url": "/flagship#curriculum",
+    "text": "Week 1, AI Foundations. Session 1, How modern AI works: what LLMs can and can't do, and where they fail. Session 2, Prompting that works: role, context, examples and structured output. Session 3, Your AI toolkit: ChatGPT, Claude, Gemini, Copilot and Perplexity, and when to use each.",
+    "questions": [
+      "What happens in week 1?",
+      "Week 1 mein kya hoga?",
+      "What is session 1?",
+      "Do you teach how modern ai works?",
+      "What is session 2?",
+      "Do you teach prompting that works?",
+      "What is session 3?",
+      "Do you teach your ai toolkit?"
+    ],
+    "live": false
+  },
+  {
+    "id": "curriculum-week-2",
+    "category": "curriculum",
+    "title": "AI for Professionals, week 2: AI at Your Desk",
+    "url": "/flagship#curriculum",
+    "text": "Week 2, AI at Your Desk. Session 4, Writing & communication: emails, reports, proposals and presentations. Session 5, Data & spreadsheets: Excel and Sheets with AI, analysis and charts. Session 6, Research & decisions: fast research, fact-checking and avoiding AI errors.",
+    "questions": [
+      "What happens in week 2?",
+      "Week 2 mein kya hoga?",
+      "What is session 4?",
+      "Do you teach writing & communication?",
+      "What is session 5?",
+      "Do you teach data & spreadsheets?",
+      "What is session 6?",
+      "Do you teach research & decisions?"
+    ],
+    "live": false
+  },
+  {
+    "id": "curriculum-week-3",
+    "category": "curriculum",
+    "title": "AI for Professionals, week 3: Automation & Agents",
+    "url": "/flagship#curriculum",
+    "text": "Week 3, Automation & Agents. Session 7, Custom AI assistants: build GPTs and projects trained on your work. Session 8, No-code automation: connect your tools with Zapier, Make or n8n. Session 9, AI agents & responsible use: agents in practice, data privacy and company policy.",
+    "questions": [
+      "What happens in week 3?",
+      "Week 3 mein kya hoga?",
+      "What is session 7?",
+      "Do you teach custom ai assistants?",
+      "What is session 8?",
+      "Do you teach no-code automation?",
+      "What is session 9?",
+      "Do you teach ai agents & responsible use?"
+    ],
+    "live": false
+  },
+  {
+    "id": "curriculum-week-4",
+    "category": "curriculum",
+    "title": "AI for Professionals, week 4: Career & Capstone",
+    "url": "/flagship#curriculum",
+    "text": "Week 4, Career & Capstone. Session 10, Your AI workflow: design an AI system for your own role. Session 11, AI interview prep: answer AI-skill questions, mock interviews, resume and LinkedIn. Session 12, Capstone demo day: present your workflow and earn your certificate.",
+    "questions": [
+      "What happens in week 4?",
+      "Week 4 mein kya hoga?",
+      "What is session 10?",
+      "Do you teach your ai workflow?",
+      "What is session 11?",
+      "Do you teach ai interview prep?",
+      "What is session 12?",
+      "Do you teach capstone demo day?"
+    ],
+    "live": false
+  },
+  {
+    "id": "pricing-all",
+    "category": "pricing",
+    "title": "Prices",
+    "url": "/apply",
+    "text": "AI for Professionals costs: in Pakistan PKR 14,999 (early bird), regular PKR 19,999; in Saudi Arabia SAR 549 (early bird), regular SAR 749; in every other country USD 149 (early bird), regular USD 199. Early bird is until December 15, 2026. AI & Tech Foundations for Students costs: in Pakistan PKR 1,999 (early bird), regular PKR 2,499; in Saudi Arabia USD 39 (no early-bird price here); in every other country USD 39 (no early-bird price here). Early bird is until December 15, 2026. Fees for the other catalog courses have not been announced. The price shown in the form when you apply is the one that counts.",
+    "questions": [
+      "How much does it cost?",
+      "What are your fees?",
+      "Price list",
+      "Fees kitni hai?",
+      "Course ki qeemat kya hai?",
+      "Kitne paise lagenge?",
+      "What is the price in dollars?",
+      "Saudi riyal mein fees?",
+      "فیس کتنی ہے؟"
+    ],
+    "live": true
+  },
+  {
+    "id": "pricing-early-bird",
+    "category": "pricing",
+    "title": "Early bird",
+    "url": "/apply",
+    "text": "AI for Professionals costs: in Pakistan PKR 14,999 (early bird), regular PKR 19,999; in Saudi Arabia SAR 549 (early bird), regular SAR 749; in every other country USD 149 (early bird), regular USD 199. Early bird is until December 15, 2026. AI & Tech Foundations for Students costs: in Pakistan PKR 1,999 (early bird), regular PKR 2,499; in Saudi Arabia USD 39 (no early-bird price here); in every other country USD 39 (no early-bird price here). Early bird is until December 15, 2026. After that the regular price applies.",
+    "questions": [
+      "Is there an early bird discount?",
+      "When does the early bird end?",
+      "Early bird kab tak hai?",
+      "Is there any offer right now?",
+      "Koi offer chal rahi hai?"
+    ],
+    "live": true
+  },
+  {
+    "id": "pricing-price-lock",
+    "category": "pricing",
+    "title": "Which price applies to me",
+    "url": "/apply",
+    "text": "Your price is fixed when you submit the application. Applying before the early-bird deadline keeps the early-bird price on that application; a new application gets the price of that day.",
+    "questions": [
+      "Will my price change after I apply?",
+      "If I apply early and pay later, which price?",
+      "Baad mein pay karun to kya price hogi?"
+    ],
+    "live": true
+  },
+  {
+    "id": "dates-start",
+    "category": "dates",
+    "title": "Start dates",
+    "url": "/apply",
+    "text": "AI for Professionals starts January 11, 2027. Session days and times have not been announced yet. AI & Tech Foundations for Students starts January 16, 2027. Session days and times have not been announced yet. Other courses: dates are announced to the waitlist.",
+    "questions": [
+      "When do classes start?",
+      "When is the next batch?",
+      "Next cohort date",
+      "Classes kab shuru hongi?",
+      "Agla batch kab hai?",
+      "Start date kya hai?",
+      "کلاسیں کب شروع ہوں گی؟"
+    ],
+    "live": true
+  },
+  {
+    "id": "dates-times",
+    "category": "dates",
+    "title": "Class days and times",
+    "url": "/apply",
+    "text": "AI for Professionals starts January 11, 2027. Session days and times have not been announced yet. AI & Tech Foundations for Students starts January 16, 2027. Session days and times have not been announced yet. Session times are scheduled for each cohort's time zone.",
+    "questions": [
+      "What time are the classes?",
+      "Which days are the sessions?",
+      "Are classes in the evening?",
+      "Weekend classes?",
+      "Class ka time kya hai?",
+      "Kis din class hoti hai?",
+      "Raat ko class hai?",
+      "I work 9 to 5, can I attend?"
+    ],
+    "live": true
+  },
+  {
+    "id": "program-students",
+    "category": "courses",
+    "title": "AI & Tech Foundations for Students",
+    "url": "/apply?program=students",
+    "text": "AI & Tech Foundations for Students is a live enrolment program for students. AI & Tech Foundations for Students costs: in Pakistan PKR 1,999 (early bird), regular PKR 2,499; in Saudi Arabia USD 39 (no early-bird price here); in every other country USD 39 (no early-bird price here). Early bird is until December 15, 2026. AI & Tech Foundations for Students starts January 16, 2027. Session days and times have not been announced yet. Apply: /apply?program=students . A university email or a student ID is needed. Its detailed syllabus is not published on the website yet.",
+    "questions": [
+      "What is AI & Tech Foundations for Students?",
+      "How much is AI & Tech Foundations for Students?",
+      "When does AI & Tech Foundations for Students start?",
+      "AI & Tech Foundations for Students ki fees?",
+      "Student fees kitni hai for AI & Tech Foundations for Students?",
+      "What is AI and Tech Foundations?",
+      "How much is AI and Tech Foundations?",
+      "When does AI and Tech Foundations start?",
+      "AI and Tech Foundations ki fees?",
+      "Student fees kitni hai for AI and Tech Foundations?",
+      "What is the students program?",
+      "How much is the students program?",
+      "When does the students program start?",
+      "the students program ki fees?",
+      "Student fees kitni hai for the students program?"
+    ],
+    "live": true
+  },
+  {
+    "id": "apply-open",
+    "category": "apply",
+    "title": "Are applications open",
+    "url": "/apply",
+    "text": "AI for Professionals: applications are open. AI & Tech Foundations for Students: applications are open.",
+    "questions": [
+      "Are admissions open?",
+      "Is registration open?",
+      "Can I still apply?",
+      "Admissions khule hain?",
+      "Last date to apply?",
+      "Apply karne ki aakhri tareekh?"
+    ],
+    "live": true
+  },
+  {
+    "id": "demo-students-research",
+    "category": "explore",
+    "title": "Example: Research assistance",
+    "url": "/explore#students",
+    "text": "Research assistance with AI. Example: Starting a US history paper on the Dust Bowl. Why the prompt works: States the assignment, length and class so the answer fits the level; Asks for structure (causes, debates, sources), not a finished essay; Sets a clear boundary: “Don't write the paper for me”. Responsible use: AI can be wrong and can invent sources. Verify every fact and cite the original sources you actually read — never the chatbot.",
+    "questions": [
+      "How can AI help with research assistance?",
+      "How do I use AI for research assistance?",
+      "AI se research assistance kaise karein?"
+    ],
+    "live": false
+  },
+  {
+    "id": "demo-students-notes",
+    "category": "explore",
+    "title": "Example: Note-taking",
+    "url": "/explore#students",
+    "text": "Note-taking with AI. Example: Turning messy lecture notes into study notes. Why the prompt works: Pastes your own notes, so the output builds on what you learned in class; Asks for a specific format: terms, summary, questions; Asks AI to flag gaps instead of quietly filling them in. Responsible use: Compare AI-organized notes with your textbook and lecture slides. Your instructor's materials are the source of truth.",
+    "questions": [
+      "How can AI help with note-taking?",
+      "How do I use AI for note-taking?",
+      "AI se note-taking kaise karein?"
+    ],
+    "live": false
+  },
+  {
+    "id": "demo-students-exam",
+    "category": "explore",
+    "title": "Example: Exam preparation",
+    "url": "/explore#students",
+    "text": "Exam preparation with AI. Example: Practicing for a biology quiz. Why the prompt works: Active recall: answering questions beats rereading notes; “One at a time” keeps the answer hidden until you've tried; Grounded in your own notes so it matches your course. Responsible use: Use AI quizzes to practice, never during a real exam or graded assignment unless your instructor allows it.",
+    "questions": [
+      "How can AI help with exam preparation?",
+      "How do I use AI for exam preparation?",
+      "AI se exam preparation kaise karein?"
+    ],
+    "live": false
+  },
+  {
+    "id": "demo-students-concepts",
+    "category": "explore",
+    "title": "Example: Understanding difficult concepts",
+    "url": "/explore#students",
+    "text": "Understanding difficult concepts with AI. Example: Getting stuck on “opportunity cost” in economics. Why the prompt works: Sets the level (“first-year student”) so the language fits; Asks for an everyday example to make the idea concrete; Ends with a check question, so you test yourself instead of just nodding along. Responsible use: If an explanation doesn't match your textbook, trust the textbook and ask your instructor or TA.",
+    "questions": [
+      "How can AI help with understanding difficult concepts?",
+      "How do I use AI for understanding difficult concepts?",
+      "AI se understanding difficult concepts kaise karein?"
+    ],
+    "live": false
+  },
+  {
+    "id": "demo-students-project",
+    "category": "explore",
+    "title": "Example: Project planning",
+    "url": "/explore#students",
+    "text": "Project planning with AI. Example: Organizing a four-week group project. Why the prompt works: Gives the constraints: group size, timeline, topic and output; Asks for a table — easy to share with the group; Asks for fair roles, which prevents last-minute surprises. Responsible use: Use the plan as a starting point. Agree on roles together and follow your instructor's group-work guidelines.",
+    "questions": [
+      "How can AI help with project planning?",
+      "How do I use AI for project planning?",
+      "AI se project planning kaise karein?"
+    ],
+    "live": false
+  },
+  {
+    "id": "demo-students-responsible",
+    "category": "explore",
+    "title": "Example: Responsible AI use",
+    "url": "/explore#students",
+    "text": "Responsible AI use with AI. Example: What happens when you ask AI to do the assignment. Why the prompt works: Shows the line between getting help and getting it done for you; Turns AI into a coach: brainstorming, outlining and feedback; Points back to the real authority — your instructor's policy. Responsible use: Submitting AI-written work as your own can count as academic dishonesty. When in doubt, ask your instructor before using AI.",
+    "questions": [
+      "How can AI help with responsible ai use?",
+      "How do I use AI for responsible ai use?",
+      "AI se responsible ai use kaise karein?"
+    ],
+    "live": false
+  },
+  {
+    "id": "demo-careers-resume",
+    "category": "explore",
+    "title": "Example: Resume (CV) improvement",
+    "url": "/explore#careers",
+    "text": "Resume (CV) improvement with AI. Example: Strengthening a weak resume bullet. Why the prompt works: Names the target role so the wording fits the job; Asks for options, so you choose what sounds like you; Asks for placeholders instead of made-up numbers. Responsible use: Never add results, titles or skills you don't have. Employers check, and every claim should be true.",
+    "questions": [
+      "How can AI help with resume (cv) improvement?",
+      "How do I use AI for resume (cv) improvement?",
+      "AI se resume (cv) improvement kaise karein?"
+    ],
+    "live": false
+  },
+  {
+    "id": "demo-careers-linkedin",
+    "category": "explore",
+    "title": "Example: LinkedIn profile preparation",
+    "url": "/explore#careers",
+    "text": "LinkedIn profile preparation with AI. Example: Writing a headline and About section as a recent graduate. Why the prompt works: Shares real skills and experience for the AI to work from; Specifies the target role and the tone; Keeps placeholders for details only you can fill in. Responsible use: Edit the draft so it sounds like you. Don't list skills you can't demonstrate in an interview.",
+    "questions": [
+      "How can AI help with linkedin profile preparation?",
+      "How do I use AI for linkedin profile preparation?",
+      "AI se linkedin profile preparation kaise karein?"
+    ],
+    "live": false
+  },
+  {
+    "id": "demo-careers-interview",
+    "category": "explore",
+    "title": "Example: Mock interview practice",
+    "url": "/explore#careers",
+    "text": "Mock interview practice with AI. Example: Practicing a behavioral interview question. Why the prompt works: Gives the AI a role and the job you're interviewing for; “Wait for my answer” makes it a real practice conversation; A named framework (STAR) makes the feedback specific. Responsible use: Practice out loud and in your own words. Memorized AI scripts tend to sound unnatural in real interviews.",
+    "questions": [
+      "How can AI help with mock interview practice?",
+      "How do I use AI for mock interview practice?",
+      "AI se mock interview practice kaise karein?"
+    ],
+    "live": false
+  },
+  {
+    "id": "demo-careers-skills",
+    "category": "explore",
+    "title": "Example: Career skill development",
+    "url": "/explore#careers",
+    "text": "Career skill development with AI. Example: Planning to learn spreadsheet skills for an office job. Why the prompt works: States your starting level and the time you really have; Asks for a plan you can follow week by week; Pairs every topic with hands-on practice. Responsible use: Use a plan to guide real practice. Only list a skill on your resume once you can use it without AI help.",
+    "questions": [
+      "How can AI help with career skill development?",
+      "How do I use AI for career skill development?",
+      "AI se career skill development kaise karein?"
+    ],
+    "live": false
+  },
+  {
+    "id": "demo-productivity-email",
+    "category": "explore",
+    "title": "Example: Email writing",
+    "url": "/explore#productivity",
+    "text": "Email writing with AI. Example: Following up after a client meeting. Why the prompt works: Lists exactly what the email must include; Sets tone and length so there's less to edit; Placeholders keep the specifics in your hands. Responsible use: Read every AI draft before sending, and don't paste confidential client details into tools your company hasn't approved.",
+    "questions": [
+      "How can AI help with email writing?",
+      "How do I use AI for email writing?",
+      "AI se email writing kaise karein?"
+    ],
+    "live": false
+  },
+  {
+    "id": "demo-productivity-report",
+    "category": "explore",
+    "title": "Example: Report generation",
+    "url": "/explore#productivity",
+    "text": "Report generation with AI. Example: Turning bullet notes into a weekly status report. Why the prompt works: Your notes supply the facts; AI only organizes them; Fixed headings make every week's report consistent; Names the audience — your manager. Responsible use: Check that the report doesn't add anything that wasn't in your notes before you share it.",
+    "questions": [
+      "How can AI help with report generation?",
+      "How do I use AI for report generation?",
+      "AI se report generation kaise karein?"
+    ],
+    "live": false
+  },
+  {
+    "id": "demo-productivity-spreadsheet",
+    "category": "explore",
+    "title": "Example: Spreadsheet analysis",
+    "url": "/explore#productivity",
+    "text": "Spreadsheet analysis with AI. Example: Finding which region grew fastest. Why the prompt works: Describes the columns so the formula fits your sheet; Asks for a plain-language explanation, not just a formula; A worked example makes the answer easy to check. Responsible use: Test formulas on a copy of your file, and spot-check a few results by hand.",
+    "questions": [
+      "How can AI help with spreadsheet analysis?",
+      "How do I use AI for spreadsheet analysis?",
+      "AI se spreadsheet analysis kaise karein?"
+    ],
+    "live": false
+  },
+  {
+    "id": "demo-productivity-research",
+    "category": "explore",
+    "title": "Example: Research",
+    "url": "/explore#productivity",
+    "text": "Research with AI. Example: Preparing a balanced brief for a team discussion. Why the prompt works: Asks for balance, not a one-sided argument; Names the format and the audience; Asks AI to list what needs fact-checking. Responsible use: AI summaries are a starting point. Confirm key facts in reliable, current sources and cite them.",
+    "questions": [
+      "How can AI help with research?",
+      "How do I use AI for research?",
+      "AI se research kaise karein?"
+    ],
+    "live": false
+  },
+  {
+    "id": "demo-productivity-workflow",
+    "category": "explore",
+    "title": "Example: Everyday workflow improvements",
+    "url": "/explore#productivity",
+    "text": "Everyday workflow improvements with AI. Example: Turning meeting notes into action items. Why the prompt works: A repeatable task — perfect for AI; A table makes owners and deadlines easy to scan; A small habit that saves time after every meeting. Responsible use: Confirm owners and dates with your team. AI can misread who agreed to what.",
+    "questions": [
+      "How can AI help with everyday workflow improvements?",
+      "How do I use AI for everyday workflow improvements?",
+      "AI se everyday workflow improvements kaise karein?"
+    ],
+    "live": false
+  },
+  {
+    "id": "demo-automation",
+    "category": "explore",
+    "title": "Example: how an AI automation works",
+    "url": "/explore#automation",
+    "text": "1 · Trigger: A new message arrives. Something happens that starts the workflow — here, a new message lands in a shared support inbox. 2 · AI processing: AI reads and labels it. An AI step summarizes the message, picks a category and estimates urgency. 3 · Decision: Is it urgent?. A simple rule checks the AI's urgency label and chooses a path. 4 · Automated action: The right thing happens. The workflow takes action automatically — and a person reviews anything sent to customers.",
+    "questions": [
+      "How does an AI automation work?",
+      "What is a workflow?",
+      "What is AI automation?",
+      "AI automation kya hoti hai?"
+    ],
+    "live": false
+  },
+  {
+    "id": "legal-privacy-0",
+    "category": "privacy",
+    "title": "Privacy Policy: Information you give us",
+    "url": "/privacy",
+    "text": "When you apply for a program or join a waitlist, we collect: Your full name (printed on your certificate), email address, WhatsApp number and country The program or course, your role or which option best describes you, and any message you add For students: your university, and an image of your student ID if you do not use a university email If you ask for a scholarship: your reference and any note. Only our admissions staff see these Your payment method, the price shown to you, any group or referral code, and how you heard about us If you pay by bank, JazzCash or Easypaisa: your payment screenshot and the details read from it (amount, transaction ID, date, names and the last digits of the receiving account) Campaign tags (UTM parameters) in the link that brought you here, kept in your browser until you close the tab",
+    "questions": [
+      "Information you give us in the Privacy Policy"
+    ],
+    "live": false
+  },
+  {
+    "id": "legal-privacy-1",
+    "category": "privacy",
+    "title": "Privacy Policy: Team training requests",
+    "url": "/privacy",
+    "text": "When you ask about training for your company, we collect: Company name, work email, team size and country Your preferred format (online or on-site) and timeline Any notes you add, and campaign tags (UTM parameters) in the link that brought you here",
+    "questions": [
+      "Team training requests in the Privacy Policy"
+    ],
+    "live": false
+  },
+  {
+    "id": "legal-privacy-2",
+    "category": "privacy",
+    "title": "Privacy Policy: Information collected automatically",
+    "url": "/privacy",
+    "text": "When you submit a form, we also record the page you submitted it from, your browser's user-agent string, the time of submission and a one-way hashed (salted) version of your IP address. We do not store your raw IP address. To stop spam and abuse, we keep short-lived rate-limit records that contain only hashed values of your IP address and email address. These are usually deleted within about a day. We use only the cookies this website needs to work, such as staff sign-in. We do not use analytics, advertising or tracking cookies. You can block cookies in your browser.",
+    "questions": [
+      "Information collected automatically in the Privacy Policy"
+    ],
+    "live": false
+  },
+  {
+    "id": "legal-privacy-3",
+    "category": "privacy",
+    "title": "Privacy Policy: How we use your information",
+    "url": "/privacy",
+    "text": "We do not sell, trade or rent your personal information, and we do not use it for advertising. To review your application or request and contact you about it To tell you about cohort dates if you join a waitlist To arrange training for your company if you send a team request To process payments and send you messages about your application, payment and classes To protect the website and our forms from spam, fraud and abuse To meet legal obligations and enforce our terms",
+    "questions": [
+      "How we use your information in the Privacy Policy"
+    ],
+    "live": false
+  },
+  {
+    "id": "legal-privacy-4",
+    "category": "privacy",
+    "title": "Privacy Policy: Where your information is stored",
+    "url": "/privacy",
+    "text": "Form submissions and uploaded files are stored with Supabase, our database and file storage provider. Uploaded files are private. Access is restricted to our server and to authorized IMTA staff. Our website hosting provider may keep standard server logs, such as IP addresses and request times, for security and reliability. Our team works in Pakistan, Saudi Arabia and the United States, so your information may be accessed from those countries.",
+    "questions": [
+      "Where your information is stored in the Privacy Policy"
+    ],
+    "live": false
+  },
+  {
+    "id": "legal-privacy-5",
+    "category": "privacy",
+    "title": "Privacy Policy: Sharing",
+    "url": "/privacy",
+    "text": "To check a payment screenshot, we send only that image to an AI provider (OpenAI), without your application details. A person makes the decision. Card payments are processed by Stripe; we do not see or store your card number. If you use the chat on this website, your messages are sent to an AI provider (OpenAI) to write the replies. We do not keep the conversation. Please do not enter personal or payment details. We share your information only with service providers that help us run the website (such as our database, hosting, email, WhatsApp and payment providers), within IMTA to respond to you, when the law, a court or a government authority requires it, in a merger or acquisition of our business, or when you ask us to. Links to Facebook, Instagram and other sites take you to services with their own privacy policies.",
+    "questions": [
+      "Sharing in the Privacy Policy"
+    ],
+    "live": false
+  },
+  {
+    "id": "legal-privacy-6",
+    "category": "privacy",
+    "title": "Privacy Policy: How we protect it",
+    "url": "/privacy",
+    "text": "We use technical and organizational measures to protect your information, including encrypted connections (HTTPS), private file storage and access limited to authorized staff. No method of sending or storing data over the internet is completely secure, so we cannot guarantee absolute security.",
+    "questions": [
+      "How we protect it in the Privacy Policy"
+    ],
+    "live": false
+  },
+  {
+    "id": "legal-privacy-7",
+    "category": "privacy",
+    "title": "Privacy Policy: How long we keep it",
+    "url": "/privacy",
+    "text": "We keep your information only as long as we need it to run our courses, meet legal obligations or resolve disputes, and then delete or anonymize it securely. Payment screenshots and student ID images are deleted 6 months after your cohort ends. A student ID uploaded for an application that was never submitted is deleted after about a day. An application that is never paid expires when its seat hold ends and is deleted about a week later.",
+    "questions": [
+      "How long we keep it in the Privacy Policy"
+    ],
+    "live": false
+  },
+  {
+    "id": "legal-privacy-8",
+    "category": "privacy",
+    "title": "Privacy Policy: Your choices and rights",
+    "url": "/privacy",
+    "text": "Depending on where you live, you may have the right to: See the personal information we hold about you Correct information that is wrong Ask us to delete your information Stop receiving marketing messages from us Receive a copy of your information in a portable format",
+    "questions": [
+      "Your choices and rights in the Privacy Policy"
+    ],
+    "live": false
+  },
+  {
+    "id": "legal-privacy-9",
+    "category": "privacy",
+    "title": "Privacy Policy: How to use your rights",
+    "url": "/privacy",
+    "text": "Email institute@imta.io from the address you used and we will respond as soon as we can.",
+    "questions": [
+      "How to use your rights in the Privacy Policy"
+    ],
+    "live": false
+  },
+  {
+    "id": "legal-privacy-10",
+    "category": "privacy",
+    "title": "Privacy Policy: Children",
+    "url": "/privacy",
+    "text": "Our website and courses are not intended for anyone under 13, and we do not knowingly collect their information. If we learn that we have, we will delete it.",
+    "questions": [
+      "Children in the Privacy Policy"
+    ],
+    "live": false
+  },
+  {
+    "id": "legal-privacy-11",
+    "category": "privacy",
+    "title": "Privacy Policy: Changes to this policy",
+    "url": "/privacy",
+    "text": "If we change this policy, we will update this page and the \"Last updated\" date at the top. For significant changes we will ask for your consent where the law requires it.",
+    "questions": [
+      "Changes to this policy in the Privacy Policy"
+    ],
+    "live": false
+  },
+  {
+    "id": "legal-privacy-12",
+    "category": "privacy",
+    "title": "Privacy Policy: Contact us",
+    "url": "/privacy",
+    "text": "Email institute@imta.io. Phone +92 311 6886608. Address: 6th Road Center, 4th Floor, Office 407, 6th Road, Rawalpindi, Pakistan.",
+    "questions": [
+      "Contact us in the Privacy Policy"
+    ],
+    "live": false
+  },
+  {
+    "id": "legal-terms-0",
+    "category": "privacy",
+    "title": "Terms of Service: Applications and waitlists",
+    "url": "/terms",
+    "text": "Submitting an application or joining a waitlist does not guarantee a place in a course. Your place is confirmed only when our team confirms it with you in writing and any fee due has been paid. Please give accurate information in our forms. We may decline an application at our discretion.",
+    "questions": [
+      "Applications and waitlists in the Terms of Service"
+    ],
+    "live": false
+  },
+  {
+    "id": "legal-terms-1",
+    "category": "privacy",
+    "title": "Terms of Service: Fees and refunds",
+    "url": "/terms",
+    "text": "Fees are as shown on this website or as confirmed to you by our team before you pay. Refunds follow the refund policy published on this website at the time you enroll.",
+    "questions": [
+      "Fees and refunds in the Terms of Service"
+    ],
+    "live": false
+  },
+  {
+    "id": "legal-terms-2",
+    "category": "privacy",
+    "title": "Terms of Service: Live sessions and recordings",
+    "url": "/terms",
+    "text": "Sessions are recorded so enrolled participants can catch up. Recordings are for your own learning only. Please do not share, publish or redistribute them.",
+    "questions": [
+      "Live sessions and recordings in the Terms of Service"
+    ],
+    "live": false
+  },
+  {
+    "id": "legal-terms-3",
+    "category": "privacy",
+    "title": "Terms of Service: Course materials",
+    "url": "/terms",
+    "text": "Course materials, including slides, templates and prompt libraries, belong to IMTA or its licensors. You may use them for your own learning and in your own work. You may not resell them or publish them as your own course or product.",
+    "questions": [
+      "Course materials in the Terms of Service"
+    ],
+    "live": false
+  },
+  {
+    "id": "legal-terms-4",
+    "category": "privacy",
+    "title": "Terms of Service: Certificates",
+    "url": "/terms",
+    "text": "Certificates of completion are issued to participants who meet the completion requirements of their course, as explained during the course.",
+    "questions": [
+      "Certificates in the Terms of Service"
+    ],
+    "live": false
+  },
+  {
+    "id": "legal-terms-5",
+    "category": "privacy",
+    "title": "Terms of Service: Third-party AI tools",
+    "url": "/terms",
+    "text": "Our courses use third-party tools such as ChatGPT, Claude, Gemini, Copilot, Zapier, Make and n8n. Your use of these tools is governed by their own terms, and you are responsible for your own accounts and any plan costs. Do not enter confidential information into these tools unless you are allowed to share it.",
+    "questions": [
+      "Third-party AI tools in the Terms of Service"
+    ],
+    "live": false
+  },
+  {
+    "id": "legal-terms-6",
+    "category": "privacy",
+    "title": "Terms of Service: Acceptable use",
+    "url": "/terms",
+    "text": "Do not misuse this website or its forms, including sending spam, submitting false information, attempting to break our security or collecting data from the site by automated means.",
+    "questions": [
+      "Acceptable use in the Terms of Service"
+    ],
+    "live": false
+  },
+  {
+    "id": "legal-terms-7",
+    "category": "privacy",
+    "title": "Terms of Service: No guaranteed outcomes",
+    "url": "/terms",
+    "text": "We work to make our courses practical and useful, but we cannot guarantee any particular result, such as a job offer, interview outcome, promotion or business result.",
+    "questions": [
+      "No guaranteed outcomes in the Terms of Service"
+    ],
+    "live": false
+  },
+  {
+    "id": "legal-terms-8",
+    "category": "privacy",
+    "title": "Terms of Service: Limitation of liability",
+    "url": "/terms",
+    "text": "To the extent permitted by law, this website and its content are provided as is, and we are not liable for indirect or consequential losses arising from your use of the website or our courses.",
+    "questions": [
+      "Limitation of liability in the Terms of Service"
+    ],
+    "live": false
+  },
+  {
+    "id": "legal-terms-9",
+    "category": "privacy",
+    "title": "Terms of Service: Changes to these terms",
+    "url": "/terms",
+    "text": "We may update these terms. The version on this page at the time you use the website applies.",
+    "questions": [
+      "Changes to these terms in the Terms of Service"
+    ],
+    "live": false
+  },
+  {
+    "id": "legal-terms-10",
+    "category": "privacy",
+    "title": "Terms of Service: Contact us",
+    "url": "/terms",
+    "text": "Email institute@imta.io. Phone +92 311 6886608. Address: 6th Road Center, 4th Floor, Office 407, 6th Road, Rawalpindi, Pakistan.",
+    "questions": [
+      "Contact us in the Terms of Service"
+    ],
+    "live": false
+  }
+]

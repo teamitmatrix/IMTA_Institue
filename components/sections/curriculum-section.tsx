@@ -1,5 +1,6 @@
 import { Award } from "lucide-react";
 import { curriculum, curriculumHeading } from "@/data/curriculum";
+import { certificateRule } from "@/data/flagship";
 import { Section } from "@/components/ui/section";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { Reveal } from "@/components/interactive/reveal";
@@ -12,7 +13,7 @@ export function CurriculumSection() {
   return (
     <Section id="curriculum" aria-labelledby="curriculum-title" tone="muted">
       <Reveal>
-        <SectionHeading id="curriculum-title" eyebrow="Curriculum" title={curriculumHeading} className="max-w-3xl" />
+        <SectionHeading id="curriculum-title" eyebrow="AI for Professionals · Curriculum" title={curriculumHeading} className="max-w-3xl" />
       </Reveal>
 
       <div className="relative mt-14">
@@ -77,6 +78,9 @@ export function CurriculumSection() {
           })}
         </ol>
       </div>
+      <p className="mt-8 max-w-3xl leading-relaxed text-ink-muted">
+        <span className="font-semibold text-ink">Certificate of completion.</span> {certificateRule}
+      </p>
     </Section>
   );
 }

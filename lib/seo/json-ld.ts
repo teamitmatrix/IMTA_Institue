@@ -1,4 +1,4 @@
-import type { Course, FaqItem } from "@/types/content";
+import type { Course, FaqItem, FeeAmount } from "@/types/content";
 import { site } from "@/data/site";
 import { siteUrl } from "@/lib/env/public";
 
@@ -11,7 +11,7 @@ export function organizationJsonLd() {
     "@id": `${siteUrl}/#organization`,
     name: site.name,
     url: siteUrl,
-    logo: `${siteUrl}/images/logo1.jpeg`,
+    logo: `${siteUrl}/images/imta-logo.png`,
     email: site.contactEmail,
     description: site.description,
     parentOrganization: { "@type": "Organization", name: site.parent.name, url: site.parent.url },
@@ -35,7 +35,10 @@ export function websiteJsonLd() {
  * Course structured data — facts only. No `offers`/price until a real price
  * is configured, and no ratings or reviews (none exist).
  */
-export function courseJsonLd(course: Course, options: { path?: string; startDate?: string | null } = {}) {
+export function courseJsonLd(
+  course: Course,
+  options: { path?: string; startDate?: string | null; fees?: FeeAmount[] } = {},
+) {
   const { liveSessions, sessionLength } = course.format;
   // Workload only where the source states both counts (flagship: 12 × 2 hours = PT24H).
   const hoursPerSession = Number(sessionLength?.match(/^(\d+) hours?/)?.[1] ?? 0);
@@ -57,6 +60,17 @@ export function courseJsonLd(course: Course, options: { path?: string; startDate
       ...(hours ? { courseWorkload: `PT${hours}H` } : {}),
       ...(options.startDate ? { startDate: options.startDate } : {}),
     },
+    // Only real, configured fees (data/enrollment.ts) — never a placeholder price.
+    ...(options.fees && options.fees.length > 0
+      ? {
+          offers: options.fees.map((fee) => ({
+            "@type": "Offer",
+            category: "Paid",
+            price: fee.amount,
+            priceCurrency: fee.currency,
+          })),
+        }
+      : {}),
   };
 }
 

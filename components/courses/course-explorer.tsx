@@ -2,7 +2,7 @@
 
 import { useId, useState } from "react";
 import { Search, X } from "lucide-react";
-import type { AudienceKey, Course } from "@/types/content";
+import type { AudienceKey, Course, CourseSlug, OfferingSummary } from "@/types/content";
 import { audienceFilters, formatFilters, isWorkshop, type FormatFilterKey } from "@/data/courses";
 import { CourseCard } from "@/components/courses/course-card";
 import { cn } from "@/lib/utils/cn";
@@ -11,6 +11,8 @@ type AudienceFilter = AudienceKey | "all";
 
 type CourseExplorerProps = {
   courses: Course[];
+  /** Pre-formatted fee and start date per course (from the server). */
+  offerings?: Partial<Record<CourseSlug, OfferingSummary>>;
   headingLevel?: "h2" | "h3";
   /** Adds search and format filters (used on /courses). */
   advanced?: boolean;
@@ -32,7 +34,7 @@ function matchesQuery(course: Course, query: string): boolean {
  * Course discovery (BRD §E-5). All cards are in the server-rendered HTML;
  * filtering is progressive enhancement.
  */
-export function CourseExplorer({ courses, headingLevel, advanced = false }: CourseExplorerProps) {
+export function CourseExplorer({ courses, offerings, headingLevel, advanced = false }: CourseExplorerProps) {
   const [audience, setAudience] = useState<AudienceFilter>("all");
   const [format, setFormat] = useState<FormatFilterKey>("all");
   const [query, setQuery] = useState("");
@@ -151,7 +153,7 @@ export function CourseExplorer({ courses, headingLevel, advanced = false }: Cour
           {visible.map((course) => (
             // Keyed by filter so cards replay a CSS entrance when results change.
             <li key={`${audience}-${format}-${course.slug}`} className="animate-fade-up">
-              <CourseCard course={course} headingLevel={headingLevel} />
+              <CourseCard course={course} offering={offerings?.[course.slug]} headingLevel={headingLevel} />
             </li>
           ))}
         </ul>

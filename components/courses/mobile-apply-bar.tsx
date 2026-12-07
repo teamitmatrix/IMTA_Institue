@@ -8,7 +8,15 @@ import { cn } from "@/lib/utils/cn";
  * Mobile-only bottom bar keeping the enrollment CTA in reach. Hides while
  * the application form (#apply) is on screen.
  */
-export function MobileApplyBar({ courseName, meta }: { courseName: string; meta: string }) {
+export function MobileApplyBar({
+  courseName,
+  meta,
+  ctaLabel = "Apply",
+}: {
+  courseName: string;
+  meta: string;
+  ctaLabel?: string;
+}) {
   const [formVisible, setFormVisible] = useState(false);
 
   useEffect(() => {
@@ -35,7 +43,7 @@ export function MobileApplyBar({ courseName, meta }: { courseName: string; meta:
           <p className="truncate text-xs text-ink-subtle">{meta}</p>
         </div>
         <ButtonLink href="#apply" size="sm" tabIndex={formVisible ? -1 : undefined}>
-          Apply
+          {ctaLabel}
         </ButtonLink>
       </div>
     </div>

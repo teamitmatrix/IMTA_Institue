@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
-import type { Course } from "@/types/content";
+import type { Course, OfferingSummary } from "@/types/content";
+import { getPaidToolsNote } from "@/data/courses";
 import { CourseBadges } from "@/components/courses/course-badges";
 import { CourseFacts } from "@/components/courses/course-facts";
 import { Card } from "@/components/ui/card";
@@ -9,8 +10,18 @@ import { Card } from "@/components/ui/card";
  * Course card (BRD §F). The whole card is one link (stretched title link)
  * so there are no nested interactive elements.
  */
-export function CourseCard({ course, headingLevel = "h3" }: { course: Course; headingLevel?: "h2" | "h3" }) {
+export function CourseCard({
+  course,
+  offering,
+  headingLevel = "h3",
+}: {
+  course: Course;
+  /** Pre-formatted fee and start date (server-formatted). */
+  offering?: OfferingSummary;
+  headingLevel?: "h2" | "h3";
+}) {
   const Heading = headingLevel;
+  const paidToolsNote = getPaidToolsNote(course);
 
   return (
     <Card
@@ -39,9 +50,12 @@ export function CourseCard({ course, headingLevel = "h3" }: { course: Course; he
         </Link>
       </Heading>
 
-      <p className="mt-3 flex-1 text-[0.95rem] leading-relaxed text-ink-muted">{course.description}</p>
+      <div className="mt-3 flex-1">
+        <p className="text-[0.95rem] leading-relaxed text-ink-muted">{course.description}</p>
+        {paidToolsNote ? <p className="mt-3 text-xs leading-relaxed text-ink-subtle">{paidToolsNote}</p> : null}
+      </div>
 
-      <CourseFacts course={course} className="mt-6 border-t border-line pt-5" />
+      <CourseFacts course={course} offering={offering} className="mt-6 border-t border-line pt-5" />
     </Card>
   );
 }

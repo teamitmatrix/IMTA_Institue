@@ -1,75 +1,111 @@
 import "server-only";
 import { cacheLife, cacheTag } from "next/cache";
-import type { CohortConfig } from "@/types/content";
-import { cohort as fallbackCohort } from "@/data/site";
+import type { CourseOffering, CourseSlug, FeeAmount } from "@/types/content";
+import { courses } from "@/data/courses";
+import { courseOfferings, currencies } from "@/data/enrollment";
+import { courseProgram } from "@/data/programs";
 import { isSupabaseConfigured } from "@/lib/env/public";
 import { createPublicClient } from "@/lib/supabase/public";
+import { getPrograms } from "@/lib/data/programs";
+import { programFees } from "@/lib/enrollment/display";
 
-const FLAGSHIP_SLUG = "ai-for-professionals";
+type PublishedCohortRow = {
+  course_slug: string;
+  start_date: string | null;
+  session_times: string | null;
+  time_zone: string | null;
+  fee_amount: number | null;
+  fee_currency: string;
+};
 
 /**
- * US-friendly time-zone label. IANA zones ("America/New_York") become the
- * generic US abbreviation ("ET"), so the label stays right across daylight
- * saving; anything else (e.g. "ET") is shown as entered.
+ * Published, upcoming (or undated) cohort rows, earliest start first.
+ * Returns [] when Supabase isn't configured or the read fails, so the site
+ * falls back to data/enrollment.ts instead of breaking.
  */
-export function formatTimeZone(timeZone: string, onDate?: string | null): string {
+async function readPublishedCohorts(today: string): Promise<PublishedCohortRow[]> {
+  if (!isSupabaseConfigured()) return [];
   try {
-    const date = onDate ? new Date(`${onDate}T12:00:00Z`) : new Date(Date.UTC(2026, 0, 15));
-    const part = new Intl.DateTimeFormat("en-US", { timeZone, timeZoneName: "shortGeneric" })
-      .formatToParts(date)
-      .find((p) => p.type === "timeZoneName")?.value;
-    return part ?? timeZone;
-  } catch {
-    return timeZone; // not an IANA zone — keep what staff entered
+    const { data, error } = await createPublicClient()
+      .from("cohort_information")
+      .select("course_slug, start_date, session_times, time_zone, fee_amount, fee_currency")
+      .eq("is_published", true)
+      .or(`start_date.is.null,start_date.gte.${today}`)
+      .order("start_date", { ascending: true, nullsFirst: false });
+    if (error) {
+      console.error("[cohort] read failed, using config:", error.message);
+      return [];
+    }
+    return data ?? [];
+  } catch (error) {
+    console.error("[cohort] unexpected error, using config:", error instanceof Error ? error.message : error);
+    return [];
   }
 }
 
+/** Config fees plus the cohort row's fee (which wins for its currency), in display order. */
+function mergeFees(configFees: Record<string, number | null>, row: PublishedCohortRow | undefined): FeeAmount[] {
+  const byCurrency = new Map<string, number>();
+  for (const [currency, amount] of Object.entries(configFees)) {
+    if (amount !== null) byCurrency.set(currency, amount);
+  }
+  if (row && row.fee_amount !== null) byCurrency.set(row.fee_currency, Number(row.fee_amount));
+
+  const rank = (currency: string) => {
+    const i = (currencies as readonly string[]).indexOf(currency);
+    return i === -1 ? currencies.length : i;
+  };
+  return [...byCurrency.entries()]
+    .map(([currency, amount]) => ({ currency, amount }))
+    .sort((a, b) => rank(a.currency) - rank(b.currency) || a.currency.localeCompare(b.currency));
+}
+
 /**
- * The next published flagship cohort from `cohort_information`.
+ * Fees and next-cohort details for every course.
  *
  * - Cached for an hour (pages stay static; `revalidateTag("cohorts")` refreshes sooner).
  * - Reads with the publishable key; RLS only exposes published rows.
- * - Every field falls back to data/site.ts, which shows "Announced soon"
- *   instead of inventing dates, times or prices.
+ * - A course linked to an enrolment program (data/programs.ts) takes its price and
+ *   start date from it, so the site and the application always agree.
+ * - Missing values stay null — nothing is invented. A start date in the past
+ *   is dropped, which puts the course back in waitlist mode.
  */
-export async function getFlagshipCohort(): Promise<CohortConfig> {
+export async function getCourseOfferings(): Promise<Record<CourseSlug, CourseOffering>> {
   "use cache";
   cacheLife("hours");
   cacheTag("cohorts");
 
-  if (!isSupabaseConfigured()) return fallbackCohort;
+  const now = new Date();
+  const today = now.toISOString().slice(0, 10);
+  const [rows, programs] = await Promise.all([readPublishedCohorts(today), getPrograms()]);
 
-  try {
-    const today = new Date().toISOString().slice(0, 10);
-    const { data, error } = await createPublicClient()
-      .from("cohort_information")
-      .select("start_date, session_times, time_zone, fee_amount, fee_currency")
-      .eq("course_slug", FLAGSHIP_SLUG)
-      .eq("is_published", true)
-      .or(`start_date.is.null,start_date.gte.${today}`)
-      .order("start_date", { ascending: true, nullsFirst: false })
-      .limit(1)
-      .maybeSingle();
+  return Object.fromEntries(
+    courses.map((course) => {
+      const config = courseOfferings[course.slug];
+      const row = rows.find((r) => r.course_slug === course.slug);
+      const programSlug = courseProgram[course.slug];
+      const program = programSlug ? programs[programSlug] : null;
+      const startDate = program?.startDate ?? row?.start_date ?? config.cohort.startDate;
+      const isClosed = program !== null && !program.isOpen;
+      const upcomingStart = startDate && startDate >= today && !isClosed ? startDate : null;
 
-    if (error) {
-      console.error("[cohort] read failed, using fallback:", error.message);
-      return fallbackCohort;
-    }
-    if (!data) return fallbackCohort;
+      const offering: CourseOffering = {
+        ...(program ? programFees(program, now) : { fees: mergeFees(config.fees, row) }),
+        cohort: {
+          startDate: upcomingStart,
+          sessionDays: program?.scheduleText ?? config.cohort.sessionDays,
+          // A program's schedule text already includes its times.
+          sessionTimes: program?.scheduleText ? null : (row?.session_times ?? config.cohort.sessionTimes),
+          timeZone: row?.time_zone ?? config.cohort.timeZone,
+          language: config.cohort.language,
+        },
+        isScheduled: upcomingStart !== null,
+      };
+      return [course.slug, offering];
+    }),
+  ) as Record<CourseSlug, CourseOffering>;
+}
 
-    const sessionTimes = data.session_times
-      ? data.time_zone
-        ? `${data.session_times} ${formatTimeZone(data.time_zone, data.start_date)}`
-        : data.session_times
-      : null;
-
-    return {
-      nextCohortStart: data.start_date ?? fallbackCohort.nextCohortStart,
-      fee: data.fee_amount !== null ? { amount: Number(data.fee_amount), currency: data.fee_currency } : fallbackCohort.fee,
-      sessionTimes: sessionTimes ?? fallbackCohort.sessionTimes,
-    };
-  } catch (error) {
-    console.error("[cohort] unexpected error, using fallback:", error instanceof Error ? error.message : error);
-    return fallbackCohort;
-  }
+export async function getCourseOffering(slug: CourseSlug): Promise<CourseOffering> {
+  return (await getCourseOfferings())[slug];
 }

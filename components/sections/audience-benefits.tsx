@@ -13,7 +13,7 @@ export function AudienceBenefits() {
   ];
 
   return (
-    <Section aria-label="Who the program is for and what you get">
+    <Section aria-label="AI for Professionals: who it is for and what you get">
       <div className="grid gap-5 lg:grid-cols-2">
         {columns.map((col, i) => (
           <Reveal key={col.id} delay={i * 0.08} className="h-full">

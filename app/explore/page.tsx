@@ -17,6 +17,9 @@ import { AutomationWorkflow } from "@/components/demos/automation-workflow";
 import { CourseFinder } from "@/components/demos/course-finder";
 import { ResponsibleAi } from "@/components/demos/responsible-ai";
 
+/** Marketing page: the build fails if anything here needs per-request work. */
+export const ensureStatic = "navigation";
+
 export const metadata = createPageMetadata({ ...pageSeo.explore, path: "/explore" });
 
 function CourseLink({ slug, prefix }: { slug: Parameters<typeof getCourseBySlug>[0]; prefix: string }) {

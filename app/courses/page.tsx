@@ -9,11 +9,18 @@ import { PageHeader } from "@/components/layout/page-header";
 import { CourseExplorer } from "@/components/courses/course-explorer";
 import { Section } from "@/components/ui/section";
 import { ButtonLink } from "@/components/ui/button";
+import { BusinessCallout } from "@/components/sections/business-callout";
 import { ApplySection } from "@/components/sections/apply-section";
+import { getCourseOfferings } from "@/lib/data/cohort";
+import { summarizeOfferings } from "@/lib/utils/enrollment-format";
+
+/** Marketing page: the build fails if anything here needs per-request work. */
+export const ensureStatic = "navigation";
 
 export const metadata = createPageMetadata({ ...pageSeo.courses, path: "/courses" });
 
-export default function CoursesPage() {
+export default async function CoursesPage() {
+  const offerings = summarizeOfferings(await getCourseOfferings());
   return (
     <>
       <PageHeader eyebrow={coursesIntro.eyebrow} title={coursesIntro.heading} description={coursesIntro.description}>
@@ -23,7 +30,8 @@ export default function CoursesPage() {
         </ButtonLink>
       </PageHeader>
       <Section aria-label="Course catalog">
-        <CourseExplorer courses={courses} headingLevel="h2" advanced />
+        <CourseExplorer courses={courses} offerings={offerings} headingLevel="h2" advanced />
+        <BusinessCallout className="mt-12" />
       </Section>
       <ApplySection />
       <JsonLd data={courseListJsonLd(courses)} />

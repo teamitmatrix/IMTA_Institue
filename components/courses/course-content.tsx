@@ -1,7 +1,7 @@
 import { Check, Wrench } from "lucide-react";
 import type { ReactNode } from "react";
 import type { Course } from "@/types/content";
-import { getCourseOverview } from "@/data/courses";
+import { getCourseOverview, getPaidToolsNote } from "@/data/courses";
 import { flagship } from "@/data/flagship";
 import { CheckList } from "@/components/ui/check-list";
 
@@ -18,6 +18,7 @@ function ContentBlock({ id, title, children }: { id: string; title: string; chil
 
 /** Main column of a course page: overview, objectives, audience, tools (+ flagship benefits). */
 export function CourseContent({ course }: { course: Course }) {
+  const paidToolsNote = getPaidToolsNote(course);
   return (
     <div className="space-y-10">
       <ContentBlock id="overview" title="Course overview">
@@ -68,6 +69,7 @@ export function CourseContent({ course }: { course: Course }) {
             ))}
           </ul>
           <p className="mt-4 text-sm text-ink-subtle">Tools named in the official course description.</p>
+          {paidToolsNote ? <p className="mt-2 text-sm text-ink-subtle">{paidToolsNote}</p> : null}
         </ContentBlock>
       ) : null}
     </div>

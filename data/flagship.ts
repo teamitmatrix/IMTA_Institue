@@ -1,5 +1,6 @@
-import type { CohortConfig } from "@/types/content";
-import { cohortFallbacks } from "@/data/site";
+import type { CourseOffering } from "@/types/content";
+import { nextCohortFallback } from "@/data/enrollment";
+import { formatCohortDate, formatFees, formatSessionSchedule } from "@/lib/utils/enrollment-format";
 
 /** AI for Professionals flagship program, verbatim from the PDF (BRD §G). */
 export const flagship = {
@@ -11,7 +12,6 @@ export const flagship = {
     "Bring your actual work tasks. Every session is hands-on, and you leave with templates, prompts and automations you keep using.",
   ],
   formatTitle: "Program format",
-  cta: "Reserve your seat",
   whoItsFor: {
     title: "Who it's for",
     items: [
@@ -33,18 +33,16 @@ export const flagship = {
   },
 } as const;
 
-const dateFormatter = new Intl.DateTimeFormat("en-US", {
-  month: "long",
-  day: "numeric",
-  year: "numeric",
-  timeZone: "UTC",
-});
+/** Certificate rules from the Build Spec (A17). */
+export const certificateRule =
+  "Attend at least 75% of the live sessions and submit your capstone. Your certificate carries your name, a unique ID and a link anyone can use to verify it, and you can add it to LinkedIn.";
 
 /**
- * Program format rows. Configurable placeholders resolve to fallbacks;
- * the Fee row is hidden until a price is set (BRD §L).
+ * Program format rows. "Next cohort" shows the date or the fallback; session
+ * times, language and fee rows appear only once they are set (fix list items 1–2).
  */
-export function getFlagshipFormat(cohort: CohortConfig): { label: string; value: string }[] {
+export function getFlagshipFormat(offering: CourseOffering): { label: string; value: string }[] {
+  const { cohort, isScheduled } = offering;
   const rows = [
     { label: "Duration", value: "4 weeks" },
     { label: "Sessions", value: "12 live sessions · 2 hours each" },
@@ -52,21 +50,21 @@ export function getFlagshipFormat(cohort: CohortConfig): { label: string; value:
     { label: "Mode", value: "Live online, small cohort" },
     {
       label: "Next cohort",
-      value: cohort.nextCohortStart
-        ? dateFormatter.format(new Date(`${cohort.nextCohortStart}T00:00:00Z`))
-        : cohortFallbacks.nextCohortStart,
+      value: isScheduled && cohort.startDate ? formatCohortDate(cohort.startDate) : nextCohortFallback,
     },
   ];
 
-  if (cohort.fee) {
-    rows.push({
-      label: "Fee",
-      value: new Intl.NumberFormat("en-US", {
-        style: "currency",
-        currency: cohort.fee.currency,
-        maximumFractionDigits: 0,
-      }).format(cohort.fee.amount),
-    });
+  if (isScheduled) {
+    const sessionSchedule = formatSessionSchedule(cohort);
+    if (sessionSchedule) rows.push({ label: "Session times", value: sessionSchedule });
+    if (cohort.language) rows.push({ label: "Language", value: cohort.language });
+  }
+
+  const fee = formatFees(offering.fees);
+  if (fee) rows.push({ label: "Fee", value: fee });
+  if (offering.earlyBird) {
+    const { fees, until } = offering.earlyBird;
+    rows.push({ label: "Early bird", value: `${formatFees(fees)}, until ${formatCohortDate(until)}` });
   }
 
   return rows;

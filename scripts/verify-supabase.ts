@@ -82,7 +82,21 @@ await check("anon can query cohorts (published only)", async () => {
   assert(!error, `select failed: ${error?.message}`);
 });
 
-for (const table of ["applications", "corporate_inquiries", "rate_limit_events"] as const) {
+for (const table of [
+  "legacy_applications",
+  "applications",
+  "payment_proofs",
+  "stripe_events",
+  "messages",
+  "status_log",
+  "staff_members",
+  "discount_codes",
+  "payment_accounts",
+  "sessions",
+  "staff_log",
+  "corporate_inquiries",
+  "rate_limit_events",
+] as const) {
   await check(`anon cannot read ${table}`, async () => {
     const { data, error } = await anon.from(table).select("*").limit(1);
     assert(error || data.length === 0, `anon read ${data?.length} row(s) from ${table}`);
@@ -90,7 +104,7 @@ for (const table of ["applications", "corporate_inquiries", "rate_limit_events"]
 }
 
 await check("anon cannot insert applications directly", async () => {
-  const { error } = await anon.from("applications").insert({
+  const { error } = await anon.from("legacy_applications").insert({
     full_name: "Anon Attempt",
     email: testEmail,
     role_title: "x",
@@ -116,6 +130,32 @@ await check("anon cannot insert corporate inquiries directly", async () => {
   return `blocked (${error.code})`;
 });
 
+await check("anon can read both current programs", async () => {
+  const { data, error } = await anon.from("programs").select("slug").eq("is_current", true);
+  assert(!error, `select failed: ${error?.message}`);
+  const slugs = data.map((r) => r.slug).sort().join(", ");
+  assert(slugs === "professionals, students", `got ${slugs}`);
+});
+
+await check("anon cannot create or change enrolment applications", async () => {
+  const create = await anon.rpc("create_application", { p: {} });
+  assert(create.error?.code === "42501", `create_application: ${create.error?.code ?? "executed"}`);
+  const move = await anon.rpc("transition_application", {
+    p_application_id: "00000000-0000-0000-0000-000000000000",
+    p_from: "submitted",
+    p_to: "paid",
+    p_actor: "anon",
+  });
+  assert(move.error?.code === "42501", `transition_application: ${move.error?.code ?? "executed"}`);
+});
+
+await check("storage buckets are private", async () => {
+  for (const id of ["payment-proofs", "student-ids"]) {
+    const { data, error } = await admin.storage.getBucket(id);
+    assert(!error && data.public === false, `${id}: ${error?.message ?? "is public"}`);
+  }
+});
+
 for (const fn of ["submit_application", "check_rate_limit"] as const) {
   await check(`anon cannot execute ${fn}()`, async () => {
     const { error } =
@@ -139,7 +179,7 @@ await check("server: duplicate (same email, different case) refreshes instead of
   const { data, error } = await admin.rpc("submit_application", applicationArgs({ p_email: testEmail.toUpperCase(), p_message: "second try" }));
   assert(!error, error?.message ?? "");
   assert(data?.[0]?.is_duplicate === true, `expected duplicate, got ${JSON.stringify(data)}`);
-  const { data: rows } = await admin.from("applications").select("submission_count, message").eq("email", testEmail);
+  const { data: rows } = await admin.from("legacy_applications").select("submission_count, message").eq("email", testEmail);
   assert(rows?.length === 1, `expected 1 row, found ${rows?.length}`);
   assert(rows[0].submission_count === 2 && rows[0].message === "second try", `unexpected row ${JSON.stringify(rows[0])}`);
   return "1 row, submission_count = 2";
@@ -193,7 +233,7 @@ await check("server: shared rate limit allows 2 then blocks the 3rd", async () =
 
 // ── Cleanup ────────────────────────────────────────────────────────────────
 await check("cleanup test rows", async () => {
-  const a = await admin.from("applications").delete().like("email", `%${runId}@example.com`);
+  const a = await admin.from("legacy_applications").delete().like("email", `%${runId}@example.com`);
   const c = await admin.from("corporate_inquiries").delete().eq("work_email", testEmail);
   const r = await admin.from("rate_limit_events").delete().eq("bucket_key", `verify:${runId}`);
   assert(!a.error && !c.error && !r.error, a.error?.message || c.error?.message || r.error?.message || "");

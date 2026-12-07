@@ -16,6 +16,8 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
   poweredByHeader: false,
+  // WebAssembly/native modules: load from node_modules instead of bundling.
+  serverExternalPackages: ["sharp", "heic-convert"],
   // next/image serves modern formats (AVIF, then WebP) for any photos added later.
   images: { formats: ["image/avif", "image/webp"] },
   turbopack: {
@@ -27,7 +29,17 @@ const nextConfig: NextConfig = {
     },
   },
   async headers() {
-    return [{ source: "/:path*", headers: securityHeaders }];
+    return [
+      { source: "/:path*", headers: securityHeaders },
+      // The token is the only key to this page: keep it out of referrers and search engines.
+      {
+        source: "/:page(pay|welcome|admin)/:path*",
+        headers: [
+          { key: "Referrer-Policy", value: "no-referrer" },
+          { key: "X-Robots-Tag", value: "noindex, nofollow" },
+        ],
+      },
+    ];
   },
   async redirects() {
     return [

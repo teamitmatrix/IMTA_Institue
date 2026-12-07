@@ -1,0 +1,142 @@
+// Schema, row-level security and database rules, on a real Postgres with every migration applied.
+import { after, test } from "node:test";
+import assert from "node:assert/strict";
+import { createDatabase } from "./support/backend.mjs";
+
+// Rows that exist in production before the enrolment migrations run.
+const db = await createDatabase({
+  before: {
+    "20261123000100_enrollment_settings.sql": `insert into applications(full_name,email,role_title,course_slug,country_code,learner_status) values('Old Row','old@x.com','r','prompt-engineering','PK','student');
+      insert into corporate_inquiries(company_name,contact_name,work_email,country_code,company_size,training_interests,delivery_preference) values('Co','Ab','c@x.com','PK','1000+','{team_upskilling}','either')`,
+  },
+});
+after(() => db.close());
+const t = (name, fn) => test(name, async () => { try { await fn(); } finally { await db.exec("reset role"); } });
+const q = async (s, p) => (await db.query(s, p)).rows;
+const fails = async (code, s, p) => { try { await db.query(s, p); } catch (e) { assert.equal(e.code, code, e.message); return; } assert.fail("expected " + code); };
+const P = Object.fromEntries((await q("select slug,id from programs")).map((r) => [r.slug, r.id]));
+const base = (o = {}) => ({ program_id: P.professionals, full_name: "Ali K", email: "A@x.com", whatsapp_e164: "+923001234567", country_code: "PK", profile_type: "job_seeker", payment_method: "jazzcash", price_amount: 14999, price_currency: "PKR", consent_terms: true, ...o });
+const stud = (o = {}) => base({ program_id: P.students, university: "NED", student_proof_type: "email", price_amount: 1999, ...o });
+const create = async (o) => (await q("select * from create_application($1)", [JSON.stringify(o)]))[0];
+const SQL = "select * from create_application($1)";
+const move = async (id, a, b, r = "x") => (await q("select transition_application($1,$2,$3,'sys@imta.io',$4) ok", [id, a, b, r]))[0].ok;
+const svc = () => db.exec("set role service_role");
+
+t("legacy row + old RPC survive", async () => { await svc();
+  assert.equal((await q("select * from legacy_applications")).length, 1);
+  const call = () => q("select * from submit_application('N N','old2@x.com','r','prompt-engineering','PK','student',null,null,null,null)");
+  assert.equal((await call())[0].is_duplicate, false); assert.equal((await call())[0].is_duplicate, true); });
+t("old corporate RPC still works", async () => { await svc();
+  await q("select * from submit_corporate_inquiry('Co2','Nm','z@x.com',null,'PK','201-1000','{team_upskilling}','either',null,null,null,null)"); });
+t("team inquiry + dedupe + validation", async () => { await svc();
+  const s = "select * from submit_team_inquiry('New Co','T@x.com',$1,$2,'SA','Q1')";
+  assert.equal((await q(s, ["200+", "on_site"]))[0].is_duplicate, false); assert.equal((await q(s, ["51-200", "online"]))[0].is_duplicate, true);
+  await fails("23514", s, ["1000+", "online"]); await fails("23514", s, ["1-10", "either"]); });
+let a;
+t("create: ref, token, status, log", async () => { await svc(); a = await create(base());
+  assert.match(a.public_ref, /^IMTA-\d\d-0001$/); assert.equal(a.token.length, 64); assert.equal(a.status, "submitted");
+  const r = (await q("select email,submitted_at,region from applications"))[0]; assert.equal(r.email, "a@x.com"); assert.ok(r.submitted_at); assert.equal(r.region, "PK");
+  assert.equal((await q("select * from status_log")).length, 1); });
+t("duplicates return the pay token; welcome token stays separate", async () => { await svc();
+  const d = await create(base()); assert.equal(d.is_duplicate, true); assert.equal(d.token, a.token);
+  const e = await create(base({ whatsapp_e164: "+923009999999" })); assert.equal(e.is_duplicate, true); assert.equal(e.token, a.token);
+  const f = await create(base({ email: "b@x.com" })); assert.equal(f.is_duplicate, true); assert.equal(f.token, a.token); const w = (await q("select token, welcome_token from applications"))[0]; assert.notEqual(w.token, w.welcome_token); assert.ok(!("welcome_token" in f)); });
+t("unique index blocks raw dup", async () => fails("23505", `insert into applications(program_id,full_name,email,whatsapp_e164,country_code,region,payment_method,price_amount,price_currency,status,consent_terms) values('${P.professionals}','Xx','a@x.com','+923000000000','PK','PK','bank',1,'PKR','submitted',true)`));
+t("same email, other program OK", async () => { await svc(); assert.equal((await create(stud())).is_duplicate, false); });
+t("row rules", async () => { await svc();
+  for (const o of [{ payment_method: "stripe" }, { country_code: "US" }, { price_amount: 0 }, { profile_type: null }, { consent_terms: false }, { whatsapp_e164: "03001234567" }, { is_scholarship: true }])
+    await fails("23514", SQL, [JSON.stringify(base({ email: "r@x.com", whatsapp_e164: "+923111111111", ...o }))]);
+  await fails("23514", SQL, [JSON.stringify(stud({ email: "r@x.com", whatsapp_e164: "+923111111111", student_proof_type: "id_upload" }))]); });
+t("INTL stripe paid->confirmed, repeat is no-op", async () => { await svc();
+  const x = await create(base({ email: "s@x.com", whatsapp_e164: "+966501234567", country_code: "SA", payment_method: "stripe", price_amount: 549, price_currency: "SAR" }));
+  assert.equal(await move(x.application_id, "submitted", "paid"), true); assert.equal(await move(x.application_id, "submitted", "paid"), false);
+  assert.equal(await move(x.application_id, "paid", "confirmed"), true);
+  assert.ok((await q("select confirmed_at c from applications where id=$1", [x.application_id]))[0].c);
+  assert.equal(await move(x.application_id, "confirmed", "refunded"), true); });
+t("illegal transition / missing reason", async () => { await svc();
+  await fails("IM001", "select transition_application($1,'submitted','confirmed','x')", [a.application_id]);
+  await move(a.application_id, "submitted", "payment_submitted"); await move(a.application_id, "payment_submitted", "needs_review");
+  await fails("22023", "select transition_application($1,'needs_review','rejected','x')", [a.application_id]);
+  await move(a.application_id, "needs_review", "info_requested", "blurry");
+  const l = (await q("select actor,reason,from_status,to_status from status_log order by id desc limit 1"))[0];
+  assert.deepEqual(l, { actor: "sys@imta.io", reason: "blurry", from_status: "needs_review", to_status: "info_requested" }); });
+t("price/token frozen", async () => { await fails("IM001", "update applications set price_amount=1 where id=$1", [a.application_id]); });
+t("status_log append-only for server", async () => { await svc(); await fails("42501", "delete from status_log"); await fails("42501", "update status_log set reason='x'"); });
+t("10 scholarships, 11th blocked", async () => { await svc();
+  for (let i = 0; i < 11; i++) { const s = await create(stud({ email: `o${i}@x.com`, whatsapp_e164: `+9230000001${10 + i}`, is_scholarship: true, payment_method: "none", price_amount: 0, scholarship_reference: "NED office" }));
+    assert.equal(s.status, "scholarship_review");
+    if (i < 10) assert.equal(await move(s.application_id, "scholarship_review", "confirmed"), true);
+    else await fails("IM003", "select transition_application($1,'scholarship_review','confirmed','x')", [s.application_id]); } });
+t("seat limit: waitlist, expiry frees, promote, full blocks", async () => { await svc();
+  const taken = (await q("select seats_taken($1) n", [P.professionals]))[0].n; assert.equal(taken, 1);
+  await q("update programs set seat_limit=2 where slug='professionals'");
+  const one = await create(base({ email: "w1@x.com", whatsapp_e164: "+923220000001" })), two = await create(base({ email: "w2@x.com", whatsapp_e164: "+923220000002" }));
+  assert.equal(one.status, "submitted"); assert.equal(two.status, "waitlisted");
+  await fails("IM002", "select transition_application($1,'waitlisted','submitted','system')", [two.application_id]);
+  await move(one.application_id, "submitted", "expired"); assert.equal(await move(two.application_id, "waitlisted", "submitted"), true);
+  await fails("IM002", "select transition_application($1,'expired','submitted','system')", [one.application_id]); await q("update programs set seat_limit=null"); });
+t("discount codes", async () => { await svc();
+  await q("insert into discount_codes(code,kind,program_id,type,max_uses) values('GRP-1','group',$1,'group_price',1)", [P.students]);
+  const c = (e, ph, o) => JSON.stringify(stud({ email: e, whatsapp_e164: ph, discount_code: "GRP-1", ...o }));
+  await q(SQL, [c("g1@x.com", "+923330000001")]); await fails("IM005", SQL, [c("g2@x.com", "+923330000002")]);
+  await fails("IM005", SQL, [c("g3@x.com", "+923330000003", { discount_code: "NOPE" })]);
+  await fails("23514", "insert into discount_codes(code,kind,type) values('BAD','group','percent')"); });
+t("closed program", async () => { await svc(); await q("update programs set is_open=false where slug='students'"); await fails("IM004", SQL, [JSON.stringify(stud({ email: "q@x.com" }))]); });
+t("messages dedupe, flags check, stripe event id", async () => { await svc();
+  const m = "insert into messages(channel,template,dedupe_key) values('email','t','k')"; await q(m); await fails("23505", m);
+  await fails("23514", "insert into payment_proofs(application_id,flags) values($1,'{NOPE}')", [a.application_id]);
+  const s = "insert into stripe_events(event_id,type,payload) values('evt_1','t','{}')"; await q(s); await fails("23505", s); });
+t("anon: programs public, rest denied", async () => { await db.exec("set role anon");
+  assert.equal((await q("select * from programs")).length, 2);
+  for (const tb of ["applications", "payment_proofs", "stripe_events", "messages", "status_log", "discount_codes", "payment_accounts", "staff_members", "sessions", "staff_log"]) await fails("42501", `select * from ${tb}`);
+  assert.equal((await q("select * from legacy_applications")).length, 0); assert.equal((await q("select * from corporate_inquiries")).length, 0);
+  for (const k of ["payment_reminder_hours", "program_links"]) assert.equal((await q("select * from site_settings where key=$1", [k])).length, 0);
+  await fails("42501", SQL, ["{}"]); await fails("42501", "select submit_team_inquiry('a','b','c','d','e','f')"); await fails("42501", "update programs set is_open=true"); });
+const ids = { admin: "00000000-0000-0000-0000-000000000001", coord: "00000000-0000-0000-0000-000000000002", unconf: "00000000-0000-0000-0000-000000000003", out: "00000000-0000-0000-0000-000000000004" };
+test('staff users', async () => { await db.exec(`insert into auth.users values('${ids.admin}','Ad@imta.io',now()),('${ids.coord}','c@imta.io',now()),('${ids.unconf}','u@imta.io',null),('${ids.out}','o@x.com',now());
+insert into staff_members(email,role) values('ad@imta.io','admin'),('c@imta.io','coordinator'),('u@imta.io','admin')`); });
+const as = (id) => db.exec(`set test.uid='${id}'; set role authenticated`);
+const cnt = async (tb) => (await q(`select count(*)::int n from ${tb}`))[0].n;
+t("outsider & unconfirmed see nothing", async () => { for (const i of [ids.out, ids.unconf]) { await as(i); for (const tb of ["applications", "status_log", "legacy_applications", "staff_members", "payment_accounts", "stripe_events"]) assert.equal(await cnt(tb), 0); await db.exec("reset role"); } });
+t("forged app_metadata role gets nothing", async () => { await db.exec(`set test.jwt='{"app_metadata":{"role":"admin"}}'`); await as(ids.out); assert.equal(await cnt("applications"), 0); await db.exec("reset role; set test.jwt=''"); });
+t("coordinator reads, cannot change settings or applications", async () => { await as(ids.coord);
+  assert.ok(await cnt("applications") > 0); assert.equal(await cnt("stripe_events"), 0);
+  assert.equal((await db.query("update programs set is_open=false")).affectedRows, 0); assert.equal((await db.query("update site_settings set value='1'")).affectedRows, 0);
+  await fails("42501", "update applications set full_name='zz'"); await fails("42501", "insert into staff_members values('c@imta.io2','admin')"); });
+t("admin edits settings and prices", async () => { await as(ids.admin);
+  assert.equal((await db.query("update programs set is_open=true")).affectedRows, 2); assert.equal(await cnt("stripe_events"), 1);
+  await fails("23514", "update programs set prices='{}'"); });
+t("erasure cascades for server", async () => { await svc(); await q("delete from applications where id=$1", [a.application_id]); assert.equal((await q("select * from status_log where application_id=$1", [a.application_id])).length, 0); });
+
+
+t("scholarship cap also applies when a confirmed student changes cohort", async () => { await svc();
+  await q("insert into programs(slug,cohort,name,start_date,scholarship_limit,prices) select slug,2,name,start_date,0,prices from programs where slug='students' and cohort=1");
+  const s = (await q("select id from applications where is_scholarship and status='confirmed' limit 1"))[0];
+  await fails("IM003", "update applications set program_id=(select id from programs where slug='students' and cohort=2) where id=$1", [s.id]); });
+t("staff log: server appends, nobody edits", async () => { await svc(); await q("insert into staff_log(actor,action) values('a','b')"); await fails("42501", "delete from staff_log"); await fails("42501", "update staff_log set action='x'"); });
+t("teachers: enrolled students only, programs they teach, limit, archive", async () => { await svc();
+  const [teacher] = await q("insert into teachers(full_name,max_students) values('Sara T',2) returning id");
+  const [other] = await q("insert into teachers(full_name) values('Omar T') returning id");
+  await q("insert into teacher_programs values($1,$2)", [teacher.id, P.students]);
+  const enrolled = (await q("select id from applications where program_id=$1 and status='confirmed' order by id limit 3", [P.students])).map((r) => r.id);
+  const [waiting] = await q("select id from applications where status<>'confirmed' limit 1");
+  const give = (app, tid) => q("insert into teacher_assignments(application_id,teacher_id,assigned_by) values($1,$2,'c@imta.io')", [app, tid]);
+  await fails("IM006", "insert into teacher_assignments(application_id,teacher_id,assigned_by) values($1,$2,'x')", [waiting.id, teacher.id]);
+  await fails("IM006", "insert into teacher_assignments(application_id,teacher_id,assigned_by) values($1,$2,'x')", [enrolled[0], other.id]);
+  await give(enrolled[0], teacher.id); await give(enrolled[1], teacher.id);
+  await fails("IM007", "insert into teacher_assignments(application_id,teacher_id,assigned_by) values($1,$2,'x')", [enrolled[2], teacher.id]);
+  // Re-saving a student's own teacher is not "full".
+  await q("update teacher_assignments set assigned_by='ad@imta.io' where application_id=$1", [enrolled[0]]);
+  await q("update teachers set is_active=false where id=$1", [teacher.id]);
+  await fails("IM006", "insert into teacher_assignments(application_id,teacher_id,assigned_by) values($1,$2,'x')", [enrolled[2], teacher.id]);
+  await q("update teachers set is_active=true where id=$1", [teacher.id]);
+  await fails("23505", "insert into teacher_assignments(application_id,teacher_id,assigned_by) values($1,$2,'x')", [enrolled[0], teacher.id]);
+  await fails("23514", "insert into teachers(full_name,whatsapp_e164) values('Bad','0300')");
+  await q("delete from applications where id=$1", [enrolled[1]]);
+  assert.equal((await q("select * from teacher_assignments where teacher_id=$1", [teacher.id])).length, 1, "erasure removes the assignment"); });
+t("teachers: staff read, nobody writes through RLS", async () => {
+  await as(ids.coord); assert.ok(await cnt("teachers") > 0); assert.ok(await cnt("teacher_assignments") > 0); assert.ok(await cnt("teacher_programs") > 0);
+  await fails("42501", "insert into teachers(full_name) values('Xx')"); await fails("42501", "delete from teacher_assignments"); await db.exec("reset role");
+  await as(ids.admin); await fails("42501", "update teachers set full_name='Zz'"); await db.exec("reset role");
+  await as(ids.out); assert.equal(await cnt("teachers"), 0); assert.equal(await cnt("teacher_assignments"), 0); await db.exec("reset role");
+  await db.exec("set role anon"); await fails("42501", "select * from teachers"); });

@@ -27,6 +27,9 @@
   /* Decorative AI accent (glows, lines only — never for text on white) */
   --color-signal: #38d6f5;
 
+  /* Official logo navy (matches public/images/imta-*.png) */
+  --color-logo: #1d347a;
+
   /* Navy bands */
   --color-navy: #081230;
   --color-navy-raised: #0f1c42;
@@ -39,10 +42,14 @@
   --color-success-soft: #e7f6ef;
   --color-danger: #c22f25;
   --color-danger-soft: #fdecea;
+  /* Waiting / pending (admin): text on white passes WCAG AA */
+  --color-warning: #8a5300;
+  --color-warning-soft: #fff4e0;
 
   /* Typography — variables provided by next/font in app/layout.tsx */
   --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-brand: var(--font-cinzel), "Trajan Pro", Georgia, serif;
   --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
 
   /* Radius */
@@ -182,4 +189,9 @@
     transform: scale(2.2);
     opacity: 0;
   }
+}
+
+/* The admin dashboard has its own navigation. */
+body:has([data-admin]) [data-site-chrome] {
+  display: none;
 }

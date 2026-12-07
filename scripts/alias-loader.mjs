@@ -13,5 +13,8 @@ export async function resolve(specifier, context, next) {
     const file = candidates(base).find((p) => existsSync(p) && !p.endsWith(path.sep));
     if (file) return next(pathToFileURL(file).href, context);
   }
+  // Server modules run outside Next.js in the integration tests.
+  if (specifier === "server-only") return { url: "data:text/javascript,", shortCircuit: true };
+  if (/^next\/(server|headers|navigation|cache)$/.test(specifier)) return next(`${specifier}.js`, context);
   return next(specifier, context);
 }

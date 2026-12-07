@@ -6,7 +6,7 @@ export const controlClasses =
 
 type FieldProps = {
   id: string;
-  label: string;
+  label: ReactNode;
   error?: string;
   hint?: string;
   children: ReactNode;

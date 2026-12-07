@@ -2,9 +2,11 @@
 
 import { useEffect, useRef, type ReactNode } from "react";
 import type { FieldValues, Path, PathValue, UseFormRegisterReturn, UseFormSetValue } from "react-hook-form";
+import Link from "next/link";
 import { Check, CircleCheck, CircleX } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils/cn";
+import { otherCountries, pinnedCountries } from "@/data/countries";
 
 /**
  * Records when the form became interactive (client clock) for the server's
@@ -69,6 +71,49 @@ export function ChoiceGroup({ legend, hint, type, options, register, selected, e
         </p>
       ) : null}
     </fieldset>
+  );
+}
+
+/**
+ * Options for a country <select>: a blank "Select country" prompt (the schema
+ * rejects ""), then the pinned primary markets, then every other country.
+ */
+export function CountryOptions() {
+  return (
+    <>
+      <option value="" disabled>
+        Select country
+      </option>
+      <optgroup label="Most common">
+        {pinnedCountries.map((country) => (
+          <option key={country.code} value={country.code}>
+            {country.name}
+          </option>
+        ))}
+      </optgroup>
+      <optgroup label="All countries">
+        {otherCountries.map((country) => (
+          <option key={country.code} value={country.code}>
+            {country.name}
+          </option>
+        ))}
+      </optgroup>
+    </>
+  );
+}
+
+/** Terms and Privacy links under a form; new tab so a half-filled form isn't lost. */
+export function LegalNote({ children }: { children: ReactNode }) {
+  const link = (href: string, label: string) => (
+    <Link href={href} target="_blank" rel="noopener" className="underline underline-offset-2 hover:text-ink">
+      {label}
+      <span className="sr-only"> (opens in a new tab)</span>
+    </Link>
+  );
+  return (
+    <p className="text-center text-xs text-ink-subtle">
+      {children} See our {link("/privacy", "Privacy Policy")} and {link("/terms", "Terms of Service")}.
+    </p>
   );
 }
 

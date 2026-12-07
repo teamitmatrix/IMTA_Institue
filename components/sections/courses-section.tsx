@@ -5,10 +5,14 @@ import { ButtonLink } from "@/components/ui/button";
 import { Section } from "@/components/ui/section";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { CourseExplorer } from "@/components/courses/course-explorer";
+import { getCourseOfferings } from "@/lib/data/cohort";
+import { summarizeOfferings } from "@/lib/utils/enrollment-format";
+import { BusinessCallout } from "@/components/sections/business-callout";
 import { Reveal } from "@/components/interactive/reveal";
 
 /** Course discovery (BRD §E-5): all 10 courses with audience filters. */
-export function CoursesSection() {
+export async function CoursesSection() {
+  const offerings = summarizeOfferings(await getCourseOfferings());
   return (
     <Section id="courses" aria-labelledby="courses-title" tone="muted">
       <Reveal className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
@@ -25,7 +29,7 @@ export function CoursesSection() {
       </Reveal>
 
       <div className="mt-12">
-        <CourseExplorer courses={courses} />
+        <CourseExplorer courses={courses} offerings={offerings} />
       </div>
 
       <div className="mt-10 flex justify-center">
@@ -34,6 +38,8 @@ export function CoursesSection() {
           <ArrowRight aria-hidden className="size-4 transition-transform group-hover/button:translate-x-0.5" />
         </ButtonLink>
       </div>
+
+      <BusinessCallout className="mt-12" />
     </Section>
   );
 }

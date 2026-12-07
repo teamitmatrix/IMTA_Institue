@@ -16,14 +16,14 @@ import type { CourseSlug } from "@/types/content";
 export type PageSeo = { title: string; description: string };
 
 /** Last meaningful content update — used for sitemap lastModified. */
-export const CONTENT_UPDATED = "2026-11-18";
+export const CONTENT_UPDATED = "2026-11-24";
 
 export const pageSeo = {
   home: {
     // Absolute title (no template suffix) for the homepage.
     title: "Online AI Courses for Students & Professionals | IMTA AI Institute",
     description:
-      "Live online AI courses for students, beginners and professionals. Learn practical AI skills, prompt engineering and AI automation — no coding needed.",
+      "Live online AI courses for students and professionals, plus private AI for Business training for teams. Build AI workflows and automations, no coding needed.",
   },
   courses: {
     title: "Online AI Courses for Beginners & Beyond",
@@ -36,7 +36,7 @@ export const pageSeo = {
       "A 4-week, 12-session live online AI training program. Use AI for writing, spreadsheets, research and automation, then build a capstone project on your own job.",
   },
   forTeams: {
-    title: "AI Training for Teams and Companies",
+    title: "AI for Business: AI Training for Teams",
     description:
       "Private artificial intelligence training for your team: leadership AI workshops, role-specific upskilling and AI adoption support, delivered online or on-site.",
   },
@@ -72,7 +72,7 @@ export const courseSeo: Record<CourseSlug, PageSeo> = {
   "ai-for-job-seekers": {
     title: "AI Interview Prep Course for Job Seekers",
     description:
-      "Live online AI career training: rewrite your resume and LinkedIn with AI, practice mock interviews and answer the AI-skill questions employers now ask.",
+      "Live online AI career training: rewrite your resume and LinkedIn with AI, practice mock interviews and get ready for questions about your AI skills.",
   },
   "ai-for-students": {
     title: "AI Course for College Students",
