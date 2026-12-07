@@ -2,23 +2,34 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { ImageResponse } from "next/og";
 
-/** Source logo (public/images/logo1.jpeg). Its wide padding is cropped for small icons. */
-const LOGO_PATH = path.join(process.cwd(), "public", "images", "logo1.jpeg");
-const ZOOM = 1.65;
+/** Source: the official crest (public/images/imta-crest.png, transparent, 512×512). */
+const CREST_PATH = path.join(process.cwd(), "public", "images", "imta-crest.png");
 
 // Read once at module load (build time) so the icon routes prerender statically.
-const logoSrc = `data:image/jpeg;base64,${(await readFile(LOGO_PATH)).toString("base64")}`;
+export const crestSrc = `data:image/png;base64,${(await readFile(CREST_PATH)).toString("base64")}`;
 
-/** Renders a square icon from the logo at build time (favicon / Apple touch icon). */
+/**
+ * Renders a square icon from the crest at build time (favicon / Apple touch icon).
+ * A white tile keeps the navy crest visible on dark browser tabs and home screens.
+ */
 export function renderLogoIcon(size: number) {
-  const scaled = Math.round(size * ZOOM);
-  const offset = Math.round((scaled - size) / 2);
+  const inner = Math.round(size * 0.9);
 
   return new ImageResponse(
     (
-      <div style={{ width: "100%", height: "100%", display: "flex", overflow: "hidden", position: "relative" }}>
+      <div
+        style={{
+          width: "100%",
+          height: "100%",
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "center",
+          backgroundColor: "#ffffff",
+          borderRadius: Math.round(size * 0.18),
+        }}
+      >
         {/* eslint-disable-next-line @next/next/no-img-element -- ImageResponse renders plain <img> */}
-        <img src={logoSrc} width={scaled} height={scaled} alt="" style={{ position: "absolute", left: -offset, top: -offset }} />
+        <img src={crestSrc} width={inner} height={inner} alt="" />
       </div>
     ),
     { width: size, height: size },

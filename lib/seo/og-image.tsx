@@ -1,5 +1,6 @@
 import { ImageResponse } from "next/og";
 import { site } from "@/data/site";
+import { crestSrc } from "@/lib/seo/logo-icon";
 
 export const OG_SIZE = { width: 1200, height: 630 };
 
@@ -11,7 +12,6 @@ type OgCardProps = {
 };
 
 const NAVY = "#081230";
-const BRAND = "#2e5bff";
 const GLOW = "#6f8dff";
 const MUTED = "#a7b2cf";
 
@@ -39,15 +39,14 @@ export function renderOgCard({ eyebrow, title, subtitle, chips = [] }: OgCardPro
               width: 56,
               height: 56,
               borderRadius: 12,
-              backgroundColor: BRAND,
+              backgroundColor: "#ffffff",
               display: "flex",
               alignItems: "center",
               justifyContent: "center",
-              fontSize: 24,
-              fontWeight: 700,
             }}
           >
-            {site.logoBadge}
+            {/* eslint-disable-next-line @next/next/no-img-element -- ImageResponse renders plain <img> */}
+            <img src={crestSrc} width={50} height={50} alt="" />
           </div>
           <div style={{ fontSize: 30, fontWeight: 600 }}>{site.name}</div>
         </div>

@@ -14,7 +14,7 @@ export default function manifest(): MetadataRoute.Manifest {
     icons: [
       { src: "/icon", sizes: "64x64", type: "image/png" },
       { src: "/apple-icon", sizes: "180x180", type: "image/png" },
-      { src: "/images/logo1.jpeg", sizes: "1080x1080", type: "image/jpeg" },
+      { src: "/images/imta-crest.png", sizes: "512x512", type: "image/png" },
     ],
   };
 }
