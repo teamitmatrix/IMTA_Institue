@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Cinzel, Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono } from "next/font/google";
 import { site } from "@/data/site";
 import { pageSeo } from "@/data/seo";
 import { siteUrl } from "@/lib/env/public";
@@ -19,8 +19,6 @@ export const ensureStatic = "navigation";
 const geistSans = Geist({ subsets: ["latin"], display: "swap", variable: "--font-geist-sans" });
 // Mono is decorative (labels): "optional" never swaps after first paint, so it cannot cause layout shift.
 const geistMono = Geist_Mono({ subsets: ["latin"], display: "optional", variable: "--font-geist-mono" });
-// Classical serif used only by the logo wordmark, to match the "IMTA" lettering in the official logo.
-const cinzel = Cinzel({ subsets: ["latin"], weight: ["600", "700"], display: "swap", variable: "--font-cinzel" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -57,7 +55,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en-US" className={`${geistSans.variable} ${geistMono.variable} ${cinzel.variable}`}>
+    <html lang="en-US" className={`${geistSans.variable} ${geistMono.variable}`}>
       <body className="flex min-h-dvh flex-col">
         <a
           href="#main"

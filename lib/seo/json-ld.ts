@@ -11,7 +11,7 @@ export function organizationJsonLd() {
     "@id": `${siteUrl}/#organization`,
     name: site.name,
     url: siteUrl,
-    logo: `${siteUrl}/images/logo1.jpeg`,
+    logo: `${siteUrl}/images/imta-logo.png`,
     email: site.contactEmail,
     description: site.description,
     parentOrganization: { "@type": "Organization", name: site.parent.name, url: site.parent.url },
